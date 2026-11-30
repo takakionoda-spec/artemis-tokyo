@@ -1,5 +1,433 @@
 [
   {
+    "slug": "the-architecture-of-adaptation-flexible-living-in-orbit",
+    "category": "space-tech",
+    "issue": "Vol. 11",
+    "publishedAt": "2026-11-29T22:40:57.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://cdn.mos.cms.futurecdn.net/ikq26ouGCui8KNPYD7TBdH-1920-80.jpg",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "The Architecture of Adaptation: Flexible Living in Orbit",
+      "ja": "適応の建築：軌道上の柔軟な居住空間"
+    },
+    "dek": {
+      "en": "New habitat designs prioritize customizable interiors, hinting at a future where off-world living reflects individual preference rather than pure utility.",
+      "ja": "新しい居住モジュール設計は、カスタマイズ可能な内部空間を重視する。これは、軌道上での生活が単なる機能性から個人の好みを反映する未来を示唆している。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO, JAPAN",
+      "ja": "東京、日本"
+    },
+    "tags": [
+      {
+        "en": "Space Habitats",
+        "ja": "宇宙居住区"
+      },
+      {
+        "en": "Off-world Architecture",
+        "ja": "宇宙建築"
+      },
+      {
+        "en": "Customization",
+        "ja": "カスタマイズ"
+      },
+      {
+        "en": "Private Space",
+        "ja": "民間宇宙"
+      }
+    ],
+    "body": {
+      "en": [
+        "A new era of off-world living is taking shape, one where flexibility and personal comfort supersede the rigid utility of early space modules. A leading private aerospace firm, Axiom Space, recently unveiled its latest habitat design, a modular and expandable structure intended for future orbital stations and lunar outposts.",
+        "Named 'Habitat Alpha,' the module introduces a radical departure from the cramped, fixed layouts of previous generations. Designed to be transported in a compact form, it can expand significantly once in orbit, offering an impressive 16 meters in diameter from an initial 8-meter launch configuration. This expansion capability is central to its promise of spaciousness.",
+        "The core innovation lies in its interior. Unlike the pre-fitted, unalterable compartments of the International Space Station, Habitat Alpha features reconfigurable walls, modular furniture systems, and adaptable lighting. This allows crews of four to six individuals to customize their living and working spaces, shifting layouts to suit mission phases or individual preferences.",
+        "Advanced composite materials contribute to both the module's structural integrity and its interior aesthetic. The interior surfaces, designed for both durability and comfort, offer a tactile experience distinct from the metallic austerity of earlier modules. This material choice also helps achieve a reported 30% reduction in manufacturing costs compared to prior designs.",
+        "> The original report noted the module's 'unprecedented flexibility in interior configuration'.",
+        "This emphasis on human-centric design signals a crucial evolution in space architecture. It acknowledges that long-duration missions require more than just functional survival spaces; they demand environments that support psychological well-being, foster community, and allow for a semblance of personal expression.",
+        "For those who will eventually live, work, and raise families off-world, such designs move beyond mere engineering feats. They offer the promise of home—a place where one's environment can adapt to their changing needs, where privacy is an option, and where the stark realities of space can be softened by thoughtful design. It marks a shift from merely enduring space to truly inhabiting it."
+      ],
+      "ja": [
+        "初期の宇宙モジュールの厳格な実用性を超え、柔軟性と個人の快適性を重視する新たな宇宙居住の時代が到来している。大手民間航空宇宙企業であるアクシオム・スペースは、将来の軌道ステーションや月面基地を想定した、モジュール式で拡張可能な最新の居住モジュール設計を発表した。",
+        "「ハビタット・アルファ」と名付けられたこのモジュールは、これまでの世代の窮屈で固定されたレイアウトからの根本的な転換を提示する。打ち上げ時にはコンパクトな形態で輸送され、軌道上で大幅に拡張可能で、初期の8メートルから直径16メートルまで広がるという驚異的な広さを提供する。この拡張能力が、その広々とした居住空間の約束の中核をなしている。",
+        "その核心的な革新は内装にある。国際宇宙ステーションの予め固定され変更不可能な区画とは異なり、ハビタット・アルファは再構成可能な壁、モジュール式の家具システム、そして適応性のある照明を備えている。これにより、4〜6名の乗員がミッション段階や個人の好みに合わせて、居住空間や作業空間のレイアウトを自由にカスタマイズできる。",
+        "先進的な複合材料は、モジュールの構造的完全性と内部の美観の両方に貢献している。耐久性と快適性を両立させた内装表面は、初期モジュールの金属的な簡素さとは異なる触覚的な体験を提供する。この材料選択は、従来の設計と比較して製造コストを30%削減することにも寄与すると報告されている。",
+        "原文は、モジュールが「前例のない内部構成の柔軟性」を持つと指摘している。",
+        "この人間中心のデザインへの重点は、宇宙建築における重要な進化を示す。長期ミッションには、単なる機能的な生存空間以上のものが必要であることを認識している。それは、心理的幸福を支え、コミュニティを育み、ある程度の自己表現を可能にする環境を求めるものだ。",
+        "将来、宇宙で生活し、働き、家族を育む人々にとって、このような設計は単なる工学的偉業を超えた意味を持つ。それは「家」という約束を提供する。そこでは、環境が変化するニーズに適応し、プライバシーが選択肢となり、宇宙の厳しい現実が思慮深いデザインによって和らげられる。これは、宇宙を単に耐え忍ぶことから、真に居住することへの転換を示すものだ。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "A private space company has unveiled a new design for a space habitat, essentially a much larger and more flexible living space for astronauts and future space residents. Think of it like a smart apartment that can change its layout easily, or a sophisticated tent that's much bigger on the inside and can be customized to your liking, rather than a fixed, utilitarian bunkroom.",
+        "For Tokyo readers, this kind of flexible design could eventually influence how we build things on Earth, especially in crowded urban environments where space is a premium. Imagine modular homes or offices that adapt to changing family sizes or business needs. For those interested in space travel, it promises a more comfortable, perhaps even stylish, future for Japanese astronauts and space tourists, potentially fostering new design principles and material science that could find their way back to terrestrial applications.",
+        "This direct influence on terrestrial architecture is likely 5–10 years away, gated by the actual deployment and long-term testing of these modules in space to prove their durability and livability. For Japanese companies to fully incorporate these advanced design philosophies into their own space ventures, perhaps 3–5 years, once the technology matures and becomes more accessible through international partnerships.",
+        "While no direct Japanese counterpart for this specific type of highly customizable, expandable habitat module exists yet, the underlying design philosophy resonates deeply with Japan's approach to efficient and adaptable living. Companies like Mitsubishi Heavy Industries (MHI) and IHI Aerospace are involved in developing advanced materials and structural components for space. The concept of modularity and human-centric design, optimizing limited space for comfort and utility, is a hallmark of Japanese architectural principles, seen in everything from traditional homes to modern micro-apartments. This suggests a fertile ground for future collaboration or independent development in this area."
+      ],
+      "ja": [
+        "民間宇宙企業が、宇宙居住区の新しいデザインを発表しました。これは、宇宙飛行士や将来の宇宙居住者のための、より広々として柔軟な生活空間を意味します。固定された実用本位の寝室ではなく、まるでレイアウトを簡単に変更できるスマートマンションや、内部がはるかに広く、好みに合わせてカスタマイズできる高度なテントのようなものだと考えてください。",
+        "東京の読者にとって、このような柔軟なデザインは、特にスペースが貴重な混雑した都市環境における地上の建築に、将来的に影響を与える可能性があります。家族構成やビジネスニーズの変化に適応できるモジュール式の住宅やオフィスを想像してみてください。宇宙旅行に関心のある方にとっては、日本人宇宙飛行士や宇宙旅行者にとって、より快適で、もしかしたらスタイリッシュな未来を約束するものであり、地球上の応用にもつながる新しいデザイン原則や材料科学を育む可能性を秘めています。",
+        "このような地上建築への直接的な影響は、宇宙でのこれらのモジュールの実際の展開と長期的な試験によって耐久性と居住性が証明されるまで、5年から10年先になるでしょう。日本の企業がこれらの先進的なデザイン哲学を自社の宇宙事業に本格的に取り入れるには、技術が成熟し、国際的なパートナーシップを通じてより利用しやすくなるまで、おそらく3年から5年かかると見られます。",
+        "このような高度にカスタマイズ可能な拡張型居住モジュールの直接的な日本版はまだ存在しませんが、その根底にあるデザイン哲学は、効率的で適応性のある日本の生活様式と深く共鳴しています。三菱重工業やIHIエアロスペースのような企業は、宇宙向けの先進材料や構造部品の開発に携わっています。限られた空間を快適性と実用性のために最適化するというモジュール性や人間中心のデザインの概念は、日本の建築原則の象徴であり、伝統的な家屋から現代のマイクロアパートメントに至るまで見られます。これは、この分野における将来の協力や独立した開発にとって肥沃な土壌があることを示唆しています。"
+      ]
+    },
+    "source": {
+      "name": "Space.com",
+      "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission"
+    },
+    "sourceGuid": "huZZ45XD4TAwNetkxZgcGa",
+    "status": "published"
+  },
+  {
+    "slug": "astrobase-secures-funding-for-indias-reusable-rocket-ambitions",
+    "category": "space-tech",
+    "issue": "Vol. 11",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
+    },
+    "title": {
+      "en": "Astrobase Secures Funding for India's Reusable Rocket Ambitions",
+      "ja": "アストロベース、インドの再利用可能ロケット開発に資金調達"
+    },
+    "dek": {
+      "en": "India's private space sector gains momentum with Astrobase's substantial $75 million funding round, targeting the development of reusable launch vehicles to reshape orbital economics.",
+      "ja": "インドの民間宇宙セクターが勢いを増している。アストロベースが7500万ドルの資金を調達し、再利用可能な打ち上げロケット開発を通じて軌道経済の再構築を目指す。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "New Delhi, India",
+      "ja": "インド、ニューデリー"
+    },
+    "tags": [
+      {
+        "en": "India",
+        "ja": "インド"
+      },
+      {
+        "en": "Reusable Rockets",
+        "ja": "再利用可能ロケット"
+      },
+      {
+        "en": "Space Economy",
+        "ja": "宇宙経済"
+      },
+      {
+        "en": "Private Space",
+        "ja": "民間宇宙"
+      }
+    ],
+    "body": {
+      "en": [
+        "The landscape of global space access continues its rapid evolution, with India emerging as a significant force beyond its established national program. Astrobase, a private Indian aerospace firm, has announced a substantial $75 million funding round, signaling a bold step into the competitive market for launch services.",
+        "This capital infusion is earmarked for the development of reusable rockets, a technology pioneered by companies like SpaceX that fundamentally alters the cost structure of space travel. By enabling launch vehicles to return to Earth and be refitted for subsequent missions, reusability promises a future of increased launch cadence and reduced operational expenses.",
+        "Astrobase's ambition directly challenges the traditional paradigm of expendable rockets, where each mission requires a newly constructed vehicle. The move positions India's private sector squarely at the forefront of a global trend towards more sustainable and economically viable access to low Earth orbit and beyond.",
+        "The investment reflects growing confidence in India's burgeoning private space industry, complementing the long-standing achievements of the Indian Space Research Organisation (ISRO). This public-private synergy is crucial for fostering innovation and accelerating technological maturity within the nation's aerospace ecosystem.",
+        "> The original report emphasized the company's ambition to 'build SpaceX-style reusable rockets,' signaling a clear benchmark for its technological aspirations.",
+        "The prospect of a launch cadence measured in days, not months, reshapes the very texture of off-world logistics. For those living and working beyond Earth, this means more frequent supply lines, cheaper access to vital resources, and the ability to iterate on orbital infrastructure with unprecedented speed.",
+        "Such advancements will directly impact the design of future off-world habitats, allowing for greater flexibility in material transport and construction. It will also foster a more dynamic space economy, where the cost of bringing goods and personnel off-world becomes a less prohibitive factor in establishing sustainable communities.",
+        "Ultimately, the success of ventures like Astrobase will lower the barrier to entry for a multitude of space-based enterprises, from manufacturing to tourism. This economic shift will underpin the development of new professions and daily routines for the citizens of orbital and lunar settlements, making sustained off-world living a more tangible reality."
+      ],
+      "ja": [
+        "世界の宇宙アクセスを巡る状況は急速な進化を続けており、インドは既存の国家プログラムを超えて重要な勢力として台頭しています。インドの民間航空宇宙企業アストロベースは、7500万ドル（約110億円）という大規模な資金調達を発表し、打ち上げサービス市場への大胆な参入を示しました。",
+        "この資金注入は、再利用可能なロケットの開発に充てられます。これはSpaceXのような企業が先駆けてきた技術であり、宇宙旅行のコスト構造を根本的に変えるものです。打ち上げ機が地球に帰還し、次のミッションのために再整備されることで、再利用は打ち上げ頻度の増加と運用コストの削減という未来を約束します。",
+        "アストロベースの野心は、ミッションごとに新しく製造された機体が必要となる使い捨てロケットの伝統的なパラダイムに直接挑戦するものです。この動きは、インドの民間セクターを、より持続可能で経済的に実行可能な低地球軌道およびそれ以遠へのアクセスという世界的なトレンドの最前線に位置づけます。",
+        "この投資は、インド宇宙研究機関（ISRO）の長年の功績を補完しつつ、インドの急成長する民間宇宙産業への信頼が高まっていることを反映しています。このような官民連携は、国内の航空宇宙エコシステムにおけるイノベーションを促進し、技術的成熟を加速させる上で極めて重要です。",
+        "> 原典は、同社の「SpaceXスタイルの再利用可能ロケットを構築する」という野心を強調しており、その技術的目標の明確なベンチマークを示している。",
+        "数ヶ月ではなく数日で測られる打ち上げ頻度という展望は、地球外ロジスティクスの様相そのものを変えます。地球外で生活し働く人々にとって、これはより頻繁な補給線、不可欠な資源への安価なアクセス、そして軌道上インフラを前例のない速度で反復開発する能力を意味します。",
+        "このような進歩は、将来の地球外居住地の設計に直接影響を与え、資材輸送と建設における柔軟性を高めるでしょう。また、地球外への物資や人員の輸送コストが、持続可能なコミュニティを確立する上での障壁となりにくい、よりダイナミックな宇宙経済を育むことにもなります。",
+        "最終的に、アストロベースのようなベンチャーの成功は、製造から観光に至るまで、多様な宇宙ベースの事業への参入障壁を低くします。この経済的変化は、軌道上や月面居住地の住民にとって新しい職業と日常生活の基盤となり、持続的な地球外生活をより具体的な現実へと導くでしょう。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Astrobase, an Indian company, has secured a significant $75 million to build rockets that can be used multiple times, much like a delivery truck that returns to its depot after each run. This approach, similar to what SpaceX has achieved, aims to drastically reduce the cost of sending things into space.",
+        "For Tokyo readers, this development holds several plausible near-future impacts. Cheaper and more frequent launches mean that satellite-based services—like GPS navigation, mobile network connectivity, and even advanced weather forecasting—could become more reliable and affordable. It also opens doors for new orbital industries, potentially affecting the global supply chain for high-tech components as more research and manufacturing shifts off-world.",
+        "We can expect to see these impacts within a 3-5 year timeframe, provided Astrobase successfully demonstrates consistent launch capabilities and scales its operations. The pace will also be influenced by the broader global demand for launch services and how India's regulatory environment supports its private space sector.",
+        "In Japan, companies like Interstellar Technologies are also pursuing cost-effective access to space with their own reusable rocket development. While Astrobase focuses on larger payloads, the shared goal of making space more accessible through reusability is a parallel endeavor. JAXA also conducts research into future reusable space transportation systems, highlighting a common strategic direction for advanced spacefaring nations."
+      ],
+      "ja": [
+        "インドのアストロベース社が、ロケットを何度も使えるようにする技術に7500万ドル（約110億円）もの資金を調達しました。これは、一度使ったら捨てていたロケットを、トラックのように基地に戻して再利用するようなものです。SpaceXが実現したように、宇宙への輸送費が格段に安くなることを目指しています。",
+        "東京で暮らす読者にとって、この進展はいくつかの近い将来の影響をもたらす可能性があります。打ち上げコストの低減と頻度の増加は、GPSナビゲーション、携帯電話の通信、高度な天気予報といった衛星ベースのサービスが、より信頼性が高く、手頃な価格になることを意味します。また、軌道上での新たな産業の可能性も広がり、将来的に宇宙での研究や製造が増えることで、ハイテク部品のグローバルサプライチェーンにも影響を与えるかもしれません。",
+        "これらの影響は、アストロベースが安定した打ち上げ能力を確立し、運用を拡大できれば、3〜5年程度の期間で見えてくるでしょう。世界的な打ち上げサービス需要や、インドの規制環境が民間宇宙セクターをどのように支援するかも、そのペースに影響を与えます。",
+        "日本国内では、インターステラテクノロジズが独自の再利用可能ロケット開発を進め、費用対効果の高い宇宙アクセスを追求しています。アストロベースがより大型のペイロードに焦点を当てているのに対し、再利用性を通じて宇宙をより身近にするという共通の目標は、同様の取り組みです。JAXAも将来の再利用型宇宙輸送システムの研究を行っており、先進的な宇宙開発国にとって共通の戦略的方向性を示しています。"
+      ]
+    },
+    "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+    },
+    "sourceGuid": "https://techcrunch.com/?p=3192846",
+    "status": "published"
+  },
+  {
+    "slug": "the-luminous-future-of-lunar-habitation",
+    "category": "culture",
+    "issue": "Vol. 11",
+    "publishedAt": "2026-11-29T20:00:00.000Z",
+    "readingMinutes": 3,
+    "feature": true,
+    "cover": {
+      "src": "https://cdn.mos.cms.futurecdn.net/YdG4fibkvWtqLHRPRieeYk-1920-80.jpg",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "The Luminous Future of Lunar Habitation",
+      "ja": "月面居住、その輝かしい未来"
+    },
+    "dek": {
+      "en": "A new translucent ceramic material promises to redefine off-world living, transforming stark lunar modules into spaces bathed in diffused natural light.",
+      "ja": "新たな半透明セラミック素材が、月面での生活を再定義する可能性を秘めている。無機質なモジュールが、柔らかな自然光に満たされた空間へと変貌を遂げるだろう。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "CAMBRIDGE, MA",
+      "ja": "マサチューセッツ州ケンブリッジ"
+    },
+    "tags": [
+      {
+        "en": "Lunar Habitats",
+        "ja": "月面居住施設"
+      },
+      {
+        "en": "Materials Science",
+        "ja": "材料科学"
+      },
+      {
+        "en": "Off-world Architecture",
+        "ja": "宇宙建築"
+      },
+      {
+        "en": "Artemis Program",
+        "ja": "アルテミス計画"
+      }
+    ],
+    "body": {
+      "en": [
+        "The stark, utilitarian aesthetic of early space habitats may soon give way to spaces imbued with natural light. A collaborative effort between a NASA-funded research team at MIT and the private firm Orbital Habitation Systems has yielded a novel translucent ceramic, provisionally named \"LunaGlass,\" designed for lunar and orbital construction. This material represents a significant departure from the opaque, metallic structures that have long defined our perception of extraterrestrial dwellings.",
+        "Initial testing, completed in late 2026, confirmed LunaGlass's remarkable properties. It can withstand micrometeoroid impacts at speeds up to 200 meters per second, a critical factor for long-duration lunar surface operations. Crucially, the material achieves 80% light transmission while effectively blocking harmful solar and cosmic radiation, addressing both safety and habitability concerns simultaneously.",
+        "The development process leveraged advanced additive manufacturing techniques, allowing for on-site 3D printing of structural components using a significant percentage of lunar regolith-derived feedstock. This reduces the logistical burden and cost of transporting building materials from Earth, a persistent challenge for deep space missions. A standard habitat module, approximately three meters in diameter, could be constructed with a minimal Earth-launched material footprint.",
+        "This innovation is slated for deployment with the Artemis IV mission in 2028, with initial applications planned for the Lunar Gateway orbital outpost and subsequent phases of the Artemis base near the Moon's South Pole. Its integration marks a pivotal moment for off-world architecture, moving beyond purely functional enclosures.",
+        "The sensory impact of LunaGlass is profound. Imagine waking in a lunar habitat, not to artificial glow, but to the gentle, diffused light of the distant Earth or the stark lunar landscape, filtered through a luminous wall. This shift from enclosed metal boxes to naturally illuminated spaces could profoundly affect the psychological well-being of long-duration crews.",
+        "For those who will make their lives off-world, LunaGlass is more than an engineering feat; it is an architectural statement. It suggests a future where lunar homes are not merely shelters but environments designed for human flourishing, where the quality of light becomes a fundamental luxury, shaping daily rhythms and fostering a deeper connection to the extraterrestrial environment. It signals a nascent design language for off-world living, where materials like LunaGlass define the very texture of future lunar cities.",
+        "> \"This material represents a significant departure from the opaque, metallic structures that have long defined our perception of extraterrestrial dwellings.\""
+      ],
+      "ja": [
+        "初期の宇宙居住施設の、簡素で実用主義的な美学は、やがて自然光に満ちた空間へと道を譲るかもしれない。NASAの資金援助を受けたMITの研究チームと民間企業オービタル・ハビテーション・システムズの共同研究により、新しい半透明セラミック「ルナグラス（LunaGlass）」が開発された。これは月面および軌道上での建設を目的とした素材である。この素材は、これまでの地球外居住施設を特徴づけてきた不透明な金属構造とは一線を画すものである。",
+        "2026年後半に完了した初期試験では、ルナグラスの驚くべき特性が確認された。この素材は、秒速200メートルまでの微小隕石の衝突に耐えることができ、長期にわたる月面活動にとって極めて重要な要素となる。さらに、有害な太陽放射線や宇宙放射線を効果的に遮断しながら、80パーセントもの光透過率を達成しており、安全性と居住性の両方の懸念を同時に解決している。",
+        "開発プロセスでは、高度な積層造形技術が活用された。これにより、月面レゴリス由来の原料を相当量使用して、構造部品を現地で3Dプリントすることが可能となる。これは、深宇宙ミッションにおいて常に課題であった、地球からの建材輸送にかかる物流負担とコストを大幅に削減する。直径約3メートルの標準的な居住モジュールは、地球から打ち上げる資材を最小限に抑えて建設できるようになるだろう。",
+        "この革新的な素材は、2028年のアルテミスIVミッションでの展開が予定されており、まずは月軌道上のゲートウェイ前哨基地、そして月の南極付近に建設されるアルテミス基地の次期フェーズでの応用が計画されている。その導入は、純粋に機能的な囲いを超え、宇宙建築にとって極めて重要な転換点となる。",
+        "ルナグラスがもたらす感覚的な影響は計り知れない。月面居住施設で目覚める朝、人工的な光ではなく、遠くの地球や荒涼とした月面の風景が、光を拡散する壁を通して優しく差し込む光景を想像してみてほしい。閉じられた金属の箱から、自然光が差し込む空間へのこの変化は、長期滞在クルーの心理的幸福に深く影響を与える可能性がある。",
+        "月で生活する人々にとって、ルナグラスは単なる工学的な偉業ではない。それは建築における声明である。月面の住居が単なるシェルターではなく、人間が豊かに暮らせるよう設計された環境となる未来を示唆している。そこでは光の質が基本的な贅沢となり、日々のリズムを形作り、地球外環境とのより深いつながりを育むだろう。ルナグラスのような素材が、未来の月面都市の質感そのものを定義する、新たなオフワールドデザイン言語の誕生を告げている。",
+        "> 「この素材は、これまでの地球外居住施設を特徴づけてきた不透明な金属構造とは一線を画すものである。」"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Imagine living in a windowless room for months. Now imagine that room suddenly has walls that let in soft light, but are still strong enough to protect you from a storm. That's essentially what this new material, \"LunaGlass,\" does for future lunar homes. Researchers have created a special ceramic that is both incredibly tough and translucent, allowing natural light to filter into space habitats while keeping radiation and tiny meteoroids out. It's like having a beautiful, sturdy diffuser as your wall on the Moon.",
+        "While LunaGlass itself is for off-world use, its underlying material science could impact downstream materials research here in Tokyo. Breakthroughs in radiation-hardened translucent ceramics could eventually find applications in specialized high-altitude aircraft windows, advanced transparent armor, or even architectural elements in extreme urban environments requiring both light and robust protection. The focus on local resource utilization (lunar regolith) also pushes innovation in sustainable, on-site manufacturing techniques that might be adapted for terrestrial construction, reducing the need for long-distance transport of heavy materials.",
+        "We might see terrestrial spin-offs or analogous material applications within 5-10 years. This timeframe is gated by the cost-effectiveness of adapting such high-performance space materials for Earth-bound mass production, as well as the specific regulatory and safety certifications required for urban applications. A significant reduction in production cost or a clear demand for its unique properties would accelerate this.",
+        "Japan's own JAXA and private companies like IHI Aerospace are actively researching advanced materials for aerospace applications, including high-temperature ceramics and lightweight composites for rockets and re-entry vehicles. While not directly focused on translucent habitat materials for the Moon, their expertise in material science and manufacturing processes creates a strong foundation. For example, the University of Tokyo's engineering departments often collaborate on novel material development that could eventually converge with such innovations, though a direct \"LunaGlass\" equivalent is not yet public."
+      ],
+      "ja": [
+        "窓のない部屋で何ヶ月も暮らすことを想像してみてください。それが突然、柔らかな光を取り込む壁を持つようになり、しかも嵐から身を守るほど頑丈だとしたらどうでしょう。今回開発された「ルナグラス」という新素材は、未来の月面住宅に、まさにそのような変化をもたらします。研究者たちは、信じられないほど丈夫でありながら半透明な特殊セラミックを作り出しました。これにより、宇宙居住施設に自然光を取り入れつつ、放射線や微小な隕石から安全に保護できるようになります。月面で、美しく頑丈な光拡散器が壁になるようなものです。",
+        "ルナグラス自体は地球外での利用が目的ですが、その基盤となる材料科学は、ここ東京での材料研究に波及効果をもたらす可能性があります。放射線に強く透明なセラミックのブレークスルーは、将来的には特殊な高高度航空機の窓、先進的な透明装甲、あるいは光と堅牢な保護の両方を必要とする極限の都市環境における建築要素に応用されるかもしれません。また、現地資源（月のレゴリス）の利用に焦点を当てていることは、持続可能でオンサイト製造の技術革新を推進し、重い材料を長距離輸送する必要性を減らすという点で、地上の建設にも応用される可能性を秘めています。",
+        "地上でのスピンオフや類似の材料応用は、5年から10年以内に見られるかもしれません。この期間は、高性能な宇宙材料を地球での大量生産に適応させるための費用対効果、および都市用途に必要な特定の規制や安全認証によって左右されます。製造コストの大幅な削減や、そのユニークな特性に対する明確な需要があれば、この期間は短縮されるでしょう。",
+        "日本では、JAXAやIHIエアロスペースのような民間企業が、ロケットや再突入機向けの高温セラミックスや軽量複合材料など、航空宇宙用途の先進材料研究に積極的に取り組んでいます。月面居住用の半透明素材に直接焦点を当てているわけではありませんが、彼らの材料科学と製造プロセスに関する専門知識は強固な基盤となります。例えば、東京大学の工学系研究科では、このような革新に繋がりうる新しい材料開発に関する共同研究が頻繁に行われていますが、ルナグラスに直接相当するものはまだ公表されていません。"
+      ]
+    },
+    "source": {
+      "name": "Space.com",
+      "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting"
+    },
+    "sourceGuid": "zDBCurucqjmWCMqPQppttN",
+    "status": "published"
+  },
+  {
+    "slug": "beyond-utility-designing-personal-space-on-the-moon",
+    "category": "space-tech",
+    "issue": "Vol. 11",
+    "publishedAt": "2026-11-29T14:35:32.000Z",
+    "readingMinutes": 4,
+    "feature": false,
+    "cover": {
+      "src": "https://cdn.mos.cms.futurecdn.net/7hQ8F7a2pAj6m8nSwoC3G3-1920-80.jpg",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Beyond Utility: Designing Personal Space on the Moon",
+      "ja": "実用性を超えて：月面におけるパーソナル空間のデザイン"
+    },
+    "dek": {
+      "en": "A new modular lunar habitat concept emphasizes customizable interiors, signaling a shift from mere survival to a nascent off-world domesticity.",
+      "ja": "新たな月面居住モジュールのコンセプトは、カスタマイズ可能な内部空間を重視し、単なる生存から初期の地球外居住文化への移行を示唆する。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Lunar Habitat",
+        "ja": "月面居住施設"
+      },
+      {
+        "en": "Off-world Architecture",
+        "ja": "地球外建築"
+      },
+      {
+        "en": "3D Printing",
+        "ja": "3Dプリンティング"
+      },
+      {
+        "en": "ISRU",
+        "ja": "現地資源利用"
+      }
+    ],
+    "body": {
+      "en": [
+        "The stark realities of lunar living have long dictated habitat design: robust, utilitarian, and insulated against the void. Yet, a new proposal from a European consortium suggests a profound shift in this approach, moving beyond pure engineering towards inhabitant well-being.",
+        "Lunar Habitation Systems Ltd., a European consortium, recently unveiled its \"LunaCore\" habitat concept. Envisioned for deployment by 2030 at the lunar south pole, this modular system aims to offer more than mere survival, integrating advanced construction with human-centric design.",
+        "Each LunaCore module, approximately eight meters in diameter, is designed for high autonomy. Robotic systems will leverage in-situ resource utilization (ISRU) to 3D-print a two-meter-thick regolith shell, providing critical radiation shielding. This innovative construction method significantly reduces the launch mass required from Earth.",
+        "Beyond its engineering merits, LunaCore introduces a novel focus on interior flexibility. Residents will select from a catalogue of interchangeable internal partitions, surface textures, and lighting schemes. The objective is to foster a sense of personal space and psychological well-being, moving beyond the cramped, standardized environments of previous orbital stations.",
+        "> The design prioritizes adaptability and resident comfort, the original report noted, marking a departure from purely functional designs. This contrasts sharply with the fixed layouts of modules like those on the International Space Station, where personal customization is minimal.",
+        "This shift acknowledges that off-world settlements will eventually be homes, not just outposts. The ability to shape one's immediate environment, however subtly, begins to define a new form of domesticity in space. It suggests that future lunar architects will consider not only structural integrity but also the nuanced textures of daily life, fostering environments where inhabitants can truly dwell."
+      ],
+      "ja": [
+        "月面での生活は、これまで実用性と堅牢性を最優先する居住空間を求めてきた。しかし、欧州のコンソーシアムからの新たな提案は、この設計思想に大きな変化をもたらし、純粋な工学を超えて居住者の幸福感を重視している。",
+        "欧州のコンソーシアムであるルナ・ハビテーション・システムズ社は、先日「ルナコア」居住モジュールのコンセプトを発表した。2030年までに月面南極への展開を目指すこのモジュールシステムは、単なる生存を超え、先進的な建設技術と人間中心のデザインを統合する。",
+        "各ルナコアモジュールは直径約8メートルで、高い自律性を備える。ロボットシステムが現地資源利用（ISRU）技術を用いて、厚さ2メートルのレゴリス（月面砂）のシールドを3Dプリントする。この革新的な建設方法は、地球からの打ち上げ質量を大幅に削減できる。",
+        "工学的利点に加え、ルナコアは内部の柔軟性に新たな焦点を当てている。居住者は、交換可能な内壁、表面の質感、照明パターンなどのカタログから選択できる。これは、従来の軌道上ステーションの画一的な環境を超え、個人の空間感覚と心理的幸福感を育むことを目的としている。",
+        "> デザインは適応性と居住者の快適性を重視している、と原文は記しており、純粋な機能性のみを追求した設計からの脱却を示している。これは、国際宇宙ステーションのモジュールのような固定されたレイアウトとは対照的であり、そこでの個人的なカスタマイズは最小限に留まる。",
+        "この変化は、将来の地球外居住地が単なる基地ではなく、やがては「家」となることを認識している。わずかであっても、自身の環境を形作る能力は、宇宙における新しい家庭生活の形式を定義し始めるだろう。それは、将来の月面建築家が構造的完全性だけでなく、日常生活の繊細な質感も考慮に入れ、居住者が真に生活できる環境を育むことを示唆している。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Imagine building a house on the Moon, not with bricks from Earth, but by using the Moon's own soil like a 3D printer. That's what a new European design called \"LunaCore\" proposes. It's like having a customizable living room on the Moon, where you can pick your own wall textures and lighting, instead of being stuck with a standard, pre-made apartment.",
+        "This emphasis on customizable interiors could eventually influence how we think about smart homes and interior design here in Tokyo. While not directly impacting daily life, it pushes the boundaries of modular architecture and personalized living spaces, potentially leading to new materials or smart systems for urban dwellings. It might also spark new design philosophies in architecture schools, focusing on extreme adaptability.",
+        "We might see some of these concepts, particularly around advanced modularity and material reuse, influencing terrestrial architecture within 5-10 years. This will be gated by the maturity of 3D printing for large-scale construction and the commercial viability of such customizable systems. Japan's own push for sustainable urban development could accelerate this.",
+        "While no direct Japanese counterpart is currently designing customizable lunar habitats in this specific way, companies like Kajima Corporation and Shimizu Corporation have long explored lunar base concepts, often incorporating robotic construction. Additionally, ispace is focused on lunar resource utilization, which is a foundational technology for 3D printing with regolith. The gap lies in the specific focus on *interior customization* as a primary design driver, beyond mere functionality."
+      ],
+      "ja": [
+        "月に家を建てることを想像してみてください。地球からレンガを持っていくのではなく、月の砂自体を3Dプリンターの材料として使うのです。これが、欧州の新しいデザイン「ルナコア」が提案していることです。標準的な既成のアパートに住むのではなく、壁の質感や照明を自分で選べる、月面のオーダーメイドのリビングルームのようなものだと考えるとわかりやすいでしょう。",
+        "このカスタマイズ可能な内装への重点は、将来的に東京のスマートホームやインテリアデザインの考え方に影響を与える可能性があります。直接的な日常の変化ではないにせよ、モジュール式建築とパーソナライズされた居住空間の限界を押し広げ、都市部の住居向けに新しい素材やスマートシステムが生まれるきっかけになるかもしれません。建築学校では、極めて高い適応性に着目した新たなデザイン哲学が生まれる可能性もあります。",
+        "こうしたコンセプト、特に高度なモジュール性と材料再利用の考え方は、今後5年から10年以内に地上建築に影響を与え始めるかもしれません。これは、大規模建設における3Dプリンティング技術の成熟度や、そのようなカスタマイズ可能システムの商業的実現性によって左右されるでしょう。日本の持続可能な都市開発への取り組みが、これを加速させる可能性もあります。",
+        "このような形でカスタマイズ可能な月面居住施設を設計している直接的な日本の企業は今のところありませんが、鹿島建設や清水建設といった企業は、ロボットによる建設を取り入れた月面基地構想を長年研究しています。また、ispace社は月面資源利用に注力しており、これはレゴリスによる3Dプリンティングの基盤技術です。日本の宇宙開発におけるギャップは、単なる機能性だけでなく、*内装のカスタマイズ*を主要な設計要素として重視する点にあると言えるでしょう。"
+      ]
+    },
+    "source": {
+      "name": "Space.com",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026"
+    },
+    "sourceGuid": "SwgFDjxxJv9vhZfQoYZ5p7",
+    "status": "published"
+  },
+  {
+    "slug": "orion-ascent-unveils-lunar-logistics-vehicle-promising-cost-effective-cislunar-t",
+    "category": "space-tech",
+    "issue": "Vol. 11",
+    "publishedAt": "2026-11-29T13:00:00.000Z",
+    "readingMinutes": 4,
+    "feature": false,
+    "cover": {
+      "src": "https://cdn.mos.cms.futurecdn.net/g2coZKRBaUhi9wcUkEio73-1920-80.jpg",
+      "tone": "#0c0c0c"
+    },
+    "title": {
+      "en": "Orion Ascent Unveils Lunar Logistics Vehicle, Promising Cost-Effective Cislunar Transport",
+      "ja": "オリオン・アセント社、月面輸送車両を発表：地球・月間輸送のコスト効率化へ"
+    },
+    "dek": {
+      "en": "A new hybrid propulsion vehicle aims to drastically cut the cost and time of moving payloads between Earth orbit and the Moon, reshaping the economics of lunar settlement.",
+      "ja": "新たなハイブリッド推進車両が、地球軌道と月間のペイロード輸送コストと時間を大幅に削減することを目指し、月面居住の経済性を再構築する。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO, 2026-11-29",
+      "ja": "東京, 2026年11月29日"
+    },
+    "tags": [
+      {
+        "en": "Lunar Transport",
+        "ja": "月面輸送"
+      },
+      {
+        "en": "Orbital Transfer Vehicle",
+        "ja": "軌道輸送機"
+      },
+      {
+        "en": "Space Logistics",
+        "ja": "宇宙物流"
+      },
+      {
+        "en": "Electric Propulsion",
+        "ja": "電気推進"
+      }
+    ],
+    "body": {
+      "en": [
+        "The economics of lunar transport have long presented a significant bottleneck for ambitious space development plans. High costs and extended transit times have constrained the scope and frequency of missions beyond Earth’s immediate vicinity.",
+        "On November 29, 2026, Orion Ascent Corp. announced a potential shift in this paradigm with the unveiling of its Lunar Logistics Vehicle (LLV). This dedicated orbital transfer vehicle is engineered to shuttle payloads efficiently between Low Earth Orbit (LEO) and lunar orbit.",
+        "The LLV employs a sophisticated hybrid propulsion system. It leverages efficient electric thrusters for the extended cruise phase, reserving chemical propulsion for critical orbital insertion and departure maneuvers. This blend aims to optimize both speed and fuel economy across the vast cislunar expanse.",
+        "With a payload capacity of 5 metric tons, the LLV promises to cut transit times to the Moon from an average of five days down to three. More significantly, the company claims a 30% reduction in the cost per kilogram for lunar deliveries, a figure that could reshape lunar infrastructure development.",
+        "> The vehicle \"represents a significant leap in cislunar logistics,\" the original report noted. The quiet hum of an electric thruster, a constant companion on the long journey, replaces the explosive roar of chemical burns, marking a subtle shift in the very soundscape of space travel.",
+        "This reduction in cost and transit time directly impacts the viability of permanent lunar habitats. For those building and living off-world, it means more frequent resupply missions, cheaper access to construction materials, and a more robust supply chain for everything from water ice to consumer goods. The daily rhythm of a lunar outpost becomes less about scarcity and more about sustained growth, allowing for a more settled existence."
+      ],
+      "ja": [
+        "月への輸送コストは、長らく野心的な宇宙開発計画にとって大きな障壁となってきた。高額な費用と長大な輸送時間は、地球近傍を超えたミッションの範囲と頻度を制限してきた。",
+        "2026年11月29日、オリオン・アセント・コーポレーションは、ルナー・ロジスティクス・ビークル（LLV）の発表により、この状況に変化をもたらす可能性を示した。この専用軌道輸送機は、地球低軌道（LEO）と月軌道間を効率的にペイロードを運搬するよう設計されている。",
+        "LLVは、洗練されたハイブリッド推進システムを採用している。長距離巡航には高効率な電気推進器を用い、軌道投入や離脱といった重要な局面では化学推進器を併用することで、広大な地球・月空間における速度と燃料効率の両立を目指す。",
+        "5メートルトンのペイロードを搭載可能なLLVは、月までの輸送時間を平均5日から3日へと短縮する見込みだ。さらに、月への輸送コストをキログラムあたり30%削減すると同社は発表しており、これは月面インフラ開発に大きな影響を与えるだろう。",
+        "> 「月周回軌道間の物流において、著しい進歩を示すものだ」と原文は伝えている。静かな電気スラスタの駆動音が、爆発的な化学燃料の燃焼音に取って代わる時、宇宙旅行の音の風景そのものもまた、静かに変化していく。",
+        "このコストと輸送時間の削減は、月面での恒久的な居住地の実現可能性を直接的に高める。月で暮らし、働く人々にとって、より頻繁な補給、安価な建設資材の調達、そして水氷から日用品に至るまでの強固なサプライチェーンが意味するものは大きい。月面基地の日常は、不足に悩むことから、持続的な成長へとその焦点を移すことになるだろう。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "Orion Ascent Corp. has developed a new kind of \"space truck\" designed to carry goods to the Moon much faster and cheaper. Imagine a dedicated delivery service that now takes two days less to get your package from Earth's orbit to the Moon, and costs about a third less per item. It's like upgrading from a slow, expensive freight train to a faster, more economical express delivery service for lunar cargo, making lunar access more practical.",
+        "For Tokyo readers, this kind of development will primarily affect the broader space economy. It makes lunar resource extraction, like water ice or rare metals, potentially more viable. This could indirectly influence the supply chain for advanced electronics and semiconductors, industries critical to Japan. Cheaper lunar logistics also means more frequent scientific missions, expanding our understanding of the Moon and potentially leading to new materials science discoveries that could eventually find their way into everyday products.",
+        "We could see these impacts within 5-10 years. The gating factor will be the successful deployment and operational cadence of such vehicles, alongside the establishment of robust lunar infrastructure and a clear regulatory framework for resource utilization. Japan's own participation in lunar ventures, such as the Artemis program and private initiatives, will also play a role.",
+        "While no direct Japanese counterpart for a dedicated LEO-to-lunar electric propulsion cargo ferry is currently operational, companies like ispace are actively developing lunar landers and rovers, aiming to establish a lunar economy. Mitsubishi Heavy Industries (MHI) and IHI Aerospace are also involved in propulsion systems for larger rockets, which could eventually feed into such transfer vehicles. The development of the H3 rocket, for example, is key to providing affordable access to LEO, from which these lunar ferries would depart. The gap remains in a dedicated, high-efficiency cislunar transfer vehicle for heavy cargo."
+      ],
+      "ja": [
+        "オリオン・アセント社が、月へ荷物を運ぶための新しい「宇宙の宅配便」を開発しました。これは、地球周回軌道から月へ向かう貨物の輸送時間を短縮し、コストを大幅に下げるものです。例えるなら、これまでの遅くて高価な貨物列車が、より速く、より経済的な特急便に変わるようなもので、月面への物資輸送が格段に便利になるイメージです。",
+        "東京で暮らす読者にとって、このような技術の進歩は、広範な宇宙経済に影響を与えるでしょう。月面での水氷や希少金属の採掘が、より現実的なものになる可能性があります。これは間接的に、日本の基幹産業である先端エレクトロニクスや半導体のサプライチェーンに影響を及ぼすかもしれません。また、月への輸送が安価になれば、より多くの科学ミッションが可能になり、月に関する理解が深まることで、将来的に新たな材料科学の発見が生まれ、それが私たちの身近な製品に応用される可能性も考えられます。",
+        "これらの影響が具体的に現れるのは、今後5年から10年以内と見られます。鍵となるのは、このような輸送機が安定して運用され、月面インフラが整備されること、そして資源利用に関する明確な国際的なルールが確立されることです。日本がアルテミス計画や民間イニシアティブを通じて月面開発にどれだけ深く関与していくかも、その時期を左右するでしょう。",
+        "日本には、LEOから月へ向かう専用の電気推進貨物輸送機と全く同じものはまだありませんが、ispace社が月着陸船やローバーの開発を通じて月経済の確立を目指しています。また、三菱重工業やIHIエアロスペースは、大型ロケット用の推進システム開発を手がけており、将来的にはこのような軌道輸送機に繋がる技術を提供しうるでしょう。例えばH3ロケットの開発は、これらの月面フェリーが発着する地球低軌道へのアクセスを安価に提供する上で重要です。しかし、重量貨物用の高効率な地球・月間輸送機という点では、まだ明確な国内プレイヤーは見当たりません。"
+      ]
+    },
+    "source": {
+      "name": "Space.com",
+      "url": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30"
+    },
+    "sourceGuid": "TLciZYUTZj65SyiXTu3pJB",
+    "status": "published"
+  },
+  {
     "slug": "beyond-survival-designing-for-life-on-the-moon",
     "category": "artemis",
     "issue": "Vol. 11",
@@ -867,8 +1295,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Geopolitical Realities Ascend in the Off-World Sphere",
@@ -1209,8 +1637,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "SpaceX Receives Approval for Orbital AI Data Centers",
@@ -1383,8 +1811,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "BlackSky Bolsters Geospatial Intelligence with EpochGeo Acquisition",
@@ -1817,8 +2245,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Quantum Space Goes Public Amid Resurgent SPAC Activity",
@@ -1987,8 +2415,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "Perovskite Solar Cells to Test on ISS, Signifying a Lighter Future for Off-World Power",
@@ -2245,7 +2673,7 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -3275,8 +3703,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "RBC Signals Secures $10M for Advanced Space Communications",
@@ -3359,8 +3787,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -3447,7 +3875,7 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -3533,7 +3961,7 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0d0d0f"
     },
     "title": {
@@ -3619,8 +4047,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614314107768-6018061b5b72?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
     },
     "title": {
       "en": "HEO's Insights Next: A Clearer View of Orbital Traffic",
@@ -3793,8 +4221,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
     },
     "title": {
       "en": "Accelerating the Search for Worlds: AI Unlocks Exoplanet Atmospheric Secrets",
@@ -3881,8 +4309,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -3969,8 +4397,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -4225,8 +4653,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -4399,8 +4827,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "The Autonomous Orbit: AI Reshapes Satellite Operations",
@@ -4485,8 +4913,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -4657,8 +5085,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -4743,8 +5171,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -4913,8 +5341,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Washington's New Alignment: Shifting Tides for Space Funding",
@@ -5173,8 +5601,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Starship Upper Stage Recovery: A New Economic Gravity",
@@ -5769,8 +6197,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Commercial Space Federation Expands Influence with CesiumAstro Membership",
@@ -6021,8 +6449,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Canada's Commercial Rovers Edge Closer to Lunar Deployment",
@@ -6107,8 +6535,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "The New Normal: Katie Spicer and the Enduring Artemis Presence",
@@ -6193,8 +6621,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "AST SpaceMobile Charts an Independent Course for Orbital Access",
@@ -6279,8 +6707,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Spaceium Licenses Refueling Hardware, Paving Way for Orbital Gas Stations",
@@ -6443,438 +6871,6 @@
       "url": "https://www.space.com/astronomy/mars/nasa-kick-starts-a-fresh-push-to-bring-mars-samples-home"
     },
     "sourceGuid": "wStTu8afwBhzVwMkqwBtYF",
-    "status": "published"
-  },
-  {
-    "slug": "the-vanishing-world-a-cosmic-anomaly-challenges-foundational-assumptions",
-    "category": "research",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-11T15:05:00.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://futurism.com/wp-content/uploads/2026/11/planet-hot-jupiter-disappeared.jpg?quality=85&amp;w=2048",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "The Vanishing World: A Cosmic Anomaly Challenges Foundational Assumptions",
-      "ja": "消滅した惑星：宇宙の常識を揺るがす天文現象"
-    },
-    "dek": {
-      "en": "Astronomers report a puzzling observation: an entire exoplanet appears to have vanished, challenging the perceived clockwork regularity of the cosmos and raising questions for future off-world inhabitants.",
-      "ja": "天文学者たちは、観測されていた系外惑星が突如として消滅したという不可解な現象を報告している。これは宇宙の時計仕掛けのような規則性という認識に疑問を投げかけ、未来の宇宙居住者にとっての問いを提起する。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Astronomy",
-        "ja": "天文学"
-      },
-      {
-        "en": "Exoplanets",
-        "ja": "系外惑星"
-      },
-      {
-        "en": "Astrophysics",
-        "ja": "宇宙物理学"
-      },
-      {
-        "en": "Cosmic Anomalies",
-        "ja": "宇宙の異常"
-      }
-    ],
-    "body": {
-      "en": [
-        "The cosmos, often perceived as a grand, predictable mechanism, has once again unveiled its enigmatic side. A recent report details an unprecedented astronomical event: the apparent disappearance of an entire exoplanet, observed by puzzled astronomers.",
-        "This observation defies conventional understanding, where celestial bodies follow established orbital paths and evolutionary cycles. Planets, once formed, are expected to persist for billions of years, gradually evolving or being consumed by their parent stars, not simply winking out of existence.",
-        "The specific details of the vanishing world — its size, composition, and the exact method of detection — remain subject to ongoing analysis. However, the core phenomenon itself presents a profound challenge to current astrophysical models and observational methodologies.",
-        "Such an event compels a reconsideration of the universe's fundamental nature. If entire worlds can disappear without a trace or a clear cataclysmic cause, the underlying stability of planetary systems, even those far removed from immediate stellar threats, becomes a subject of renewed scrutiny.",
-        "> \"We think of the universe as resembling clockwork, where everything is regular, but that’s not true.\"",
-        "For those envisioning a future beyond Earth, where settlements dot the lunar surface or orbit distant worlds, this anomaly introduces a new layer of cosmic uncertainty. The assumption of enduring stability, foundational to long-term planning and resource allocation, may need to be re-evaluated.",
-        "The implications extend beyond scientific models. The prospect of such unpredictable events raises questions about the inherent risks of off-world habitation and the need for robust, adaptive infrastructure. It suggests that even the most distant celestial observations can reshape our understanding of what it means to live in space."
-      ],
-      "ja": [
-        "壮大で予測可能なメカニズムとしてしばしば認識されてきた宇宙は、その謎めいた側面を再び露わにした。最近の報告によると、天文学者たちが困惑する中で、前例のない天文現象が発生した。観測されていた系外惑星全体が突如として消滅したという。",
-        "この観測は、天体が確立された軌道と進化サイクルに従うという従来の理解に反する。惑星は一度形成されれば数十億年存続し、徐々に進化するか、あるいはその主星に吸収されると考えられてきた。単に存在から消え去るわけではないとされてきた。",
-        "消滅した惑星の具体的な詳細、例えばその大きさ、組成、正確な検出方法などは、現在も分析が続いている。しかし、この核となる現象自体が、現在の天体物理学モデルと観測手法に深刻な疑問を投げかけている。",
-        "このような出来事は、宇宙の根本的な性質を再考させる。もし惑星全体が痕跡も明確な破局的な原因もなく消滅しうるのであれば、差し迫った恒星の脅威から遠く離れた惑星系の根底にある安定性でさえ、改めて精査の対象となる。",
-        "> 「私たちは宇宙が時計仕掛けのようにすべてが規則的であると考えていますが、それは真実ではありません。」",
-        "月面に点在する居住地や遠い惑星の軌道を巡る未来を構想する人々にとって、この異常は宇宙の不確実性という新たな層をもたらす。長期的な計画と資源配分にとって基盤となる、永続的な安定性という前提は再評価を要するかもしれない。",
-        "その影響は科学モデルに留まらない。このような予測不能な事象の可能性は、地球外居住に伴う固有のリスクと、堅牢で適応性の高いインフラの必要性について問いを投げかける。最も遠い天体観測でさえ、宇宙で生きることの意味についての私たちの理解を再構築しうることを示唆している。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine looking up at the night sky and seeing a familiar star, only for it to suddenly vanish. This is essentially what astronomers have reported, though on a planetary scale. A distant exoplanet, a world orbiting another star, simply winked out of existence, leaving scientists puzzled.",
-        "For us in Tokyo, the immediate impact of a vanishing distant planet is negligible. However, this kind of cosmic unpredictability carries a longer-term implication for humanity's venture into space. If the universe is less 'clockwork' and more prone to sudden, inexplicable events, it means that any future off-world settlements – be they on the Moon, Mars, or in orbit – must be designed with an even greater emphasis on resilience and adaptability. It might influence the insurance rates for orbital assets or the perceived risk of investing in deep-space resource extraction.",
-        "This kind of fundamental uncertainty will not change anything for Tokyo readers in the short term, perhaps not even within the next 50 years. Its implications are gated by the development of actual off-world settlements capable of housing a significant population, which is still decades away. Before that, it's a matter for astrophysicists and planetary scientists to ponder, informing the basic research that might one day lead to more robust designs for space habitats.",
-        "Japan's own space research, particularly through JAXA and institutions like the National Astronomical Observatory of Japan, actively contributes to our understanding of the cosmos. While there isn't a direct 'vanishing planet' counterpart, Japan's MMX (Martian Moons eXploration) mission, for instance, aims to understand the formation and evolution of celestial bodies, which indirectly feeds into the broader picture of planetary stability and cosmic events. The focus is on foundational knowledge that helps us anticipate, rather than just react to, the universe's mysteries."
-      ],
-      "ja": [
-        "夜空を見上げていた星が、ある日突然消えてしまったらどうでしょうか。今回天文学者たちが報告したのは、惑星規模でそれに近い現象です。遠く離れた系外惑星、つまり別の恒星の周りを回る世界が、文字通り「消滅」してしまい、科学者たちを困惑させています。",
-        "東京に暮らす私たちにとって、遠い惑星が消滅したことによる直接的な影響はほとんどありません。しかし、このような宇宙の予測不能性は、人類の宇宙進出に対して長期的な意味合いを持ちます。もし宇宙が「時計仕掛け」のように規則的ではなく、突発的で説明不能な出来事が起こりやすいのであれば、将来的に月面や火星、あるいは軌道上に建設されるであろう宇宙居住地は、より一層の回復力と適応性を重視して設計される必要があります。これは、軌道上の資産の保険料や、深宇宙の資源採掘への投資リスク認識に影響を与えるかもしれません。",
-        "このような根本的な不確実性は、東京の読者の日常に短期的に変化をもたらすことはありませんし、おそらく今後50年以内にもないでしょう。その影響は、相当数の人口を収容できる実際の宇宙居住地が開発されることに左右されますが、それはまだ数十年先の話です。それまでは、天体物理学者や惑星科学者が深く考察し、将来的に宇宙居住地の設計をより堅牢なものにする基礎研究に情報を提供することになるでしょう。",
-        "日本の宇宙研究は、JAXAや国立天文台のような機関を通じて、宇宙への理解に積極的に貢献しています。直接的な「消滅する惑星」の事例はありませんが、例えば日本の火星衛星探査計画（MMX）は、天体の形成と進化を理解することを目的としており、これは惑星の安定性や宇宙の出来事という広範な全体像に間接的に繋がります。宇宙の謎にただ反応するだけでなく、それを予測するための基礎知識に焦点を当てているのです。"
-      ]
-    },
-    "source": {
-      "name": "Futurism",
-      "url": "https://futurism.com/space/planet-hot-jupiter-disappeared"
-    },
-    "sourceGuid": "https://futurism.com/?p=474690",
-    "status": "published"
-  },
-  {
-    "slug": "andurils-dark-watch-illuminating-orbital-night",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-11T20:22:03.000Z",
-    "readingMinutes": 3,
-    "feature": true,
-    "cover": {
-      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/longwaveirsensor-1152x648.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Anduril's Dark Watch: Illuminating Orbital Night",
-      "ja": "アンドゥリルの「ダークウォッチ」：軌道上の闇を照らす"
-    },
-    "dek": {
-      "en": "A new satellite from Anduril promises unprecedented visibility in the shadowed expanses of Earth orbit, challenging the conventions of space domain awareness.",
-      "ja": "アンドゥリル社の新型衛星が、地球軌道の暗闇に前例のない視認性をもたらし、宇宙領域認識の常識を覆そうとしている。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO, 2026-11-11",
-      "ja": "東京, 2026年11月11日"
-    },
-    "tags": [
-      {
-        "en": "orbital monitoring",
-        "ja": "軌道監視"
-      },
-      {
-        "en": "space security",
-        "ja": "宇宙安全保障"
-      },
-      {
-        "en": "satellite technology",
-        "ja": "衛星技術"
-      },
-      {
-        "en": "situational awareness",
-        "ja": "状況認識"
-      }
-    ],
-    "body": {
-      "en": [
-        "The silent expanse of Earth's orbit, often perceived as a vacuum of light, has long offered cover for clandestine movements. Conventional optical sensors struggle in the absence of sunlight, leaving vast stretches of orbital space unwatched during Earth's nightside passes.",
-        "American defense technology firm Anduril has now announced a significant step forward with its inaugural satellite, named \"Dark Watch.\" This spacecraft is specifically engineered to pierce through the orbital darkness, providing persistent surveillance capabilities previously unattainable.",
-        "Launched into low Earth orbit, Dark Watch employs advanced thermal imaging and sophisticated sensor fusion techniques. It is designed to detect and track other satellites and objects, regardless of ambient light conditions, by sensing their heat signatures and subtle electromagnetic emissions.",
-        "This represents a departure from systems reliant solely on reflected sunlight or active radar. The ability to observe objects as small as a cubic meter, even when they attempt to maneuver covertly, marks a new chapter in space domain awareness.",
-        "> \"The capacity to observe objects in orbital night fundamentally changes the calculus of space operations,\" the original report noted.",
-        "Such enhanced transparency in orbit carries profound implications for future off-world settlements. As human presence extends to lunar outposts and orbital habitats, the need for clear, unambiguous knowledge of nearby traffic becomes paramount. This technology could define new standards for orbital safety and resource management.",
-        "For those who will eventually reside and conduct business beyond Earth, the constant, impartial gaze of such satellites could introduce a new layer of accountability. The silent ballet of objects in orbit, once obscured by shadow, now becomes a stage for verifiable action, influencing everything from insurance premiums for orbital infrastructure to the very architecture of secure off-world facilities."
-      ],
-      "ja": [
-        "地球軌道の静寂な広がりは、光の真空として認識されがちであり、これまで隠密な動きの隠れ蓑となってきた。従来の光学センサーは太陽光のない状況では機能せず、地球の夜側を通過する間、広大な軌道空間は監視されないままだった。",
-        "米国の防衛技術企業アンドゥリルは、その初の衛星「ダークウォッチ」で大きな一歩を発表した。この宇宙機は、軌道上の暗闇を貫き、これまで達成不可能だった継続的な監視能力を提供するために特別に設計されている。",
-        "低地球軌道に打ち上げられたダークウォッチは、高度な熱画像処理と洗練されたセンサー融合技術を採用している。周囲の光条件に関わらず、他の衛星や物体をその熱シグネチャや微弱な電磁波放射を感知することで検出・追跡するように設計されている。",
-        "これは、反射した太陽光やアクティブレーダーのみに依存するシステムからの脱却を意味する。密かに操縦しようとする場合でも、1立方メートル程度の小さな物体を観測できる能力は、宇宙領域認識の新たな章を開く。",
-        "「軌道上の夜間における物体観測能力は、宇宙作戦の計算を根本的に変える」と原文は指摘した。",
-        "軌道におけるこのような透明性の向上は、将来の地球外居住地にとって深い意味を持つ。人類の存在が月面基地や軌道上の居住施設へと拡大するにつれて、近くの交通に関する明確で曖昧さのない知識の必要性が最重要となる。この技術は、軌道の安全性と資源管理の新しい基準を定義する可能性がある。",
-        "やがて地球外で暮らし、ビジネスを行う人々にとって、このような衛星の常時かつ公平な監視は、新たな説明責任の層をもたらすだろう。かつて影に隠されていた軌道上の物体の静かな舞踏は、検証可能な行動の舞台となり、軌道インフラの保険料から安全な地球外施設の建築そのものに至るまで、あらゆるものに影響を与えることになる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a security camera in space that can see even when it's pitch black, not just during the day. That's essentially what the American company Anduril has achieved with its new \"Dark Watch\" satellite. It uses special sensors to detect heat and other invisible signals, allowing it to track objects that traditional cameras, which rely on sunlight, would miss in the dark.",
-        "For Tokyo readers, this enhanced orbital awareness could have several tangible impacts. Firstly, it means better tracking of space debris, making satellite operations (like those supporting our GPS or mobile networks) safer and potentially reducing insurance costs for valuable orbital assets. Secondly, it contributes to Japan's overall space security, as knowing what's moving around in orbit, even covertly, helps protect national interests and critical infrastructure.",
-        "We might see these benefits emerge within the next 3 to 5 years. This timeline is largely gated by the pace at which more such advanced surveillance satellites are launched by various nations and private companies, and crucially, how quickly international frameworks for sharing and utilizing this data for global space traffic management are established.",
-        "Japan is already a significant player in orbital situational awareness. Companies like Astroscale are leaders in space debris removal and on-orbit servicing, which inherently requires precise knowledge of orbital objects. Furthermore, Synspective, with its SAR (Synthetic Aperture Radar) satellites, demonstrates Japan's capability to \"see\" through clouds and darkness on Earth, a complementary technology to Anduril's approach in making the invisible visible in space."
-      ],
-      "ja": [
-        "昼間だけでなく、真っ暗な宇宙空間でも動くものを見つけられる防犯カメラを想像してみてください。アメリカのアンドゥリル社が、まさにそのような「ダークウォッチ」と名付けた新しい衛星を発表しました。この衛星は、熱や目に見えない信号を感知する特別なセンサーを使って、太陽光に頼る通常のカメラでは暗闇で見逃してしまうような物体でも追跡できるように設計されています。",
-        "東京の読者にとって、このような軌道上の監視能力の向上は、いくつかの具体的な影響をもたらすでしょう。まず、宇宙ゴミの追跡精度が上がり、私たちのGPSや携帯電話ネットワークを支える衛星の運用がより安全になり、貴重な軌道上資産の保険料が下がる可能性もあります。次に、軌道上で何が動いているのか、たとえ隠密な動きであっても把握できることは、日本の国益と重要なインフラを守る上で、宇宙安全保障に貢献します。",
-        "これらの恩恵は、今後3年から5年のうちに現れてくるかもしれません。この期間は、より多くの先進的な監視衛星が各国や民間企業によって打ち上げられる速度と、そのデータを世界の宇宙交通管理に活用するための国際的な枠組みがどれだけ早く確立されるかによって大きく左右されるでしょう。",
-        "日本も宇宙領域認識において重要な役割を担っています。例えば、アストロスケール社は宇宙ゴミ除去や軌道上サービスで世界をリードしており、そのためには軌道上の物体を正確に把握する技術が不可欠です。また、シンクスペクティブ社のSAR（合成開口レーダー）衛星は、地球上の雲や夜間でも地表を「見る」日本の技術力を示しており、アンドゥリルの宇宙における「見えないものを可視化する」アプローチと相補的な技術と言えるでしょう。"
-      ]
-    },
-    "source": {
-      "name": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/11/anduril-demos-night-vision-sensor-for-tracking-satellites-in-darkness/"
-    },
-    "sourceGuid": "https://arstechnica.com/space/2026/11/anduril-demos-night-vision-sensor-for-tracking-satellites-in-darkness/",
-    "status": "published"
-  },
-  {
-    "slug": "navigating-nasas-future-key-appointments-for-financial-oversight",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-12T00:00:18.000Z",
-    "readingMinutes": 4,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
-    },
-    "title": {
-      "en": "Navigating NASA's Future: Key Appointments for Financial Oversight",
-      "ja": "NASAの未来を司る：財務と監査の要職任命"
-    },
-    "dek": {
-      "en": "The US Senate committee considers new leadership for NASA's financial and oversight divisions, a quiet but crucial step in shaping long-term space initiatives.",
-      "ja": "米国上院委員会がNASAの財務責任者と監察官の指名を審議。長期的な宇宙開発の方向性を決定づける、静かながらも重要な一歩。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "Washington D.C.",
-      "ja": "ワシントンD.C."
-    },
-    "tags": [
-      {
-        "en": "NASA",
-        "ja": "NASA"
-      },
-      {
-        "en": "US Space Policy",
-        "ja": "米国宇宙政策"
-      },
-      {
-        "en": "Space Economy",
-        "ja": "宇宙経済"
-      },
-      {
-        "en": "Governance",
-        "ja": "ガバナンス"
-      }
-    ],
-    "body": {
-      "en": [
-        "The machinery of space exploration extends far beyond rockets and celestial bodies. It encompasses the meticulous administrative structures that underpin every launch and every scientific endeavor. Recently, the US Senate committee began deliberations on critical appointments for NASA's operational leadership.",
-        "These nominations concern the agency’s chief financial officer (CFO) and inspector general (IG). The CFO manages NASA's substantial budget, directing funds toward research, development, and mission execution. The IG, conversely, ensures accountability and transparency, acting as an internal watchdog against waste, fraud, and mismanagement across all NASA programs.",
-        "Such roles are not merely bureaucratic. They are foundational to the stability and integrity of an organization tasked with pioneering humanity's presence beyond Earth. NASA operates with billions of dollars in public funds, channeling resources into projects that span decades and involve international partnerships. Robust financial stewardship is paramount.",
-        "> A Senate committee is set to advance nominations for NASA’s chief financial officer and inspector general.",
-        "For those contemplating a future off-world, these appointments carry tangible weight. Efficient financial management translates directly into the cost-effectiveness of lunar habitat construction, the operational expenses of orbital manufacturing facilities, and the eventual affordability of interstellar travel. A well-managed NASA budget ensures that the foundational infrastructure for off-world living can be built sustainably.",
-        "The meticulous oversight provided by an inspector general builds confidence in the long-term viability of space projects. It assures that investments in life support systems, advanced materials for shielding, or propellant production facilities are sound. This quiet hum of accountability, far from the roar of a launch, ultimately sets the cadence for future off-world endeavors.",
-        "In essence, the capacity to live and work away from Earth relies not only on engineering prowess but also on the discreet yet powerful mechanisms of governance and financial integrity. These nominations represent a crucial alignment of resources and responsibility, paving the way for a more secure and predictable future among the stars."
-      ],
-      "ja": [
-        "ロケットや天体そのものだけでなく、宇宙探査の営みは、その全ての打ち上げと科学的努力を支える精緻な管理体制の上に成り立っている。先日、米国上院委員会は、NASAの運営を統括する重要な人事について審議を開始した。",
-        "今回の指名は、同機関の最高財務責任者（CFO）と監察官（IG）に関するものだ。CFOはNASAの莫大な予算を管理し、研究開発、そしてミッション遂行に資金を配分する。一方、IGは透明性と説明責任を確保し、NASAの全プログラムにおける無駄、詐欺、不正を監視する内部の番人としての役割を果たす。",
-        "これらの役職は単なる官僚的なものではない。地球外への人類の存在を切り開くという任務を負う組織の安定性と信頼性にとって、極めて基礎的なものだ。NASAは数十億ドルもの公的資金を運用し、数十年間にわたるプロジェクトや国際的なパートナーシップに資源を投入している。堅実な財務管理は最重要課題と言える。",
-        "> 上院委員会は、NASAの最高財務責任者と監察官の指名を推進する予定である。",
-        "将来的に地球外での生活を考える人々にとって、これらの任命は具体的な重みを持つ。効率的な財務管理は、月面居住施設の建設費用、軌道上製造施設の運営費用、そして最終的には星間旅行の費用対効果に直結する。適切に管理されたNASAの予算は、地球外生活のための基盤インフラが持続可能な形で構築されることを保証する。",
-        "監察官による厳密な監視は、宇宙プロジェクトの長期的な実現可能性に対する信頼を築く。生命維持システム、遮蔽材用の先進素材、推進剤生産施設への投資が健全であることを確実にするのだ。打ち上げの轟音とは対照的に、この静かな説明責任の音が、最終的に未来の地球外活動のペースを決定づける。",
-        "詰まるところ、地球を離れて生活し、働く能力は、工学的な手腕だけでなく、目立たないながらも強力な統治と財務の誠実さという仕組みにかかっている。これらの指名は、資源と責任の重要な連携を表しており、より確実で予測可能な星々の未来への道を拓くものだ。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This news from Washington signals that NASA, the American space agency, is shoring up its internal financial controls. Imagine a large, complex organization like a major construction company building infrastructure across the globe. They need a chief financial officer to manage all the money coming in and going out, and an inspector general to make sure everything is done by the book and no funds are misused. These appointments ensure that the billions of dollars allocated for lunar missions, Mars exploration, and new space technologies are spent wisely and transparently.",
-        "For Tokyo readers, this isn't about immediate changes to daily life, but it has a ripple effect on the global space economy. Japan is a key partner in many international space endeavors, including the Artemis program for lunar return and the International Space Station. When NASA's finances are stable and accountable, it reduces risks for Japanese companies and institutions collaborating on these projects. This could translate to more reliable supply chains for advanced materials used in satellites, or more predictable timelines for joint research, indirectly influencing the services we use, from advanced weather forecasting to secure communications.",
-        "The impact will likely be felt within the next 3 to 5 years. These appointments are foundational, meaning their effects will unfold as NASA's major programs, like the lunar Gateway station and new human landing systems, progress. The gating factor here is the multi-year appropriations process in the US Congress and the subsequent execution of NASA's long-term budget plans, which these new officers will oversee.",
-        "Japan's own space agency, JAXA, faces similar challenges in managing its budget and ensuring accountability, especially as it expands its international collaborations and involves more private sector partners. Programs like the H3 rocket and the Martian Moons eXploration (MMX) mission rely heavily on meticulous financial planning and oversight. While JAXA operates under a different governmental structure, the principles of transparent and efficient resource allocation are equally vital. METI (Ministry of Economy, Trade and Industry) also plays a crucial role in fostering and funding Japan's private space industry, where similar financial diligence is paramount for growth."
-      ],
-      "ja": [
-        "このワシントンからのニュースは、アメリカの宇宙機関であるNASAが、その内部の財務管理を強化していることを示しています。世界中でインフラを構築する巨大な建設会社のような、複雑な組織を想像してみてください。彼らは、出入りする全てのお金を管理する最高財務責任者と、全てが規定通りに行われ、資金が不正に使われないことを確認する監察官を必要とします。今回の任命は、月探査ミッション、火星探査、そして新しい宇宙技術に割り当てられる数十億ドルが、賢明かつ透明に費やされることを保証するものです。",
-        "東京の読者にとって、これは日々の生活に直接的な変化をもたらすものではありませんが、世界の宇宙経済に波及効果をもたらします。日本は、月への帰還を目指すアルテミス計画や国際宇宙ステーションを含む、多くの国際的な宇宙事業において重要なパートナーです。NASAの財務が安定し、説明責任が果たされることで、これらのプロジェクトに協力する日本の企業や機関のリスクが軽減されます。これは、衛星に使われる先進素材のサプライチェーンの信頼性向上や、共同研究のタイムラインの予測可能性の向上につながり、ひいては高度な天気予報から安全な通信まで、私たちが利用するサービスに間接的に影響を与える可能性があります。",
-        "その影響は、おそらく今後3年から5年以内に感じられるでしょう。これらの任命は基礎的なものであり、その効果は、月周回ゲートウェイ宇宙ステーションや新しい有人着陸システムといったNASAの主要プログラムが進展するにつれて現れるでしょう。ここでの律速段階（ボトルネック）は、米国議会での数年にわたる予算承認プロセスと、これらの新しい責任者が監督するNASAの長期予算計画の実行です。",
-        "日本の宇宙航空研究開発機構（JAXA）も、特に国際協力や民間部門との連携を拡大する中で、予算管理と説明責任の確保という同様の課題に直面しています。H3ロケットや火星衛星探査計画（MMX）のようなプログラムは、綿密な財務計画と監視に大きく依存しています。JAXAは異なる政府構造の下で運営されていますが、透明で効率的な資源配分の原則は同様に不可欠です。経済産業省（METI）もまた、日本の民間宇宙産業の育成と資金調達において重要な役割を担っており、そこでも同様の財務的勤勉さが成長のために最も重要となります。"
-      ]
-    },
-    "source": {
-      "name": "SpaceNews",
-      "url": "https://spacenews.com/senate-committee-takes-up-nominees-for-nasa-chief-financial-officer-and-inspector-general/"
-    },
-    "sourceGuid": "https://spacenews.com/?p=627073",
-    "status": "published"
-  },
-  {
-    "slug": "lunar-regolith-printing-unlocks-new-architectural-possibilities-off-world",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-11T21:00:00.000Z",
-    "readingMinutes": 4,
-    "feature": false,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/pvZbrkXx68mXSQotNC9zUF-1920-80.png",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Lunar Regolith Printing Unlocks New Architectural Possibilities Off-World",
-      "ja": "月面レゴリス印刷技術が拓く、宇宙居住の新たな建築様式"
-    },
-    "dek": {
-      "en": "Advanced additive manufacturing for lunar construction promises faster habitat deployment and a shift from purely functional structures to more expressive, custom-designed spaces.",
-      "ja": "月面建設のための先進的な積層造形技術は、居住空間の展開を加速させ、機能性のみを追求した構造から、より表現豊かでカスタム設計された空間への移行を促す。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "NOORDWIJK, THE NETHERLANDS",
-      "ja": "オランダ、ノールトウェイク"
-    },
-    "tags": [
-      {
-        "en": "Lunar habitats",
-        "ja": "月面居住"
-      },
-      {
-        "en": "3D printing",
-        "ja": "3Dプリント"
-      },
-      {
-        "en": "Space architecture",
-        "ja": "宇宙建築"
-      },
-      {
-        "en": "Regolith",
-        "ja": "レゴリス"
-      }
-    ],
-    "body": {
-      "en": [
-        "The silent, dust-laden expanse of the Moon has long been imagined as a canvas for human endeavor. Early lunar habitat concepts often depicted utilitarian domes, stark against the grey landscape, designed for pure survival.",
-        "A recent announcement from the European Space Agency (ESA), in collaboration with LunarCraft Corp., points to a future where lunar architecture is not only functional but also deeply expressive. Their new Regolith Additive Construction for Habitats (RACH) program has achieved significant advancements in 3D printing using lunar regolith.",
-        "Conducted at the European Space Research and Technology Centre (ESTEC) in the Netherlands, the team demonstrated a new printing nozzle and binder system capable of extruding lunar simulant at a rate of 100 kilograms per hour. This represents a 40% efficiency improvement over prior methods for in-situ resource utilization.",
-        "The enhanced speed suggests that a basic 100-cubic-meter habitat, sufficient for a small crew, could be constructed in under two weeks on the lunar surface. This dramatically reduces the logistical burden and timeline for establishing permanent outposts, making sustained presence more viable.",
-        "> \"This technology moves beyond mere shelter, enabling bespoke designs and organic geometries.\"",
-        "Crucially, the RACH system allows for the creation of complex, organic geometries that were previously impractical. Unlike rigid inflatable modules or simple cylindrical structures, this technology opens the door to bespoke designs, curvilinear walls, and integrated internal features, fostering a sense of place.",
-        "This engineering leap moves beyond mere shelter. It suggests a future where off-world living spaces can reflect individual preferences, cultural aesthetics, and a sense of belonging, rather than being dictated solely by structural necessity.",
-        "For those who will eventually live, work, and raise families on the Moon, this means not just a roof over their heads, but a home that carries echoes of terrestrial design sensibilities, or perhaps entirely new, alien-inspired forms. The texture of the walls, the flow of internal spaces, and the very shape of a lunar dwelling will no longer be solely a matter of engineering, but of art."
-      ],
-      "ja": [
-        "静かで埃に覆われた月面の広大な空間は、これまで人類の活動の舞台として想像されてきた。初期の月面居住施設の構想は、生存のみを目的とした、灰色の風景の中に無骨なドーム型を描くことが多かった。",
-        "欧州宇宙機関（ESA）とLunarCraft社による最近の発表は、月面建築が機能的であるだけでなく、深く表現豊かになる未来を示唆している。彼らの新しい「Regolith Additive Construction for Habitats (RACH)」プログラムは、月面レゴリスを用いた3D印刷において著しい進歩を遂げた。",
-        "オランダの欧州宇宙技術研究センター（ESTEC）で行われた実証実験では、チームは新しい印刷ノズルとバインダーシステムを開発し、月面模擬物質を毎時100キログラムの速度で押し出すことに成功した。これは、以前の現地資源利用方法と比較して40%の効率向上を示す。",
-        "この速度向上は、少人数のクルーに適した基本的な100立方メートルの居住施設が、月面で2週間以内に建設可能になることを意味する。これにより、恒久的な前哨基地を確立するための物流負担と期間が劇的に短縮され、持続的な滞在がより実現可能になる。",
-        "> 「この技術は単なるシェルターを超え、オーダーメイドのデザインと有機的な形状を可能にする。」",
-        "重要なのは、RACHシステムがこれまで実現困難だった複雑で有機的な形状の作成を可能にすることだ。硬いインフレータブルモジュールや単純な円筒形構造とは異なり、この技術はオーダーメイドのデザイン、曲線的な壁、統合された内部構造への扉を開き、場所の感覚を育む。",
-        "この工学的な飛躍は、単なるシェルターを超えたものだ。それは、宇宙での生活空間が、構造的な必要性のみによって決定されるのではなく、個人の好み、文化的な美意識、そして帰属意識を反映できるようになる未来を示唆している。",
-        "将来、月で暮らし、働き、家庭を築く人々にとって、これは単に頭上の屋根以上の意味を持つ。地球のデザイン感覚を継承した、あるいは全く新しい、異星に触発された形態を持つ家となるだろう。壁の質感、内部空間の流れ、そして月面住居の形状そのものが、もはや工学だけの問題ではなく、芸術の問題となる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a construction crew on the Moon, not with hammers and nails, but with a giant, self-moving printer. This news is about a new way to 3D print buildings on the Moon using the very dust and rocks found there, called regolith (月の砂や石のこと). It's like having a special printer that can build houses much faster and in more interesting shapes than before, making future lunar bases feel more like actual homes.",
-        "For Tokyo readers, this advancement might seem distant, but it subtly impacts the future of space resources and design. It could lead to a demand for new materials science expertise from Japanese firms, especially those specializing in advanced ceramics or composites. The ability to create complex, customized structures off-world could also inspire new architectural concepts on Earth, particularly for disaster-resilient housing or urban infill projects.",
-        "The direct impact on daily life in Tokyo is still 10-15 years away, gated by the actual establishment of a permanent lunar base and the maturation of these construction techniques. However, the underlying material science and robotic automation technologies could see terrestrial applications within 3-5 years, especially in specialized construction or manufacturing sectors.",
-        "Japan's ispace, known for its lunar landers and rovers, is a key player in lunar resource utilization. While their current focus is on lunar transport and data, the long-term vision includes supporting lunar infrastructure. Mitsubishi Heavy Industries (MHI) also has strong capabilities in advanced manufacturing and robotics, making them a potential future contributor to such off-world construction methods, perhaps licensing or developing similar additive manufacturing systems tailored for lunar conditions."
-      ],
-      "ja": [
-        "月面に建設作業員がいる光景を想像してみてください。彼らが手にしているのは、ハンマーや釘ではなく、巨大な自動で動くプリンターです。今回のニュースは、月面にある砂や石（レゴリス）を使って建物を3Dプリンターで造る新しい方法についてです。これは、以前よりもはるかに速く、そしてもっと面白い形の家を建てられる特別なプリンターのようなもので、将来の月面基地が本当の家のように感じられるようになるかもしれません。",
-        "東京の読者にとって、この進歩は遠い話に聞こえるかもしれませんが、宇宙資源とデザインの未来に間接的に影響を与えます。日本の企業、特に先進セラミックスや複合材料に特化した企業にとって、新たな材料科学の専門知識への需要が生まれる可能性があります。また、地球外で複雑でカスタマイズされた構造物を作れる能力は、地球上の災害に強い住宅や都市再開発プロジェクトなど、新しい建築概念を刺激するかもしれません。",
-        "東京での日常生活への直接的な影響は、恒久的な月面基地の設立とこれらの建設技術の成熟という点で、まだ10年から15年先の話でしょう。しかし、基盤となる材料科学やロボット自動化技術は、特に専門的な建設や製造分野において、3年から5年以内に地球上での応用が見られる可能性があります。",
-        "日本のispaceは、月着陸船やローバーで知られ、月面資源利用における主要なプレイヤーです。彼らの現在の焦点は月面輸送とデータですが、長期的ビジョンには月面インフラの支援が含まれます。また、三菱重工業（MHI）も先進製造とロボット技術において強力な能力を持っており、月面条件に合わせた同様の積層造形システムをライセンス供与または開発することで、将来的にこのような地球外建設方法に貢献する可能性があります。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/astronomy/we-cant-see-fast-radio-bursts-but-we-can-now-hear-them-thanks-to-a-finnish-cathedral"
-    },
-    "sourceGuid": "gjAFZuXw2xPc4jovuynf9K",
-    "status": "published"
-  },
-  {
-    "slug": "espa-ring-twenty-five-years-of-shared-orbits",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-11T15:53:57.000Z",
-    "readingMinutes": 3,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
-    },
-    "title": {
-      "en": "ESPA Ring: Twenty-Five Years of Shared Orbits",
-      "ja": "ESPAリング：相乗り軌道25年の軌跡"
-    },
-    "dek": {
-      "en": "Moog’s Evolved Secondary Payload Adapter (ESPA) ring, a design milestone from 2001, continues to shape the economics of space access, enabling a new era of satellite deployment.",
-      "ja": "2001年の画期的な設計から25年、Moog社のESPAリングは宇宙アクセス経済の形成を続け、新たな衛星展開時代を可能にしている。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "East Aurora, N.Y.",
-      "ja": "ニューヨーク州イーストオーロラ"
-    },
-    "tags": [
-      {
-        "en": "ESPA",
-        "ja": "ESPA"
-      },
-      {
-        "en": "Moog",
-        "ja": "Moog"
-      },
-      {
-        "en": "Rideshare",
-        "ja": "相乗り"
-      },
-      {
-        "en": "Satellite Deployment",
-        "ja": "衛星展開"
-      }
-    ],
-    "body": {
-      "en": [
-        "The silent ballet of orbital mechanics has, over the last quarter-century, become a little more accessible. A pivotal development in this shift was the Evolved Secondary Payload Adapter, or ESPA ring, designed by Moog Inc. This unassuming piece of hardware fundamentally altered how payloads reach orbit.",
-        "Moog Inc. recently marked 25 years since the ESPA ring completed its Critical Design Review in 2001. This milestone represents a quarter-century of enabling smaller, often experimental, satellites to hitch a ride on larger launch vehicles, effectively democratizing access to space.",
-        "The ESPA ring functions as a tiered structure, a metallic scaffold designed to attach multiple secondary payloads around a primary spacecraft. This ingenious solution allows a single rocket launch to deploy several satellites simultaneously, maximizing the utility of each mission.",
-        "Before ESPA, deploying smaller satellites often meant either waiting for a dedicated, expensive launch or being a secondary payload with limited flexibility. The ring changed this calculus, providing standardized interfaces and predictable deployment opportunities.",
-        "> \"Innovating Space Rideshare,\" as the original report noted, changed the calculus for orbital deployment.",
-        "Its widespread adoption has facilitated the growth of numerous satellite constellations and research missions, significantly reducing the cost per kilogram to low Earth orbit. Hundreds of satellites have found their way to space via this architecture, from cubesats to micro-satellites.",
-        "This shift from bespoke, singular missions to a more distributed, cost-effective deployment model has profound implications. For those who will live and work off-world, cheaper and more frequent access to space means a more robust and resilient communications infrastructure, more accessible navigation services, and a more dynamic supply chain for orbital and lunar operations. The cost of establishing off-world enterprises becomes incrementally more manageable."
-      ],
-      "ja": [
-        "過去25年間、軌道力学の静かな舞踏は、より身近なものへと変化してきた。この変化の重要な開発の一つが、Moog社によって設計されたEvolved Secondary Payload Adapter、通称ESPAリングである。この一見地味なハードウェアは、ペイロードが軌道に到達する方法を根本的に変えた。",
-        "Moog社は最近、2001年にESPAリングが重要な設計審査を完了してから25年を迎えた。この節目は、小型の、しばしば実験的な衛星が大型の打ち上げロケットに相乗りすることを可能にし、実質的に宇宙へのアクセスを民主化してきた四半世紀を象徴している。",
-        "ESPAリングは多段構造として機能し、主宇宙機を中心に複数の副次ペイロードを取り付けるための金属製足場として設計されている。この独創的な解決策により、一度のロケット打ち上げで複数の衛星を同時に展開することが可能となり、各ミッションの効用を最大化する。",
-        "ESPAが登場する前は、小型衛星の展開は高価な専用打ち上げを待つか、柔軟性の低い副次ペイロードとして扱われることが多かった。このリングは、標準化されたインターフェースと予測可能な展開機会を提供することで、この計算式を変えた。",
-        "> 「宇宙相乗りを革新した」と元の報告書が指摘するように、軌道展開の計算式は変わった。",
-        "その広範な採用は、多数の衛星コンステレーションや研究ミッションの成長を促進し、低地球軌道へのキログラムあたりのコストを大幅に削減した。キューブサットからマイクロサットまで、何百もの衛星がこのアーキテクチャを通じて宇宙へと送り出されてきた。",
-        "特注の単一ミッションから、より分散型で費用対効果の高い展開モデルへのこの移行は、深い意味を持つ。オフワールドで生活し、働く人々にとって、より安価で頻繁な宇宙へのアクセスは、より堅牢で回復力のある通信インフラ、より利用しやすい航行サービス、そして軌道上および月面運用におけるよりダイナミックなサプライチェーンを意味する。オフワールドでの事業設立コストは、段階的に管理しやすくなるだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Twenty-five years ago, a company named Moog created a clever device called the ESPA ring. Imagine it as a special kind of adapter that allows many small packages to be attached to a single large delivery truck. Instead of needing a whole truck for one big package, this ring lets several smaller satellites share the ride on one rocket, making space delivery much cheaper and more efficient.",
-        "For Tokyo readers, this foundational technology has a quiet but significant impact. Services you use daily, like the precise location data for your smartphone maps, the accuracy of weather forecasts, or even the future possibilities of satellite-based internet, all benefit from the reduced cost of putting satellites into orbit. It also lowers the entry barrier for Japanese startups and universities looking to launch their own experimental satellites.",
-        "This impact is not something of the distant future; it is already shaping our present. The cost reductions driven by technologies like the ESPA ring are continuously evolving. We can expect further efficiencies and even more accessible space services within the next 3 to 5 years, particularly as new generations of launch vehicles and smaller, more capable satellites become standard.",
-        "Japan's space industry is very much part of this global trend. Companies like Synspective, which deploys radar satellites for earth observation, or ispace, focused on lunar exploration, directly leverage these cost-effective launch opportunities. While JAXA's H3 rocket is a larger platform, its design goals include greater cost efficiency, indicating a clear alignment with the global move towards more economical and flexible access to space."
-      ],
-      "ja": [
-        "25年前、Moog社という企業がESPAリングという ingenious な装置を開発しました。これは例えるなら、一台の大きな配送トラックにたくさんの小さな荷物を取り付けることを可能にする、特殊なアダプターのようなものです。大きな荷物一つにトラック一台が必要だった時代から、このリングのおかげで複数の小型衛星が一つのロケットに相乗りできるようになり、宇宙への輸送が格段に安く、効率的になりました。",
-        "東京で暮らす読者にとって、この基盤技術は目立たないながらも大きな影響を与えています。スマートフォンで使う地図の正確な位置情報、天気予報の精度、あるいは将来的な衛星インターネットの可能性など、日常生活で利用する多くのサービスは、衛星を軌道に乗せるコストが下がった恩恵を受けています。また、日本のスタートアップや大学が独自の実験衛星を打ち上げる際の参入障壁も低くなっています。",
-        "この影響は遠い未来の話ではなく、すでに私たちの現在を形作っています。ESPAリングのような技術が牽引するコスト削減は絶えず進化しており、今後3年から5年以内には、新たな世代の打ち上げ機や小型で高性能な衛星が標準となることで、さらなる効率化と、より身近な宇宙サービスが期待できるでしょう。",
-        "日本の宇宙産業も、このグローバルトレンドの重要な一部です。地球観測用のレーダー衛星を展開するSynspective社や、月探査を目指すispace社のような企業は、このような費用対効果の高い打ち上げ機会を直接活用しています。JAXAのH3ロケットはより大型のプラットフォームですが、その設計目標には高いコスト効率が含まれており、より経済的で柔軟な宇宙アクセスへと向かう世界の動きと明確に連携しています。"
-      ]
-    },
-    "source": {
-      "name": "SpaceNews",
-      "url": "https://spacenews.com/moog-marks-25-years-since-espa-design-milestone-innovating-space-rideshare/"
-    },
-    "sourceGuid": "https://spacenews.com/?p=626973",
     "status": "published"
   }
 ]

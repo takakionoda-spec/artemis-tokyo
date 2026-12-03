@@ -1,5 +1,177 @@
 [
   {
+    "slug": "the-hands-that-clean-the-threshold",
+    "category": "artemis",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-03T17:00:00.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
+    },
+    "title": {
+      "en": "The Hands That Clean the Threshold",
+      "ja": "敷居を整える手"
+    },
+    "dek": {
+      "en": "Behind every capsule that breaches the atmosphere lies an unglamorous choreography of hand-applied precision.",
+      "ja": "大気圏を穿つすべてのカプセルの背後には、手作業による地道な精度の振付がある。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / WASHINGTON",
+      "ja": "東京 / ワシントン"
+    },
+    "tags": [
+      {
+        "en": "Artemis",
+        "ja": "アルテミス"
+      },
+      {
+        "en": "Manufacturing",
+        "ja": "製造技術"
+      },
+      {
+        "en": "NASA",
+        "ja": "NASA"
+      },
+      {
+        "en": "Lunar Return",
+        "ja": "月面帰還"
+      }
+    ],
+    "body": {
+      "en": [
+        "Inside the sterile assembly spaces where modern return vehicles take shape, the work remains stubbornly tactile. While public imagination clings to the drama of ignition and orbital insertion, the reality of the Artemis architecture is forged in microscopic adjustments, cleanrooms, and the quiet patience of technicians who handle materials destined to face reentry plasma.",
+        "Patricia Ortiz, working within the technical ecosystem that sustains NASA's lunar return efforts, represents the unseen foundational layer of space hardware production. Her daily domain involves inspecting, sealing, and validating the protective layers that stand between human cargo and the lethal thermal gradients of atmospheric entry.",
+        "The physical metrics of this endeavor are unforgiving. Components must withstand temperature swings exceeding one thousand degrees Celsius while maintaining absolute structural integrity under structural loads that compress titanium and carbon composites alike.",
+        "\"We are building things that must not fail, because there is no second chance when you are coming home from the Moon,\" notes the original report from the floor of the integration facility, capturing the heavy stakes of routine manufacturing.",
+        "> We are building things that must not fail, because there is no second chance when you are coming home from the Moon.",
+        "This precision work echoes the meticulous traditions of historic aerospace programs, yet it operates under a new commercial and institutional cadence. The rhythm is relentless, driven by the requirement to establish a permanent human presence on the lunar south pole without compromising the margin of safety.",
+        "For the future residents of off-world settlements, these manufacturing disciplines define the absolute perimeter of existence. The psychological comfort of living millions of kilometers from Earth rests entirely on the invisible labor of technicians who ensure that every thermal tile, seal, and fastener performs its silent duty when called upon."
+      ],
+      "ja": [
+        "現代の帰還機がかたちづくられる無菌の組み立て空間では、作業はどこまでも手仕事に依拠している。点火や軌道投入のドラマに世間の関心が集まる一方で、アルテミス計画の現実を形作っているのは、微細な調整とクリーンルーム、そして大気圏再突入の熱プラズマに耐える素材に向き合う技術者たちの静かな忍耐である。",
+        "NASAの月面帰還を下支えする技術エコシステムの中で、パトリシア・オルティスが従事する作業は、宇宙ハードウェア製造の見えざる土台そのものである。彼女の日々の領域は、人間の生命と大気圏突入時の致命的な熱勾配の間に立ちふさがる防護層の検査、シーリング、検証に費やされている。",
+        "この取り組みの物理的基準は容赦がない。チタンや炭素複合材を等しく圧縮する構造荷重に耐えながら、摂氏1000度を超える温度変化に耐え抜かなければならない。",
+        "「私たちは絶対に失敗してはならないものを作っている。月から帰るときに、二度目のチャンスなどないからだ」と、統合施設の現場からの原文レポートは、日常的な製造に潜む重い賭けを捉えている。",
+        "> 私たちは絶対に失敗してはならないものを作っている。月から帰るときに、二度目のチャンスなどないからだ。",
+        "この精密な作業は歴史的な宇宙計画の厳格な伝統を反響させつつも、新たな商業的・制度的リズムのもとで進行している。安全性のマージンを損なうことなく月面南極への持続的な人間の定住を確立するという要請が、そのペースを駆動している。",
+        "将来のオフワールド居住者にとって、こうした製造の規律こそが生命の絶対的な境界線を定める。地球から何十万キロも離れた場所で暮らす心理的安心感は、すべての耐熱タイルやシール、留め具が求められた瞬間に沈黙の義務を果たせるよう保証する、技術者たちの目に見えない労働の上にのみ成り立っている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "To understand this news without the aerospace vocabulary, look closely at how high-end manufacturing operates in Tokyo's industrial districts like Ota Ward. It is the art of zero-defect craftsmanship—where a millimeter-level error in a gasket seal or a fastener torque can mean catastrophic failure, treated not with panic but with quiet, methodical repetition.",
+        "For readers in Tokyo, the downstream impact of this rigorous hardware discipline touches the quiet reliability of the domestic industrial supply chain and advanced material sciences. When aerospace standards for thermal insulation and composite bonding are refined for lunar missions, those same material treatments eventually filter down to high-performance architecture, earthquake-resistant infrastructure, and precision machinery produced across Japan.",
+        "This shift will take roughly three to five years to meaningfully influence commercial fabrication standards outside of aerospace, gated primarily by the cost-reduction curves of advanced composite manufacturing and automated quality-control sensors.",
+        "A clear Japanese counterpart can be found in IHI Aerospace, which has long supplied solid rocket boosters and structural components for national space missions while maintaining the exacting artisan standards traditional to Japanese manufacturing. They embody the same quiet commitment to the threshold where engineering meets absolute safety."
+      ],
+      "ja": [
+        "大田区などのものづくりの現場で営まれている超高精度な加工技術を思い浮かべれば、このニュースの本質が理解しやすい。それは、パッキンの密閉やボルトの締め付けにおけるミリ単位の誤差すら決して許されない世界であり、パニックではなく静かで体系的な反復によって支えられている。",
+        "東京で暮らす読者にとって、この厳格なハードウェア規律がもたらす波及効果は、国内の工業サプライチェーンや先端材料科学の静かなる信頼性に直結する。月面ミッション向けに断熱材や複合材接着の宇宙基準が洗練されるにつれて、それらの素材処理技術はやがて日本国内の高性能建築や耐震インフラ、精密機械の製造へと還元されていく。",
+        "この変革が宇宙分野の外の商業製造基準に影響を及ぼすまでには、およそ3年から5年ほどのスパンが見込まれる。その主なボトルネックは、先端複合材の製造コスト低減と自動品質管理センサーの普及スピードにある。",
+        "日本国内の明確な同等者としては、長年にわたり国産ロケットの固体ロケットブースターや構造部材を供給しつつ、日本のものづくりに根ざした厳格な職人基準を守り続けているIHIエアロスペースが挙げられる。彼らはまさに、エンジニアリングが絶対的な安全性と交差する敷居において、同じ静かな献身を体現している。"
+      ]
+    },
+    "source": {
+      "name": "NASA Artemis",
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
+    },
+    "sourceGuid": "https://www.nasa.gov/?p=1069768",
+    "status": "published"
+  },
+  {
+    "slug": "beyond-the-blue-screen-formal-verification-comes-to-orbital-middleware",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-03T18:19:00.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
+    },
+    "title": {
+      "en": "Beyond the Blue Screen: Formal Verification Comes to Orbital Middleware",
+      "ja": "軌道上の信頼をコードする：シマロン社が選んだ高信頼ソフトウェア言語"
+    },
+    "dek": {
+      "en": "As orbital infrastructure thickens, Cimarron's adoption of AdaCore's SPARK Pro for its AURORA middleware points toward a quieter, more rigorous future for off-world systems.",
+      "ja": "軌道上のインフラが複雑さを増す中、シマロン社がAURORAミドルウェアに導入したSPARK Proは、宇宙空間におけるソフトウェアの信頼性へ新たな基準を示している。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / WASHINGTON",
+      "ja": "東京・ワシントン"
+    },
+    "tags": [
+      {
+        "en": "Software Engineering",
+        "ja": "ソフトウェア工学"
+      },
+      {
+        "en": "Space Middleware",
+        "ja": "宇宙用ミドルウェア"
+      },
+      {
+        "en": "Orbital Operations",
+        "ja": "軌道上運用"
+      },
+      {
+        "en": "Formal Verification",
+        "ja": "形式検証"
+      }
+    ],
+    "body": {
+      "en": [
+        "In the quiet architecture of spacecraft engineering, the most critical components are often the ones least seen. As commercial constellations multiply and orbital traffic grows dense, the software running these systems faces environments hostile to error. Cosmic rays flip bits, thermal cycles stress silicon, and debugging a live satellite orbiting hundreds of kilometers overhead is rarely an option.",
+        "It is within this high-stakes context that software architecture meets formal verification. Cimarron, a specialized space technology developer, has selected AdaCore's SPARK Pro for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications, known as AURORA.",
+        "> SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA.",
+        "Unlike conventional programming languages where errors are often discovered during testing or, worse, after deployment, SPARK allows engineers to mathematically prove the absence of certain classes of runtime errors before a single line of code is compiled. This mathematical rigor transforms software development from empirical trial-and-error into a verifiable science, a necessity as spacecraft assume autonomous roles in long-duration missions.",
+        "The choice of Ada and its verifiable subset is rooted in a heritage shared by aviation and heavy aerospace. While consumer software prioritizes speed of release, orbital middleware demands deterministic behavior—predictable, unbroken execution where a single memory leak can spell the loss of a multi-million-dollar asset.",
+        "AURORA aims to serve as resilient middleware, managing the complex choreography of payloads, data routing, and subsystem health without human intervention. By embedding SPARK into its core, Cimarron positions the platform to handle the unforgiving realities of deep space and congested low Earth orbits alike.",
+        "For the future inhabitants of orbital habitats and lunar outposts, this shift is foundational. When domestic life, life support, and industrial automation move off-world, reliability cannot be maintained through manual patches from mission control. It must be baked into the syntax itself, ensuring that the invisible infrastructure sustaining human breath and commerce remains unbroken in the dark."
+      ],
+      "ja": [
+        "宇宙機開発という静かなるエンジニアリングにおいて、最も重要な要素ほど人目につかない場所にある。商業用衛星コンステレーションが急増し、軌道上の混雑が深刻化するにつれ、システムを制御するソフトウェアはエラーを許さない過酷な環境に直面している。宇宙線によるビット反転、熱サイクルによる半導体への負荷、そして数百キロメートル上空を周回する衛星のデバッグは、事実上不可能に近い。",
+        "このような極限の状況において、ソフトウェア設計は数学的検証というアプローチと交差する。宇宙技術の開発を手がけるシマロン社は、同社のオン軌道向け高信頼アプリケーション統合ランタイム「AURORA」の制御中核部に、AdaCore社の「SPARK Pro」を採用した。",
+        "> SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA.",
+        "従来のプログラミング言語では、エラーの発見はテスト段階、あるいは最悪の場合にはデプロイ後に行われることが多い。しかしSPARKを使用することで、エンジニアはコードがコンパイルされる前に、特定の種類の実装エラーが存在しないことを数学的に証明できる。この厳密性は、ソフトウェア開発を経験的な試行錯誤から検証可能な科学へと変えるものであり、長期ミッションで自律的な役割を担う宇宙機にとって不可欠なアプローチである。",
+        "Ada言語とその検証可能なサブセットの選択は、航空宇宙分野が長年培ってきた信頼性の歴史に根ざしている。民生用ソフトウェアが開発スピードを重視する一方で、軌道上のミドルウェアには決定論的な挙動、すなわちメモリリーク一つが多額の資産の喪失につながるような環境下でも予測可能で途切れない実行が求められる。",
+        "AURORAは、ペイロードの複雑な制御、データルーティング、サブシステムの健康管理を人間の介入なしで管理する強靭なミドルウェアを目指している。その中核にSPARKを組み込むことで、シマロン社は深宇宙や混雑した地球低軌道の過酷な現実に耐えうるプラットフォームを構築している。",
+        "将来、軌道上の居住施設や月面基地で暮らす人々にとって、この基盤技術の進化は極めて重要である。生活維持や産業自動化が地球外へと移行するとき、その信頼性は地上からの手動パッチによって維持されるものであってはならない。構文そのものに組み込まれ、人間の呼吸や商業活動を支える目に見えないインフラが、暗闇の中で決して途切れないことを保証せねばならないのである。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In plain words, this news is about building a spacecraft's operating system with the mathematical equivalent of an earthquake-proof blueprint. Instead of testing a program by running it and hoping it does not crash, engineers use formal mathematics to prove beforehand that the code contains no hidden logical flaws. It is akin to designing a Shinkansen rail switch where the mechanics are physically incapable of aligning incorrectly, long before the first train ever rolls down the line.",
+        "For readers in Tokyo, the downstream impact of this rigorous software engineering touches everyday reliability without ever being seen. As Japan integrates high-precision satellite networks for disaster early-warning, automated maritime navigation, and financial high-speed data routing, the stability of the underlying orbital infrastructure becomes as vital as municipal power grids. When space assets are managed by code with mathematically proven safety guarantees, unexpected cascading outages in GPS-dependent logistics and mobile communications grow significantly rarer.",
+        "This shift will mature over the next three to five years, as commercial space services move from experimental constellations to critical public utilities. The gating factor is not the complexity of the mathematics itself, but the industry-wide transition toward zero-failure software standards in an increasingly congested orbital environment where a single satellite collision can disrupt regional services.",
+        "Domestically, companies and agencies such as JAXA and private space ventures like Axelspace are steadily tightening their software verification protocols for micro-satellite clusters. While European and American firms like AdaCore provide the underlying tools, Japanese aerospace engineering has long prized this level of meticulous craftsmanship—making the adoption of formally verified code a natural, if quiet, evolution for the nation's space sector."
+      ],
+      "ja": [
+        "一言で言えば、今回のニュースは「絶対に誤作動しない宇宙船用の頭脳を、数学の証明を使って作る」という試みである。プログラムを実際に動かして様子を見るのではなく、コードを書く段階で「論理的な矛盾が絶対に起きない」ことを数式で完全に証明してしまう。例えるなら、新幹線の線路の切り替えポイントにおいて、構造上絶対に間違った方向に列車が進まない仕組みを、最初から完璧に計算し尽くして設計するようなものである。",
+        "東京で暮らす読者にとって、こうした厳密なソフトウェア工学の進化は、日々の生活の背後にあるインフラの安定性として静かに寄与する。日本が災害の早期警戒システム、高精度の海上ナビゲーション、金融取引のデータ中継などで衛星網への依存を深めるにつれ、その土台となる軌道上のインフラの信頼性は、都市の電力網と同じほど重要になる。数学的に安全性が証明されたコードによって宇宙機が制御されるようになれば、GPSに依存する物流やモバイル通信の突然のトラブルは着実に減っていく。",
+        "こうした変化は、今後3年から5年の間に、商業宇宙サービスが実験的な試みから不可欠な公共インフラへと移行する過程で表面化する。ボトルネックとなるのは数学の難しさではなく、混雑する軌道上で1機の衝突が地域全体に影響を与えないよう、業界全体が「ゼロ・エラー」の基準へ移行するスピードそのものである。",
+        "日本国内では、宇宙航空研究開発機構（JAXA）やアクセルスペースなどの民間企業が、超小型衛星群の運用において同様の厳格な品質管理とソフトウェアの安全検証を進めている。海外のツールや言語規格を取り入れながらも、細部まで妥協しないものづくりの文化を持つ日本の宇宙産業にとって、こうした高信頼コードの導入はごく自然な、そして着実なステップであると言える。"
+      ]
+    },
+    "source": {
+      "name": "SpaceNews",
+      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/"
+    },
+    "sourceGuid": "https://spacenews.com/?p=632040",
+    "status": "published"
+  },
+  {
     "slug": "orbital-living-astraeus-module-prioritizes-habitation-aesthetics",
     "category": "space-tech",
     "issue": "Vol. 11",
@@ -4219,8 +4391,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -4393,8 +4565,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -4479,8 +4651,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "HEO's Insights Next: A Clearer View of Orbital Traffic",
@@ -4741,8 +4913,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -4829,8 +5001,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -5085,8 +5257,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -5259,8 +5431,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "The Autonomous Orbit: AI Reshapes Satellite Operations",
@@ -5345,8 +5517,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -5517,8 +5689,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -5603,8 +5775,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -5773,8 +5945,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Washington's New Alignment: Shifting Tides for Space Funding",
@@ -6033,8 +6205,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Starship Upper Stage Recovery: A New Economic Gravity",
@@ -6629,8 +6801,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Commercial Space Federation Expands Influence with CesiumAstro Membership",
@@ -6701,176 +6873,6 @@
       "url": "https://spacenews.com/commercial-space-federation-welcomes-cesiumastro-as-a-new-associate-member/"
     },
     "sourceGuid": "https://spacenews.com/?p=627510",
-    "status": "published"
-  },
-  {
-    "slug": "sagittarius-logistics-secures-12m-for-inland-launch-infrastructure",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-13T14:00:00.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
-    },
-    "title": {
-      "en": "Sagittarius Logistics Secures $1.2M for Inland Launch Infrastructure",
-      "ja": "Sagittarius Logistics、内陸型打ち上げインフラ構築へ120万ドルを調達"
-    },
-    "dek": {
-      "en": "A new venture aims to diversify space access by developing launch capabilities away from traditional coastal sites, promising greater flexibility in orbital deployment.",
-      "ja": "新たなベンチャー企業が、従来の沿岸部から離れた内陸型打ち上げ能力を開発し、軌道投入における柔軟性の向上を目指す。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "November 13, 2026",
-      "ja": "2026年11月13日"
-    },
-    "tags": [
-      {
-        "en": "Space Launch",
-        "ja": "宇宙打ち上げ"
-      },
-      {
-        "en": "Private Space",
-        "ja": "民間宇宙"
-      },
-      {
-        "en": "Logistics",
-        "ja": "ロジスティクス"
-      },
-      {
-        "en": "Space Economy",
-        "ja": "宇宙経済"
-      }
-    ],
-    "body": {
-      "en": [
-        "The landscape of space access continues to diversify, with new players emerging to redefine launch logistics. Sagittarius Logistics has announced a successful seed funding round, securing $1.2 million to advance its vision of inland launch capabilities. This investment signals a strategic shift towards expanding geographic options for sending payloads into orbit.",
-        "Traditionally, orbital launches are conducted from coastal sites, offering clear trajectories over water to minimize risk to populated areas. However, inland launch systems, often utilizing specialized vehicles or horizontal launch platforms, offer advantages such as reduced weather dependency, closer proximity to manufacturing hubs, and greater operational flexibility. Sagittarius Logistics aims to tap into these benefits, potentially opening new corridors for space-bound cargo.",
-        "The $1.2 million in capital will be directed towards the initial development and infrastructure planning for these unique launch facilities. While specific locations were not disclosed, the focus on inland operations suggests a commitment to novel approaches in payload delivery, moving beyond the established coastal paradigms. This funding round positions the company to begin detailed engineering and site selection processes.",
-        "This development could significantly alter the economics of small satellite deployment and dedicated payload missions. By decentralizing launch infrastructure, Sagittarius Logistics contributes to a more resilient and accessible space economy, offering alternatives to crowded coastal ranges and potentially reducing lead times for specific orbital insertions.",
-        "> \"There’s a new launcher in town,\" the original report noted, highlighting the emergence of this distinct operational model.",
-        "For those contemplating life and work off-world, the proliferation of diverse launch options holds tangible implications. As launch sites become more numerous and geographically varied, the supply chain for orbital and lunar habitats becomes more robust. This increased access could drive down the cost of delivering critical materials, life support systems, and even consumer goods to nascent off-world communities, making sustained habitation more economically viable and less reliant on a few bottlenecked ports."
-      ],
-      "ja": [
-        "宇宙へのアクセス経路は多様化の一途を辿っており、新たなプレイヤーが打ち上げロジスティクスの再定義に乗り出している。Sagittarius Logisticsは、内陸型打ち上げ能力の開発を進めるため、シード資金として120万ドルを調達したことを発表した。この投資は、ペイロードを軌道に乗せるための地理的選択肢を拡大する戦略的転換を示唆している。",
-        "これまでの軌道打ち上げは、人口密集地域へのリスクを最小限に抑えるため、海上への明確な飛行経路を持つ沿岸部の施設から行われるのが一般的だった。しかし、特殊な機体や水平発射プラットフォームを利用する内陸型打ち上げシステムは、天候への依存度の低減、製造拠点からの近接性、運用上の柔軟性といった利点を提供する。Sagittarius Logisticsはこれらの恩恵を活用し、宇宙へ向かう貨物の新たな回廊を開拓することを目指す。",
-        "今回調達された120万ドルの資金は、これらの独自な打ち上げ施設の初期開発とインフラ計画に充てられる。具体的な場所は明かされていないものの、内陸での運用に焦点を当てることは、確立された沿岸部のパラダイムを超え、ペイロード輸送における新たなアプローチへのコミットメントを示している。この資金調達ラウンドにより、同社は詳細なエンジニアリングとサイト選定のプロセスを開始する体制が整う。",
-        "この動きは、小型衛星の展開や専用ペイロードミッションの経済性を大きく変える可能性がある。打ち上げインフラを分散させることで、Sagittarius Logisticsはより強靭でアクセスしやすい宇宙経済に貢献し、混雑した沿岸部の射場に代わる選択肢を提供し、特定の軌道投入におけるリードタイムを短縮する可能性を秘めている。",
-        "「新たな打ち上げ企業が登場した」と元のレポートは指摘し、この独自の運用モデルの出現を強調した。",
-        "宇宙での生活や仕事について考える人々にとって、多様な打ち上げオプションの増加は具体的な意味を持つ。打ち上げ地点がより多く、地理的に多様になるにつれて、軌道上や月面居住地へのサプライチェーンはより堅牢になるだろう。このアクセス性の向上は、重要な資材、生命維持システム、さらには消費財を新たなオフワールドコミュニティに届けるコストを削減し、持続的な居住をより経済的に実現可能にし、少数のボトルネックとなる港への依存度を低くする可能性がある。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Sagittarius Logistics, a new player in the space industry, has secured $1.2 million to develop launch sites not on the coast, but inland. Think of it like building a new type of airport or shipping port, but specifically designed for rockets, allowing for more flexible and potentially cheaper ways to send things into space. Instead of being limited to seaside locations, they are exploring new geographical options for space access.",
-        "For Tokyo readers, this development points to a future where space services become more resilient and potentially more affordable. If rockets can launch from more places, it means less reliance on a few key sites, reducing delays and increasing the overall capacity to put satellites into orbit. This could translate to more stable and faster internet connections, more accurate GPS services for navigation and logistics within Japan, and even more reliable weather forecasting, as the infrastructure supporting these services becomes more robust.",
-        "This impact is likely 5–10 years away, contingent on Sagittarius Logistics successfully developing and scaling its technology, and on regulatory frameworks adapting to these new inland launch models. The main gating factor will be demonstrating the safety and efficiency of such operations and securing the necessary permits.",
-        "In Japan, while direct \"inland\" orbital launch sites are less common due to geography, the spirit of private sector innovation in launch capabilities is strong. Companies like Interstellar Technologies are actively developing and launching their own rockets from domestic sites, aiming to provide flexible and affordable access to space. Their efforts, though from a coastal site in Hokkaido, share Sagittarius Logistics' ambition to diversify launch options and reduce costs for a burgeoning space economy."
-      ],
-      "ja": [
-        "宇宙産業の新しい担い手であるSagittarius Logisticsが、沿岸部ではなく内陸に打ち上げ施設を開発するため、120万ドルを調達しました。これは、ロケット専用の新しい空港や港を内陸に作るようなもので、より柔軟で、もしかしたら安価な方法で宇宙に物を送れるようになる可能性を秘めています。海沿いの限られた場所だけでなく、新たな地理的選択肢から宇宙へアクセスしようという試みです。",
-        "東京の読者にとって、この進展は、宇宙サービスがより強靭になり、将来的には手頃な価格になる可能性を示唆しています。ロケットがより多くの場所から打ち上げられるようになれば、少数の主要な射場に依存することが減り、遅延が少なくなり、全体として衛星を軌道に乗せる能力が高まります。これは、より安定した高速インターネット接続、日本国内でのナビゲーションや物流に役立つより正確なGPSサービス、さらには気象予報の信頼性向上にもつながるかもしれません。これらのサービスを支えるインフラがより堅牢になるためです。",
-        "この影響が具体的に感じられるようになるのは、おそらく5年から10年先になるでしょう。Sagittarius Logisticsが技術開発と規模拡大に成功し、内陸型打ち上げモデルに対応する規制の枠組みが整備されることが前提となります。主な障壁は、こうした運用が安全で効率的であることを実証し、必要な許認可を得ることになるでしょう。",
-        "日本では、地理的な制約から直接的な「内陸型」軌道打ち上げ施設は少ないものの、打ち上げ能力における民間部門の革新の精神は非常に活発です。インターステラテクノロジズのような企業は、自社開発のロケットを国内の射場から積極的に打ち上げており、柔軟で手頃な宇宙アクセスを提供することを目指しています。彼らの取り組みは、北海道の沿岸部からの打ち上げですが、打ち上げオプションを多様化し、成長する宇宙経済のためにコストを削減するという点で、Sagittarius Logisticsの目指す方向性と共通しています。"
-      ]
-    },
-    "source": {
-      "name": "Payload",
-      "url": "https://payloadspace.com/exclusive-sagittarius-logistics-raises-1-2m-to-build-inland-launch-capabilities/"
-    },
-    "sourceGuid": "https://payloadspace.com/?p=33667",
-    "status": "published"
-  },
-  {
-    "slug": "starlab-oasis-crafting-a-home-in-orbit",
-    "category": "culture",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-13T21:25:55.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/KqwWii385QWmsk3ReaUnPC-1920-80.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Starlab Oasis: Crafting a Home in Orbit",
-      "ja": "Starlab Oasis：軌道上に「家」を築く"
-    },
-    "dek": {
-      "en": "A new orbital habitat module, Starlab Oasis, prioritizes human well-being and aesthetic comfort, moving beyond purely functional designs to envision future off-world living spaces.",
-      "ja": "新しい軌道上居住モジュール「Starlab Oasis」は、人間のウェルビーイングと美的快適性を重視し、単なる機能性から一歩進んだ未来の地球外生活空間を構想する。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "LOW EARTH ORBIT",
-      "ja": "地球低軌道"
-    },
-    "tags": [
-      {
-        "en": "orbital habitats",
-        "ja": "軌道上居住施設"
-      },
-      {
-        "en": "space architecture",
-        "ja": "宇宙建築"
-      },
-      {
-        "en": "human factors",
-        "ja": "人間工学"
-      },
-      {
-        "en": "inflatable modules",
-        "ja": "膨張式モジュール"
-      }
-    ],
-    "body": {
-      "en": [
-        "The confines of space travel have long been defined by engineering necessity. Cylindrical modules, packed with equipment, prioritized function over form. But a new approach is emerging, one that considers the human element beyond mere survival.",
-        "Voyager Space and Nanoracks, through their Starlab program, are spearheading this shift with their \"Starlab Oasis\" habitat module. Slated for a 2027 orbital test, this inflatable structure promises a departure from traditional designs.",
-        "The Oasis module boasts an internal volume of 80 cubic meters, significantly more expansive than current International Space Station (ISS) modules. It is designed to comfortably house four crew members for extended missions, offering private quarters and a communal area. The inaugural unit is expected to launch aboard a SpaceX Falcon Heavy.",
-        "Its most striking feature is the integration of larger, panoramic windows, intended to mitigate psychological stress from confinement. The interior surfaces are also being developed with tactile materials, moving beyond cold metal to softer, more inviting textures. This design philosophy acknowledges that living in space requires more than just life support; it demands a sense of home.",
-        "> The original report noted that the design \"acknowledges that living in space requires more than just life support; it demands a sense of home.\"",
-        "## A New Standard for Off-World Living",
-        "Unlike the utilitarian corridors of the International Space Station, Starlab Oasis aims to create a more adaptable and aesthetically pleasing environment. This modular, human-centric design suggests a future where off-world habitats are not merely laboratories, but genuine living spaces. For those who will eventually reside beyond Earth, such innovations mean a tangible shift in daily experience. The architecture of future settlements will likely reflect these early considerations for well-being, influencing everything from furniture design to personal routines, making prolonged stays not just feasible, but genuinely livable."
-      ],
-      "ja": [
-        "宇宙空間での生活は、これまで工学的な制約によって形作られてきた。機能が最優先され、居住空間はしばしば機器で満たされた円筒形モジュールに過ぎなかった。しかし今、単なる生存を超えた人間的な要素を考慮する、新たな設計思想が生まれつつある。",
-        "Voyager SpaceとNanoracksがStarlabプログラムを通じて推進する「Starlab Oasis」居住モジュールは、この変化の先駆けとなる。2027年の軌道上試験が予定されているこの膨張式構造は、従来の設計からの脱却を意味する。",
-        "Oasisモジュールは、80立方メートルという広大な内部容積を誇り、現在の国際宇宙ステーション（ISS）のモジュールと比較しても格段に広い。4人の乗組員が長期ミッションで快適に過ごせるよう設計されており、個室と共有エリアが設けられる。初号機はSpaceXのFalcon Heavyで打ち上げられる見込みだ。",
-        "その最も注目すべき特徴は、大きなパノラマ窓の導入である。これは閉鎖環境における心理的ストレスを軽減することを目的としている。内装材も、冷たい金属からより柔らかく、居心地の良い質感へと移行しており、触覚的な快適さが追求されている。宇宙での居住には、生命維持だけでなく、心の安らぎが必要であるという認識がこの設計には込められている。",
-        "> 原文より「宇宙での居住には、生命維持だけでなく、心の安らぎが必要であるという認識が設計には込められている」",
-        "## 宇宙居住の新たな基準",
-        "国際宇宙ステーションの機能的な通路とは異なり、Starlab Oasisはより適応性が高く、美的な魅力を備えた環境を目指す。このモジュール式の人間中心設計は、将来の宇宙居住施設が単なる実験室ではなく、真の生活空間となる未来を示唆している。将来的に地球外で生活する人々にとって、こうした革新は日常生活の質を大きく変えるだろう。未来の居住地の建築は、初期の段階からウェルビーイングへの配慮を反映し、家具のデザインから個人の習慣に至るまで、あらゆる側面に影響を与え、長期滞在は単に可能になるだけでなく、真に快適なものとなる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a spacious, inflatable apartment building, but instead of being on Earth, it's floating in orbit. That's essentially what Starlab Oasis is: a new kind of space station module designed not just for science, but for comfortable living. It's much roomier than previous modules, with big windows and softer interior finishes, making it feel less like a laboratory and more like a home.",
-        "For Tokyo readers, this shift toward more livable space habitats could eventually influence industrial design and materials science here on Earth. As space tourism and longer orbital stays become more common, the demand for aesthetically pleasing, psychologically supportive environments will grow. This could lead to new collaborations between aerospace firms and Japanese interior design or architectural practices, focusing on modularity, lightweight materials, and sensory comfort for compact living spaces, both in orbit and in densely populated cities.",
-        "We might see initial influences within 5-10 years. This timeframe is gated by the successful long-duration testing of modules like Starlab Oasis and the subsequent commercialization of such designs. Japan's own space industry and architectural firms would need to actively engage with these emerging standards, perhaps through joint ventures or specialized R&D.",
-        "While Japan's JAXA and Mitsubishi Heavy Industries (MHI) have traditionally focused on robust, functional modules for the ISS (like Kibo), private companies like ispace or even architectural firms like NIKKEN SEKKEI could eventually explore similar human-centric design philosophies for lunar or orbital habitats. Astroscale, known for orbital debris removal, might find a future role in maintaining such habitats, but the direct design and living aspect would require new ventures or partnerships. The current focus is primarily on engineering, so a dedicated \"space home design\" sector is still nascent but poised for growth."
-      ],
-      "ja": [
-        "想像してみてください、地球上ではなく軌道上を漂う、広々とした膨張式のアパートメントのような建物です。Starlab Oasisとは、まさにそのような新しいタイプの宇宙ステーションモジュールで、科学実験だけでなく、快適な居住空間としての利用を目指しています。これまでのモジュールよりもはるかに広く、大きな窓や柔らかい内装材が特徴で、研究室というよりは、まるで家のような感覚を提供します。",
-        "東京の読者にとって、このような居住性の高い宇宙居住施設への転換は、やがて地球上の工業デザインや材料科学にも影響を与える可能性があります。宇宙旅行や長期滞在が一般的になるにつれて、美的に心地よく、心理的に支えとなる環境への需要は高まるでしょう。これは、航空宇宙企業と日本のインテリアデザインや建築設計事務所との間で、軌道上と都市部のコンパクトな居住空間の両方に向けて、モジュール性、軽量素材、感覚的な快適さに焦点を当てた新たな協業を生み出すかもしれません。",
-        "最初の影響は5〜10年以内に見られるかもしれません。この期間は、Starlab Oasisのようなモジュールの長期試験の成功と、その後の商業化にかかっています。日本の宇宙産業や建築設計事務所は、これらの新しい基準に積極的に関与し、共同事業や専門的な研究開発を通じて取り組む必要があるでしょう。",
-        "JAXAや三菱重工業（MHI）はこれまで、ISSの「きぼう」のような堅牢で機能的なモジュールに注力してきましたが、ispaceのような民間企業や、日建設計のような建築設計事務所が、将来的に月面や軌道上の居住施設で同様の人間中心設計哲学を探求する可能性があります。アストロスケールは軌道上のデブリ除去で知られていますが、居住施設の直接的な設計や生活空間の提供には新たな事業や提携が必要となるでしょう。現在は工学的な側面に焦点が当たっていますが、「宇宙住宅デザイン」という分野はまだ黎明期にあり、今後の成長が期待されます。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-13-2026"
-    },
-    "sourceGuid": "NEEdnmBUohgt3YAkrsgKUi",
     "status": "published"
   }
 ]

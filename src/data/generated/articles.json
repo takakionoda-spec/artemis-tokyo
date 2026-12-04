@@ -1,5 +1,175 @@
 [
   {
+    "slug": "the-quiet-architecture-of-distant-worlds",
+    "category": "research",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-03T18:57:01.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
+    },
+    "title": {
+      "en": "The Quiet Architecture of Distant Worlds",
+      "ja": "遠き世界の静かなる秩序"
+    },
+    "dek": {
+      "en": "New astrometric data from the Gaia mission reveals that giant-planet pairs maintain a disciplined coplanarity, offering a sobering lesson in architectural restraint for off-world planners.",
+      "ja": "ガイア探査機による最新の天体測定データは、巨大惑星のペアが驚くほど整然とした同一平面上の軌道を維持していることを明らかにした。それは遠未来の宇宙建築に、静かな規律のあり方を問いかけている。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / GENEVA",
+      "ja": "東京・ジュネーブ"
+    },
+    "tags": [
+      {
+        "en": "Astrophysics",
+        "ja": "天体物理学"
+      },
+      {
+        "en": "Orbital Mechanics",
+        "ja": "軌道力学"
+      },
+      {
+        "en": "Gaia Mission",
+        "ja": "ガイア探査機"
+      },
+      {
+        "en": "Planetary Systems",
+        "ja": "惑星系"
+      }
+    ],
+    "body": {
+      "en": [
+        "Planetary systems are rarely born in absolute harmony; gravity is an incessant editor, rewriting orbits through scattering and secular tugs until serenity is lost. While compact constellations of terrestrial worlds have long been observed to share a common plane, the geometrical discipline of heavy, multi-planet systems composed of gas giants has remained elusive. Now, by fusing high-precision time-series astrometry from the European Space Agency's Gaia mission fourth data release with fifteen thousand published radial-velocity measurements, astronomers have reconstructed the mutual inclinations of thirty-four distinct giant-planet pairs.",
+        "The findings suggest a surprising degree of structural order where chaos was once assumed to reign. Among fifteen planetary pairs measured with a precision superior to ten degrees, every single system exhibits a mutual inclination of less than twenty-five degrees. Across the broader population, the distribution of these orbital angles conforms to a truncated Gaussian model with a dispersion of roughly fifteen degrees.",
+        "> Giant planets are generally well-aligned: all 15 planet pairs with measurement precision better than 10° have i_mut < 25°.",
+        "This measured alignment persists despite the substantial eccentricities—the elliptical stretching—found in many of these distant systems. Classical models of chaotic planet-planet scattering often predict far more violent disorientation, with heavy worlds knocking one another into skewed, intersecting trajectories. Instead, the universe appears to favor a disciplined coplanarity, preserving a quiet geometric order even among massive bodies capable of immense gravitational disruption.",
+        "For the engineers and architects sketching the contours of permanent human settlement beyond Earth, these celestial geometries are not merely academic curiosities. As we design orbital habitats, logistics corridors, and staging nodes that must balance immense masses in delicate equilibrium, the universe provides a masterclass in structural economy. Understanding how massive systems maintain coherence under stress informs the way we handle large-scale off-world manufacturing, cargo distribution, and the spatial arrangement of our own artificial infrastructures in low gravity.",
+        "When people eventually live and work amidst the scattered debris of the solar system, their daily rhythms will be governed by these same invisible lines of force. The spacing of transport routes, the timing of orbital insertion burns, and the very layout of rotating habitats will inherit the physical constraints of celestial mechanics. Recognizing that even chaotic giant planets settle into graceful alignment reminds us that successful long-term habitation off-world depends entirely on finding harmony within systemic constraints."
+      ],
+      "ja": [
+        "惑星系は最初から調和に満ちて生まれるわけではない。重力は絶え間なく軌道を書き換え、散乱や相互作用を通じて静けさを奪っていく。小型の岩石惑星からなるコンパクトな系が同じ平面を共有していることは以前から知られていたが、複数の巨大ガス惑星を抱える重い系がどのような幾何学的秩序を持っているのかは、長く謎に包まれていた。",
+        "欧州宇宙機関のガイア探査機による第4データリリースにおける高精度な時系列天体測定データと、これまでに発表された1万5000件の視線速度測定値を組み合わせることで、天文学者たちは34組の巨大惑星ペアの相互軌道傾斜角を精密に割り出すことに成功した。その結果は、かつてカオスが支配していると考えられていた領域に、驚くほど整然とした構造が存在することを示している。",
+        "> 巨大惑星はおおむね綺麗に整列している。測定精度が10度より優れた15組の惑星ペアはすべて、相互傾斜角が25度未満であった。",
+        "特筆すべきは、これらの遠方系で見られる顕著な楕円軌道や偏心にもかかわらず、惑星ペアがしっかりと整列している点だ。惑星同士の激しい散乱を想定した従来の動力学モデルは、より乱雑な軌道の交差を予測していたが、実際の宇宙はより秩序ある平面性を好むようである。巨大な質量を持つ天体同士であっても、重力の暴力的な衝突を避け、静かな幾何学的調和を保ち続けている。",
+        "地球外での永住環境や産業基盤の設計に携わる者にとって、この天体の幾何学は単なる学術的関心事ではない。将来の軌道上居住施設や巨大な貨物輸送のハブを構築する際、私たちは微細なバランスの上に成り立つ構造的経済性を学ぶ必要がある。巨大システムがストレス下でどのようにしてその調和を維持しているかを知ることは、宇宙空間での大規模製造や物流網の設計、さらには人工的なインフラの空間配置そのものを規定する指針となる。",
+        "遠い将来、人類が太陽系のあちこちに定住し、それぞれの暮らしを営むとき、日々の営みはこうした不可視の力学的な線に律されることになる。輸送ルートの間隔、軌道投入のタイミング、そして回転式居住区の設計そのものが、天体物理学の課す物理的制約を受け継ぐのだ。どれほど混沌とした条件に見えても、持続可能な宇宙環境は常にシステミックな制約のなかに調和を見出すことから始まる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In plain words, a massive astronomical survey has mapped the orbital geometry of distant multi-planet systems and discovered that giant gas planets tend to orbit their stars in neat, orderly planes rather than chaotic, crossed trajectories.",
+        "For readers in Tokyo, this fundamental research into orbital stability reinforces the bedrock reliability of the precision timing and satellite networks upon which modern high-density urban logistics, automated transit, and financial synchronization rely.",
+        "This systemic predictability translates into operational confidence within a 5 to 10 year horizon, as commercial satellite constellations and deep-space communication relays increasingly depend on stable, long-term orbital mechanics.",
+        "Domestically, institutions such as the National Astronomical Observatory of Japan and JAXA continue to refine high-precision astrometry and orbital tracking, building the foundational data architecture necessary for both deep-space exploration and safe near-Earth operations."
+      ],
+      "ja": [
+        "一言で言えば、今回の研究は遠く離れた星系にある巨大な惑星たちの軌道を精密に調べ上げ、それらがバラバラに動き回るのではなく、整然とした同じ平面の上を回っている傾向があることをつきとめたというものだ。",
+        "東京で暮らす読者にとって、こうした宇宙の軌道安定性に関する基礎研究は、私たちが日常的に利用している高精度な衛星測位や通信ネットワークの信頼性を裏打ちする目に見えない土台となる。",
+        "今後5年から10年のスパンにおいて、商業衛星コンステレーションや深宇宙通信の運用精度がさらに高まることで、都市の物流や災害予測のインフラはより盤石なものになっていくだろう。",
+        "国内では、国立天文台やJAXA（宇宙航空研究開発機構）が長年培ってきた高精度な天体測定と軌道計算の技術が、こうした次世代の宇宙空間利用における信頼性の高い羅針盤となっている。"
+      ]
+    },
+    "source": {
+      "name": "arXiv",
+      "url": "http://arxiv.org/abs/2612.06296v1"
+    },
+    "sourceGuid": "http://arxiv.org/abs/2612.06296v1",
+    "status": "published"
+  },
+  {
+    "slug": "the-european-space-agency-commissions-feasibility-studies-for-orbital-refueling-",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
+    },
+    "title": {
+      "en": "The European Space Agency Commissions Feasibility Studies for Orbital Refueling Depots",
+      "ja": "欧州宇宙機関、軌道上給油ステーションの実現性調査に向け企業を選定"
+    },
+    "dek": {
+      "en": "As orbital infrastructure demands greater longevity, the European Space Agency looks to commercial partners to design the first generation of filling stations in low Earth orbit.",
+      "ja": "宇宙インフラの長寿命化が求められる中、欧州宇宙機関（ESA）は商業パートナーと組み、地球低軌道における初の給油ステーションの設計に乗り出す。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / PARIS",
+      "ja": "東京・パリ"
+    },
+    "tags": [
+      {
+        "en": "Orbital Refueling",
+        "tag_ja": "軌道上給油"
+      },
+      {
+        "en": "ESA",
+        "tag_ja": "欧州宇宙機関"
+      },
+      {
+        "en": "Orbit Fab",
+        "tag_ja": "オービット・ファブ"
+      },
+      {
+        "en": "DeltaVision",
+        "tag_ja": "デルタビジョン"
+      }
+    ],
+    "body": {
+      "en": [
+        "The timeline of industrial infrastructure on Earth has traditionally moved from motion to maintenance. Automobiles arrived decades before the first roadside pumps appeared to sustain them, and maritime shipping established global routes long before the advent of the floating bunker. In orbit, however, the sequence is tightening.",
+        "The European Space Agency has awarded contracts to American-founded orbital refueling specialist Orbit Fab and German engineering firm DeltaVision to study the architecture of orbital depots. Announced in December 2026, the parallel studies mark a formal step toward establishing a recurring supply chain for satellites that would otherwise exhaust their propellant and become drift assets.",
+        "Orbit Fab, known for developing standard interfaces for propellant transfer, will bring its commercial docking architecture to the European framework. DeltaVision contributes structural engineering expertise suited to the thermal and mechanical stresses of long-duration cryogenic storage in space.",
+        "The contracts address a central inefficiency of modern spacecraft design. Satellites carry finite fuel loads to handle station-keeping and orbital adjustments, meaning their operational lifespans are dictated entirely by how much weight they can lift off the launchpad.",
+        "> The first petrol stations started popping up a decade or two after the invention of petrol-powered cars.",
+        "By shifting from disposable hardware to serviceable infrastructure, these studies anticipate an orbital economy where spacecraft are designed to be topped up rather than decommissioned. For the engineers, insurers, and operators who will manage off-world assets, the shift transforms satellites from expensive, single-use consumer goods into enduring real estate.",
+        "What this means for the people who will eventually design, maintain, and finance commercial operations off-world is a fundamental shift in capital expenditure. Instead of pricing a satellite for a rigid ten-year window, operators will calculate depreciation against an indefinite timeline of refueling runs, altering the baseline economics of every enterprise operating above the atmosphere."
+      ],
+      "ja": [
+        "地上におけるインフラの歴史は、移動手段の誕生ののちに補給拠点が整備されるという順序をたどってきた。自動車の普及からガソリンスタンドの登場までには時間を要し、海上航路も同様に補給網の確立を後から追う形で発展した。しかし、宇宙空間ではそのタイムラインが圧縮されつつある。",
+        "欧州宇宙機関（ESA）は、軌道上給油ステーションの概念設計を進めるため、米国の軌道上給油専門企業オービット・ファブ（Orbit Fab）およびドイツのエンジニアリング企業デルタビジョン（DeltaVision）に調査を発注した。2026年12月に発表されたこの並行調査は、推進剤を使い果たせば廃却されてきた人工衛星に対し、持続的な補給網を築くための公式な第一歩となる。",
+        "オービット・ファブは推進剤移送用の標準化されたインターフェース開発で知られており、その商業用ドッキング技術を欧州の枠組みにもたらす。一方のデルタビジョンは、宇宙空間における長期的な極低温燃料の保存にかかる熱的・機械的負荷に耐えうる構造設計の専門性を寄与する。",
+        "これらの契約が対象とするのは、現代の宇宙機設計における構造的な非効率性である。衛星は姿勢制御や軌道修正のために限られた量の燃料を搭載して打ち上げられるため、その寿命は初期に抱え込んだ重量によって厳しく制限されている。",
+        "> 原文より：最初のガソリンスタンドが自動車の発明から1、2十年経って現れたように、衛星にとってこの節目ははるかに長い時間を要している。",
+        "使い捨てのハードウェアから保守可能なインフラへの転換は、燃料を補給しながら運用し続ける軌道経済の到来を予感させる。宇宙アセットを管理する技術者や保険業者、事業運営者にとって、この変化は使い捨ての高価な消耗品を、維持管理すべき不動産へと変貌させる。",
+        "将来的に宇宙空間で暮らし、働き、経済活動を営む人々にとって、これは資本投下のあり方を根本から変える意味を持つ。10年というあらかじめ定められた寿命を見据えて製造コストを回収するのではなく、無期限の燃料補給を前提とした持続的な運用設計が、軌道上ビジネスの新たな基準となっていくだろう。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In plain words, the European Space Agency is paying engineering firms to figure out how to build gas stations in orbit. Just as a long-distance freight truck needs fuel stops along the highway rather than carrying all its diesel from the loading dock, future satellites will be built to pull alongside an orbiting tank and fill up.",
+        "For readers in Tokyo, the downstream effects of this shift will touch domestic weather forecasting, precise GPS navigation used by logistics fleets, and high-resolution Earth observation data. When satellites no longer expire the moment their thruster fuel runs out, the services they beam down—from disaster early-warning to financial market timestamps—become cheaper, more stable, and less prone to sudden gaps in coverage.",
+        "This transition is likely to mature over the next five to ten years, gated not by launch vehicle capability—which is advancing rapidly—but by the international agreement and regulatory frameworks needed to govern commercial fuel transactions in low Earth orbit.",
+        "In Japan, comparable commercial ingenuity is already visible in the work of companies like Astroscale, which tackles space debris removal, and ispace, which designs lunar logistics. While Japanese firms have focused more heavily on debris mitigation and landing services rather than orbital refueling directly, the domestic aerospace sector possesses the exact structural precision and materials science heritage required to participate in this emerging maintenance economy."
+      ],
+      "ja": [
+        "一言で言えば、欧州宇宙機関が宇宙空間にガソリンスタンドを作るための設計図を描き始めたということである。長距離を走る大型トラックがすべての燃料を最初から積み込むのではなく途中で補給するように、人工衛星も軌道上で燃料を継ぎ足しながら長く使い続ける仕組みを作ろうとしている。",
+        "東京で暮らす読者にとって、この変化は日々の生活の背後にあるインフラの安定性となって現れる。気象予報の精度、物流網を支える正確なGPSの位置情報、そして災害時の早期警戒システムなどがより途切れなく提供されるようになる。衛星が燃料切れで突然寿命を迎えることがなくなれば、それらのデータを利用する地上側のサービスも長期的なコストダウンが可能になる。",
+        "こうした軌道上補給の仕組みが実用化されるのは、今後5年から10年のスパンが見込まれる。ロケットの打ち上げ能力そのものというよりも、宇宙空間における商業取引のルールや国際間の法整備がどのスピードで整うかが鍵となる。",
+        "日本国内では、スペースデブリ（宇宙ごみ）の除去に取り組むアストロスケールや、月面輸送を手がけるispaceといった民間企業がすでに独自の軌道上サービスを開拓している。直接的な給油ではなく回収や輸送に主眼が置かれているものの、日本のものづくりが持つ高い精度と素材科学の蓄積は、こうした次世代の軌道上保守経済において極めて親和性の高い基盤となっている。"
+      ]
+    },
+    "source": {
+      "name": "Payload",
+      "url": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/"
+    },
+    "sourceGuid": "https://payloadspace.com/?p=33923",
+    "status": "published"
+  },
+  {
     "slug": "the-hands-that-clean-the-threshold",
     "category": "artemis",
     "issue": "Vol. 12",
@@ -1127,8 +1297,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "The Shifting Neutrality of Orbit: When Commercial Satellites Become Strategic Assets",
@@ -1641,8 +1811,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Aerospacelab's European Expansion Signals New Era for Satellite Production",
@@ -1899,8 +2069,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Geopolitical Realities Ascend in the Off-World Sphere",
@@ -2241,8 +2411,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "SpaceX Receives Approval for Orbital AI Data Centers",
@@ -2415,8 +2585,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "BlackSky Bolsters Geospatial Intelligence with EpochGeo Acquisition",
@@ -2849,8 +3019,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Quantum Space Goes Public Amid Resurgent SPAC Activity",
@@ -3019,8 +3189,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Perovskite Solar Cells to Test on ISS, Signifying a Lighter Future for Off-World Power",
@@ -3277,8 +3447,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Powering the Lunar Frontier: NASA's Foundation for Off-World Habitats",
@@ -4051,8 +4221,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
     },
     "title": {
       "en": "Enhanced Defenses for Orbital Operations",
@@ -4307,7 +4477,7 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0a0a0c"
     },
     "title": {
@@ -4391,8 +4561,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -4479,8 +4649,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Global Reach: Starlink's Direct-to-Cell Ambition",
@@ -4565,8 +4735,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -4651,8 +4821,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "HEO's Insights Next: A Clearer View of Orbital Traffic",
@@ -4825,8 +4995,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
     },
     "title": {
       "en": "Accelerating the Search for Worlds: AI Unlocks Exoplanet Atmospheric Secrets",
@@ -4913,8 +5083,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -5001,8 +5171,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -5517,8 +5687,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -5689,8 +5859,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -5775,8 +5945,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -5945,8 +6115,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Washington's New Alignment: Shifting Tides for Space Funding",
@@ -6205,8 +6375,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Starship Upper Stage Recovery: A New Economic Gravity",
@@ -6705,174 +6875,6 @@
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14"
     },
     "sourceGuid": "DgdZZtxDvW8MrqWA4cfVfk",
-    "status": "published"
-  },
-  {
-    "slug": "lunar-regolith-3d-printing-advances-personalized-off-world-habitats",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-14T11:00:00.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/eTx9CqSdHCrZHuxLJAGrKP-1920-80.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Lunar Regolith 3D Printing Advances Personalized Off-World Habitats",
-      "ja": "月面レゴリス3Dプリントが拓く、パーソナルな居住空間の未来"
-    },
-    "dek": {
-      "en": "New European technology demonstrates the capacity for intricate, customized structures on the Moon, moving beyond purely utilitarian designs for future lunar residents.",
-      "ja": "欧州の新技術は、月面での複雑かつカスタマイズ可能な構造物構築能力を実証した。将来の月面居住者にとって、実用性のみに留まらない設計へと移行する。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "EUROPEAN SPACE AGENCY, NOVEMBER 2026",
-      "ja": "欧州宇宙機関, 2026年11月"
-    },
-    "tags": [
-      {
-        "en": "Lunar Habitats",
-        "ja": "月面居住地"
-      },
-      {
-        "en": "3D Printing",
-        "ja": "3Dプリント"
-      },
-      {
-        "en": "Regolith",
-        "ja": "レゴリス"
-      },
-      {
-        "en": "Off-world Architecture",
-        "ja": "オフワールド建築"
-      }
-    ],
-    "body": {
-      "en": [
-        "A significant step forward in off-world construction has been announced, with the European Space Agency (ESA) and Italian firm D-Shape successfully demonstrating an advanced method for 3D printing structures using lunar regolith. This development brings the prospect of customizable and aesthetically varied lunar habitats closer to reality.",
-        "The recent test, conducted in a simulated lunar environment, involved printing a two-meter tall dome section. This structure showcased the integration of complex internal lattice patterns, which are crucial for enhancing insulation and structural integrity while simultaneously reducing the overall material mass by 30% compared to solid structures.",
-        "This new technique represents an evolution from earlier regolith sintering methods. It allows for a significantly finer level of detail and the seamless integration of utility pathways directly within the printed walls. Such precision opens avenues for more sophisticated architectural forms.",
-        "The implications extend beyond mere engineering efficiency. The ability to create highly customized internal geometries means that future lunar residents may not be confined to standardized, bunker-like living spaces. Instead, habitats could reflect individual preferences and cultural expressions.",
-        "> \"This technology moves us closer to truly livable off-world environments, not just survival shelters.\"",
-        "Imagine an early lunar settlement where each dwelling possesses unique features, perhaps a distinct ceiling texture or an integrated furniture element. This shift introduces the concept of personal identity and choice into the stark lunar landscape, a fundamental aspect of human culture.",
-        "Such advancements suggest a future where the architecture of off-world colonies is not solely dictated by functional necessity but also by design principles that foster comfort, belonging, and individual expression. It transforms a habitat from a mere shelter into a home, complete with the subtle marks of its inhabitants."
-      ],
-      "ja": [
-        "月面での建設において重要な進展が発表された。欧州宇宙機関（ESA）とイタリアのD-Shape社が、月面レゴリスを用いた3Dプリントによる構造物構築の高度な手法を実証したのである。この開発は、カスタマイズ可能で美的にも多様な月面居住空間の実現をより現実的なものにする。",
-        "最近行われた模擬月面環境での試験では、高さ2メートルのドーム型セクションがプリントされた。この構造物は、複雑な内部格子パターンを統合しており、これは断熱性と構造的完全性を高める上で極めて重要である。同時に、固体の構造物に比べ、全体の材料質量を30%削減することにも成功した。",
-        "この新技術は、従来のレゴリス焼結法からの進化を示すものだ。より精密なディテールと、ユーティリティ経路を壁内部に直接統合することを可能にする。このような精度は、より洗練された建築様式への道を開く。",
-        "その影響は単なる工学的効率を超えて広がる。高度にカスタマイズされた内部形状を作成できる能力は、将来の月面居住者が標準化されたバンカーのような居住空間に限定されないことを意味する。むしろ、居住空間は個人の好みや文化的表現を反映できるようになるだろう。",
-        "> 「この技術は、単なる生存シェルターではなく、真に住みやすいオフワールド環境へと私たちを近づけるものです。」",
-        "初期の月面居住地において、それぞれの住居が独自の特色、例えば独特の天井の質感や統合された家具要素を持つことを想像してみてほしい。この変化は、人間文化の根幹である個人的なアイデンティティと選択という概念を、無機質な月面風景にもたらす。",
-        "このような進歩は、オフワールド居住地の建築が機能的な必要性だけでなく、快適さ、帰属意識、そして個々の表現を育む設計原則によっても決定される未来を示唆している。それは居住空間を単なるシェルターから、居住者の微細な痕跡が刻まれた「家」へと変えるのである。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a giant 3D printer, not just for small plastic models, but for entire houses on the Moon. That's essentially what this news is about: European engineers have figured out how to use moon dust, or regolith, to print parts of buildings with intricate designs, making them stronger and lighter.",
-        "For Tokyo readers, this means a future where lunar habitats aren't just sterile, identical boxes. If construction becomes cheaper and more flexible, it could accelerate the development of specialized lunar outposts—for science, tourism, or even resource extraction. It might also influence how we think about prefabrication and custom design here on Earth, especially in urban environments where space is at a premium.",
-        "This impact won't be immediate. We're looking at a timeframe of 5 to 10 years, at minimum. The main bottleneck will be scaling this technology for full-scale lunar deployment and validating its long-term durability in the harsh lunar environment, which requires substantial investment and further testing.",
-        "Japan is also deeply invested in lunar exploration. JAXA, the Japanese space agency, is actively planning lunar infrastructure, and companies like ispace are developing lunar landers capable of delivering payloads to the Moon. While a direct Japanese counterpart for this specific regolith 3D printing method is not yet prominent, the underlying materials science and robotics expertise at institutions like the University of Tokyo or companies like Mitsubishi Heavy Industries could easily pivot to similar applications, contributing to a diverse and customized lunar future."
-      ],
-      "ja": [
-        "小さなプラスチック模型ではなく、月面に家全体をプリントする巨大な3Dプリンターを想像してみてください。今回のニュースはまさにそれです。ヨーロッパの技術者たちは、月の砂、つまりレゴリスを使って、複雑なデザインの建物の部品をプリントし、それをより強く、より軽くする方法を見つけました。",
-        "東京で暮らす読者にとって、これは月面の居住空間が単調で画一的な箱ではなくなる未来を意味します。もし建設がより安価で柔軟になれば、科学、観光、あるいは資源採掘のための特殊な月面拠点の開発が加速する可能性があります。また、地球上、特に空間が貴重な都市環境におけるプレハブ建築やカスタムデザインの考え方にも影響を与えるかもしれません。",
-        "この影響はすぐには現れません。少なくとも5年から10年という期間を見込む必要があります。主な課題は、この技術を本格的な月面展開のためにスケールアップすること、そして過酷な月面環境での長期的な耐久性を検証することであり、これには多大な投資とさらなる試験が必要です。",
-        "日本も月探査に深く関与しています。宇宙航空研究開発機構（JAXA）は月面インフラの整備を積極的に計画しており、ispaceのような企業は月面着陸機を開発し、ペイロードを月に届ける能力を持っています。この特定のレゴリス3Dプリント技術に直接対応する日本の企業はまだ目立っていませんが、東京大学のような研究機関や三菱重工業のような企業が持つ基盤的な材料科学やロボット技術の専門知識は、同様の応用へと容易に転用され、多様でカスタマイズされた月面の未来に貢献するでしょう。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/stargazing/see-jupiter-and-mars-make-a-spectacular-close-approach-overnight-nov-15-16"
-    },
-    "sourceGuid": "4jdbxkuR3vM6CFdvWJPMAQ",
-    "status": "published"
-  },
-  {
-    "slug": "commercial-space-federation-expands-influence-with-cesiumastro-membership",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-13T18:00:00.000Z",
-    "readingMinutes": 3,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
-    },
-    "title": {
-      "en": "Commercial Space Federation Expands Influence with CesiumAstro Membership",
-      "ja": "商業宇宙連盟、CesiumAstroを迎え影響力拡大"
-    },
-    "dek": {
-      "en": "The Commercial Space Federation's inclusion of CesiumAstro highlights the growing integration of advanced connectivity solutions into the US space economy's policy-making apparatus.",
-      "ja": "商業宇宙連盟がCesiumAstroを準会員として迎えたことは、先進的な接続ソリューションが米国宇宙経済の政策決定機構に深く統合されつつある現状を示す。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "Washington, D.C.",
-      "ja": "ワシントンD.C."
-    },
-    "tags": [
-      {
-        "en": "Commercial Space",
-        "ja": "商業宇宙"
-      },
-      {
-        "en": "Satellite Communications",
-        "ja": "衛星通信"
-      },
-      {
-        "en": "US Space Policy",
-        "ja": "米国宇宙政策"
-      }
-    ],
-    "body": {
-      "en": [
-        "The landscape of space commerce is increasingly shaped by the collaborative efforts between industry and policy. In Washington D.C., the Commercial Space Federation (CSF) serves as a pivotal advocate for private enterprise, bridging technological innovation with legislative frameworks.",
-        "On November 13, 2026, the CSF announced the addition of CesiumAstro as its newest Associate Member. This move underscores a deepening integration of specialized technology firms into the broader commercial space ecosystem.",
-        "CesiumAstro is recognized for its advanced connectivity solutions, particularly active phased array antennas and software-defined radios designed for space applications. These components are critical for high-throughput data transfer and reliable communication in orbit.",
-        "This membership signals an increasing consolidation of technological leadership within the commercial space sector. Such alliances are crucial for shaping legislative frameworks that support the expansion of orbital and deep-space infrastructure.",
-        "> \"A global leader in advanced connectivity solutions for the space and defense markets.\"",
-        "The federation's expanded roster reflects a maturing landscape where private companies are not merely contractors but actively contribute to the architecture of future space policy. This dynamic shift informs how resources are allocated and how regulatory environments are constructed.",
-        "For those establishing lives off-world, reliable, high-bandwidth communication will be as fundamental as breathable air. This integration of companies like CesiumAstro into policy-making bodies directly influences the quality and accessibility of the digital infrastructure that will underpin lunar cities, Martian outposts, and orbital habitats. The texture of daily life — from remote work to entertainment, from medical telemetry to family video calls — will be shaped by the robustness of these networks."
-      ],
-      "ja": [
-        "宇宙商業の展望は、産業界と政策立案者との協調的な努力によって、ますます形成されつつある。ワシントンD.C.に拠点を置く米国商業宇宙連盟（CSF）は、民間企業の主要な擁護者として、技術革新と法制度を結びつける役割を担っている。",
-        "2026年11月13日、CSFはCesiumAstroを新たな準会員として迎えたと発表した。この動きは、特殊技術を持つ企業が広範な商業宇宙エコシステムに深く統合されつつある現状を浮き彫りにする。",
-        "CesiumAstroは、宇宙用途に特化したアクティブフェーズドアレイアンテナやソフトウェア無線といった先進的な接続ソリューションで知られている。これらのコンポーネントは、軌道上での高スループットデータ転送と信頼性の高い通信にとって不可欠である。",
-        "この提携は、商業宇宙分野における技術的リーダーシップの統合が進んでいることを意味する。このような連携は、軌道上や深宇宙におけるインフラ拡大を支える法的枠組みを形成する上で極めて重要となる。",
-        "「宇宙および防衛市場向け先進接続ソリューションのグローバルリーダー」",
-        "連盟の会員拡大は、民間企業が単なる契約者ではなく、未来の宇宙政策を設計する主体として積極的に貢献する、成熟した状況を反映している。この動的な変化は、資源の配分方法や規制環境の構築に直接的な影響を与えるだろう。",
-        "月面都市や火星基地、あるいは軌道上の居住空間で生活を築く人々にとって、信頼性の高い高帯域幅通信は、呼吸する空気と同じくらい不可欠なものとなる。CesiumAstroのような企業が政策決定機関に加わることは、遠隔作業からエンターテイメント、医療データ伝送から家族とのビデオ通話に至るまで、オフワールドでの日常生活の質とアクセス性を直接的に左右するデジタルインフラの堅牢性を決定づけるだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "A major US industry group, the Commercial Space Federation, which lobbies the government on behalf of space companies, has added a new member, CesiumAstro. This company makes the advanced communication equipment — like smart antennas — that satellites use to talk to Earth and to each other. It's like a new, highly specialized delivery truck company joining a powerful national freight association.",
-        "For Tokyo readers, this points to a future where satellite communication services become even more robust and integrated. This could mean more stable mobile network connections even in remote areas, faster data for weather forecasting, and potentially higher quality satellite TV and radio services. The underlying technology could also influence the design of next-generation communication devices.",
-        "This impact is likely to be felt within 3-5 years, as new satellite constellations utilizing these advanced communication systems become fully operational. The gating factor will be the speed of deployment and the global adoption of these new standards by telecommunication providers, including those serving Japan.",
-        "Japan has its own players in this field, such as IHI Aerospace and Mitsubishi Electric, which develop communication technologies for satellites. While not directly analogous to CesiumAstro's specific phased array focus for commercial constellations, companies like Synspective are deploying their own constellations and would benefit from similar advanced communication infrastructure, or develop it internally. The expertise in high-frequency electronics and antenna design exists, but the commercial ecosystem advocating for its widespread adoption in the same way as CSF is still evolving."
-      ],
-      "ja": [
-        "米国の宇宙産業界を代表する団体である商業宇宙連盟（CSF）に、CesiumAstroという新しい企業が会員として加わりました。CSFは、宇宙関連企業のために政府へ働きかける役割を担っています。CesiumAstroは、人工衛星が地球や他の衛星と通信するために使う、高性能なアンテナのような通信機器を開発しています。例えるなら、高度な技術を持つ運送会社が、強力な全国運送業組合に加わったようなものです。",
-        "東京の読者にとって、これは衛星通信サービスがさらに堅牢になり、統合されていく未来を示唆しています。具体的には、遠隔地での携帯電話の接続がより安定したり、気象予報のためのデータが高速化されたり、あるいは衛星テレビやラジオの品質が向上する可能性が考えられます。この基盤技術は、次世代の通信機器設計にも影響を与えるかもしれません。",
-        "この影響は、これらの先進的な通信システムを利用する新しい衛星コンステレーションが本格的に稼働し始める、今後3〜5年以内に感じられるようになるでしょう。日本を含む世界の通信プロバイダーがこれらの新技術をどれだけ迅速に導入し、展開するかが鍵となります。",
-        "日本にも、IHIエアロスペースや三菱電機といった、衛星通信技術を開発する企業があります。CesiumAstroが商業コンステレーション向けに特化したフェーズドアレイ技術に注力している点とは直接的に一致しませんが、Synspectiveのような企業は独自の衛星コンステレーションを展開しており、同様の先進通信インフラの恩恵を受けるか、あるいは内製化を進めるでしょう。高周波エレクトロニクスやアンテナ設計の専門知識は日本にも存在しますが、CSFのように業界全体の政策を推進する商業エコシステムは、まだ発展途上にあると言えます。"
-      ]
-    },
-    "source": {
-      "name": "SpaceNews",
-      "url": "https://spacenews.com/commercial-space-federation-welcomes-cesiumastro-as-a-new-associate-member/"
-    },
-    "sourceGuid": "https://spacenews.com/?p=627510",
     "status": "published"
   }
 ]

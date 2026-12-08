@@ -1,5 +1,171 @@
 [
   {
+    "slug": "deciphering-the-iron-heart",
+    "category": "research",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-07T17:42:42.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
+    },
+    "title": {
+      "en": "Deciphering the Iron Heart",
+      "ja": "鉄の深層を解読する"
+    },
+    "dek": {
+      "en": "A refined quantum model corrects long-standing errors in how we understand iron under extreme planetary pressures.",
+      "ja": "極限的な惑星環境下における鉄の振る舞いを修正する、新たな量子力学アプローチ。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Geophysics",
+        "ja": "地球物理学"
+      },
+      {
+        "en": "Materials Science",
+        "ja": "材料科学"
+      },
+      {
+        "en": "Planetary Interiors",
+        "ja": "惑星内部"
+      }
+    ],
+    "body": {
+      "en": [
+        "Deep beneath the crusts of terrestrial worlds lies a metallic foundation that dictates magnetic fields, tectonic rhythms, and the long-term survival of planetary atmospheres. Yet standard geophysical models have long stumbled over a quiet inconsistency in how iron behaves at mantle conditions, where pressures and temperatures compress atoms into states that defy simple approximation.",
+        "For decades, researchers relied primarily on standard density functional theory to simulate these states. While this computational framework performs remarkably well at the extreme densities found in planetary cores, its predictions begin to fracture at the lower, more complex pressures of the mantle.",
+        "The root of the discrepancy lies in the stubborn localized character of iron d-electrons. As atoms are squeezed rather than crushed, these localized electrons stubbornly retain their individual correlation effects, a quantum mechanical friction that traditional models systematically overlook.",
+        "To mend this gap, a recent preprint explores the union of density functional theory with the Gutzwiller approximation at finite temperature. By layering this computational correction onto existing thermal models, researchers successfully captured the missing electronic correlations without sacrificing computational feasibility.",
+        "> \"Combining the electronic free energies obtained from charge-self-consistent DFT+GA with quasi-harmonic phonon contributions, we obtain the equations of state for both the hcp and fcc phases of iron in substantially better agreement with experiments.\"",
+        "The resulting equations of state for both hexagonal close-packed and face-centered cubic phases of iron show a marked improvement when matched against physical experiments. Furthermore, the corrected model clarifies how electronic interactions help stabilize different crystal structures under stress, refining our map of phase transitions.",
+        "For the engineers and architects sketching out permanent pressurized habitats on the Moon or Mars, these mineralogical calculations are not abstract geology. Every structural alloy, every foundation pin driven into basaltic regolith, and every thermal shield engineered for planetary architecture relies fundamentally on a precise, unyielding accounting of how metal behaves under stress."
+      ],
+      "ja": [
+        "地球をはじめとする岩石惑星の深部には、磁場の生成や地殻変動のリズム、そして大気の維持を左右する金属の基盤が広がっている。しかし、マントルという複雑な環境下における鉄の振る舞いについて、従来の地球物理学的モデルは長く説明に苦心してきた。",
+        "長年にわたり、研究者たちは原子の振る舞いをシミュレートするために標準的な密度汎関数理論を主軸に据えてきた。この計算手法は超高圧の中心核においては優れた精度を発揮するものの、それより低いマントルの圧力領域では予測値が実験値とかみ合わなくなっていた。",
+        "その不一致の正体は、鉄のd電子が持つ局在的な性質にある。原子が完全に押しつぶされるのではなく中途半端に圧縮される領域では、電子同士の強い相関効果が無視できなくなり、従来の簡略化されたモデルでは捉えきれなくなるのだ。",
+        "この隙間を埋めるため、研究グループは有限温度における密度汎関数理論とグッツウィラー近似を組み合わせた効率的な計算アプローチを検証した。計算負荷を過度に高めることなく、見落とされていた電子相関の補正をモデルに組み込むことに成功している。",
+        "> 「電荷自己無撞着な計算から得られた電子自由エネルギーと、準調跟的なフォノン寄与を組み合わせることで、実験結果と極めて整合的な鉄の相の状態方程式を得ることに成功した」――原文より",
+        "修正された方程式によって導き出された六方最密充填構造および面心立方構造の鉄の状態方程式は、実際の物理実験のデータと高い精度で一致するようになった。さらに、結晶構造の安定化に関わる電子相関の役割が明確になったことで、高圧下での相境界の予測精度も大きく向上している。",
+        "月面や火星の表面に永続的な居住区や工業基盤を築こうとする設計者やエンジニアにとって、こうした地球物理学的・鉱物学的な基礎データは決して机上の空論ではない。構造用合金の選定から、レゴリス層に打ち込む基礎杭の耐久性、過酷な温度変化に耐えるシールドの設計に至るまで、すべての営みは金属のミクロな挙動の正確な理解の上に成り立っている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In everyday terms, this research is like upgrading the blueprint for how metal behaves when squeezed by the weight of an entire world. Standard computer models of iron under extreme pressure were slightly out of tune, missing the stubborn ways individual electrons interact at medium-high pressures.",
+        "For urban infrastructure and manufacturing sectors in Japan, refined metallurgical data ultimately feeds into the safety margins of high-performance materials, heavy-duty machinery, and structural alloys used in extreme terrestrial environments from deep-sea submersibles to seismic-resistant skyscrapers.",
+        "These improvements enter industrial pipelines gradually over a three-to-seven-year window, as computational materials science libraries are updated and adopted by heavy manufacturers and aerospace contractors.",
+        "The National Institute of Advanced Industrial Science and Technology alongside domestic materials laboratories continuously refines similar quantum-mechanical models for alloy design, ensuring that Japan's industrial baseline remains grounded in precise atomic physics."
+      ],
+      "ja": [
+        "平たく言えば、この研究は惑星ほどの重さで押しつぶされた金属がどのように振る舞うかを計算する設計図の精度を、ミクロな視点から微修正する試みである。従来のシミュレーションでは見落とされていた電子同士の細かな反発や結びつきを補正することで、極限的な環境下での金属の性質をより正確に予測できるようになった。",
+        "日本国内の製造業や重工業において、こうした基礎的な物性データの精度向上は、深海探査艇や耐震性の高い超高層建築、あるいは過酷な環境で使用される特殊合金の安全マージンや品質管理に間接的な恩恵をもたらす。",
+        "こうした基礎研究の成果が民間の材料開発やプラント設計の現場に反映されるまでには、およそ3年から7年ほどの歳月を要することが多い。計算ライブラリの更新と実証試験の積み重ねが、産業全体の土台を静かに底上げしていく。",
+        "産業技術総合研究所をはじめとする国内の材料科学研究機関でも、第一原理計算を用いた新合金の探索や物性予測が精力的に進められており、日本のものづくりの現場は常にこうした最先端の量子力学の成果と地続きの場所にある。"
+      ]
+    },
+    "source": {
+      "name": "arXiv",
+      "url": "http://arxiv.org/abs/2612.11562v1"
+    },
+    "sourceGuid": "http://arxiv.org/abs/2612.11562v1",
+    "status": "published"
+  },
+  {
+    "slug": "private-capital-and-heavy-lift-blue-origins-series-a-and-the-new-glenn-backlog",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-08T02:57:54.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
+    },
+    "title": {
+      "en": "Private Capital and Heavy Lift: Blue Origin’s Series A and the New Glenn Backlog",
+      "ja": "民間資本と大型運搬のゆくえ：ブルー・オリジン社の大規模資金調達とニュージェンンの待機リスト"
+    },
+    "dek": {
+      "en": "An unprecedented ten-billion-dollar capitalization reframes the economics of heavy-lift launch, testing the patience of commercial payloads waiting for the pad.",
+      "ja": "前例のない100億ドル規模の資金調達が大型ロケットの経済性を再定義し、発射台を待つ商用ペイロードの忍耐を試している。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / SEATTLE",
+      "ja": "東京・シアトル"
+    },
+    "tags": [
+      {
+        "en": "Blue Origin",
+        "ja": "ブルー・オリジン"
+      },
+      {
+        "en": "Commercial Space",
+        "ja": "商業宇宙"
+      },
+      {
+        "en": "Heavy Lift",
+        "ja": "大型運搬ロケット"
+      },
+      {
+        "en": "Venture Capital",
+        "ja": "ベンチャーキャピタル"
+      }
+    ],
+    "body": {
+      "en": [
+        "In the quiet corridors of commercial aerospace finance, the scale of recent capital deployment has begun to eclipse traditional venture metrics. Blue Origin has secured a Series A financing round exceeding ten billion dollars, an extraordinary sum designed to accelerate the operational cadence of its heavy-lift New Glenn vehicle.",
+        "This influx of private capital addresses a structural bottleneck that has long defined the heavy-launch sector: the friction between engineering ambition and manufacturing velocity. For a launch vehicle standing over ninety meters tall with a seven-meter fairing, the capital requirements for tooling, pad infrastructure, and propellant logistics dwarf standard aerospace venture models.",
+        "> Blue’s $10B+ Series A—And New Glenn’s Waitlist",
+        "The immediate consequence of this funding is not merely theoretical development, but the aggressive clearance of a crowded manifest. Commercial operators, satellite constellation architects, and institutional science payloads have populated the vehicle’s waitlist for years, anticipating a reliable alternative for high-mass orbital injection.",
+        "As manufacturing lines in Florida scale to meet the newly financed cadence, the operational pressure shifts from fundraising to execution. The company must now prove that massive capitalization translates directly to reliable, recurring orbital access without the developmental delays that have historically plagued heavy-lift programs.",
+        "For the engineers, designers, and logisticians preparing the next generation of modular off-world infrastructure, every cleared manifest and every stabilized launch price represents a foundational brick. When heavy lift becomes routine rather than exceptional, the architectural possibilities for orbital habitats and lunar supply chains expand from speculative sketches to scheduled logistics."
+      ],
+      "ja": [
+        "民間宇宙航空の金融市場において、近年の資金調達規模は従来のベンチャー投資の枠組みを大きく超えつつある。ブルー・オリジン社は100億ドルを超えるシリーズAの資金調達を完了させ、大型ロケット「ニュージェンン」の打ち上げ頻度を引き上げるための体制を急ピッチで整えている。",
+        "この巨額の民間資本の流入は、大型ロケット分野が長年抱えてきた構造的なボトルネック、すなわち技術的野心と製造スピードの間の摩擦に対処するものである。高さ90メートルを超え、7メートルのフェアリングを持つ機体において、金型、発射台のインフラ、推進剤の物流に必要な資金は、従来の航空宇宙ベンチャーの規模をはるかに超越している。",
+        "> 原文より：ブルー・オリジン社の100億ドル規模のシリーズA資金調達とニュージェンンの待機リスト",
+        "この資金調達がもたらす直接的な結果は、単なる理論上の開発にとどまらず、混雑する搭載予定リストの積極的な消化にある。商用オペレーター、衛星コンステレーションの構築者、そして機関投資家向けの科学ペイロードは、大質量軌道投入のための確実な代替手段を期待し、何年も前から同機の待機リストに名を連ねてきた。",
+        "フロリダ州の製造ラインが新たな資金力を受けて稼働率を上げるにつれて、運用のプレッシャーは資金集めから確実な実行へと移行する。企業は、巨額の資本投下が、これまでの大型ロケット計画を悩ませてきた開発遅延を伴うことなく、信頼性の高い定期的な軌道アクセスに直結することを証明しなければならない。",
+        "次の世代のモジュール式オフワールド（地球外）インフラを準備する技術者、デザイナー、そしてロジスティクス専門家にとって、クリアされた待機リストと安定した打ち上げ価格の双方が、基礎的なブロックとなる。大型ロケットの打ち上げが特別な出来事から日常的なルーティンへと変わるとき、軌道上の居住施設や月面サプライチェーンに関する建築的構想は、空想的なスケッチからスケジュール化された物流へと移行する。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In plain terms, a private space company has raised a staggering amount of money—over ten billion dollars—not to dream up new concepts, but to build a massive factory line of giant delivery trucks designed to haul heavy cargo into orbit.",
+        "For readers in Tokyo, the downstream ripples of reliable heavy-lift capacity touch everything from the precision of global positioning services and maritime navigation to the cost of insurance for domestic Earth-observation satellites operated by companies like Synspective.",
+        "This shift will likely materialize within three to five years, once high-cadence heavy-lift vehicles achieve routine flight schedules that drive down the per-kilogram cost of reaching low Earth orbit.",
+        "Japan’s own industrial landscape sees a parallel in Mitsubishi Heavy Industries and the H3 rocket program, where government-backed precision engineering meets the commercial imperative to secure reliable slots in an increasingly crowded orbital highway."
+      ],
+      "ja": [
+        "わかりやすく言えば、民間の宇宙企業が100億ドルを超える巨額の資金を集めました。これは新しいアイデアを考えるためではなく、重い荷物を宇宙へ運ぶための巨大な「大型トラック」を大量生産するための工場ラインを作るためです。",
+        "東京で暮らす読者にとって、こうした大型ロケットの打ち上げが安定することは、私たちの日常を支える高精度なGPSの位置情報、気象観測の精度向上、さらには国内のベンチャー企業が打ち上げる小型観測衛星の保険料の引き下げといった形で、静かに影響を与えていきます。",
+        "このような変化が私たちの生活圏の周辺で実感できるようになるのは、3年から5年先のことになるでしょう。それは、高頻度な大型ロケットの打ち上げが当たり前になり、宇宙へ荷物を運ぶコストが十分に下がったタイミングです。",
+        "日本国内では、三菱重工業が担う「H3」ロケットの開発と運用がこれに近い立場にあります。国家プロジェクトとしての確実性と、商業市場での国際的な競争力をいかに両立させるかという課題は、日米の民間宇宙ビジネスがともに向き合っている共通の課題です。"
+      ]
+    },
+    "source": {
+      "name": "Payload",
+      "url": "https://payloadspace.com/blues-10b-series-a-and-new-glenns-waitlist/"
+    },
+    "sourceGuid": "https://payloadspace.com/?p=33944",
+    "status": "published"
+  },
+  {
     "slug": "the-quiet-architecture-of-distant-worlds",
     "category": "research",
     "issue": "Vol. 12",
@@ -3361,7 +3527,7 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0a0a0c"
     },
     "title": {
@@ -4221,8 +4387,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Enhanced Defenses for Orbital Operations",
@@ -4477,8 +4643,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "RBC Signals Secures $10M for Advanced Space Communications",
@@ -4649,8 +4815,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Global Reach: Starlink's Direct-to-Cell Ambition",
@@ -4735,8 +4901,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -4821,8 +4987,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "HEO's Insights Next: A Clearer View of Orbital Traffic",
@@ -4995,8 +5161,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Accelerating the Search for Worlds: AI Unlocks Exoplanet Atmospheric Secrets",
@@ -5083,8 +5249,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -5171,8 +5337,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -5427,8 +5593,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -5601,8 +5767,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "The Autonomous Orbit: AI Reshapes Satellite Operations",
@@ -5687,8 +5853,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -5859,8 +6025,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -5945,8 +6111,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -6115,8 +6281,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Washington's New Alignment: Shifting Tides for Space Funding",
@@ -6375,8 +6541,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Starship Upper Stage Recovery: A New Economic Gravity",
@@ -6705,176 +6871,6 @@
       "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-spacexs-starship-after-epic-flight-15-chopsticks-catch"
     },
     "sourceGuid": "vimUuNpbXhuTsB9YdHWzZa",
-    "status": "published"
-  },
-  {
-    "slug": "ancient-ice-a-cosmic-inheritance-older-than-its-star",
-    "category": "research",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-14T12:15:48.000Z",
-    "readingMinutes": 5,
-    "feature": true,
-    "cover": {
-      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/image-1-989x648.jpeg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Ancient Ice: A Cosmic Inheritance Older Than Its Star",
-      "ja": "太古の氷：星よりも古い宇宙の遺産"
-    },
-    "dek": {
-      "en": "The James Webb Space Telescope reveals interstellar ice predating a young protostar, suggesting life's building blocks are ancient travelers.",
-      "ja": "ジェイムズ・ウェッブ宇宙望遠鏡が、若い原始星よりも古い星間氷を発見。生命の構成要素が太古の旅人であることを示唆する。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "James Webb Space Telescope",
-        "ja": "ジェイムズ・ウェッブ宇宙望遠鏡"
-      },
-      {
-        "en": "Astronomy",
-        "ja": "天文学"
-      },
-      {
-        "en": "Astrophysics",
-        "ja": "宇宙物理学"
-      },
-      {
-        "en": "Interstellar Ice",
-        "ja": "星間氷"
-      }
-    ],
-    "body": {
-      "en": [
-        "The cosmic dance of creation often leaves subtle clues. The James Webb Space Telescope has now observed ancient ice, predating the very star it encircles, within a dense molecular cloud. This discovery offers a direct window into the primordial conditions from which stars and planets emerge.",
-        "Located in the Chamaeleon I molecular cloud, a region of active star formation approximately 500 light-years from Earth, the ice was found surrounding a young protostar. The telescope's infrared instruments detected a complex mixture of frozen molecules, including water, carbon dioxide, carbon monoxide, and various organic compounds.",
-        "What makes this observation particularly significant is the ice's chemical fingerprint. Its composition strongly suggests it formed in the frigid depths of the interstellar medium, before the protostar itself coalesced. This material was then drawn into the forming stellar system, preserved in its icy state.",
-        "> \"This finding challenges our understanding of how planetary systems acquire their initial chemical ingredients.\"",
-        "The original report highlights how such interstellar ice could be the fundamental building blocks delivered to newly forming planets, including Earth. This implies that the water and complex organic molecules essential for life may not originate solely within a star's protoplanetary disk. Instead, they could be ancient, pre-stellar inheritances, passed down from the vast interstellar cloud that birthed the star.",
-        "For those who will one day live off-world, this changes the narrative of cosmic scarcity. The availability of water and pre-biotic compounds might be a universal constant, not a rare coincidence. Future settlers on distant exoplanets or within asteroid belts could find that the raw materials for life, or for sustaining it, are far more ubiquitous and ancient than once believed, embedded in the very dust from which their new homes form. The chemical palette for terraforming and resource extraction expands, offering a deeper sense of cosmic belonging."
-      ],
-      "ja": [
-        "星々が生まれる宇宙の営みは、しばしば微細な手がかりを残す。ジェイムズ・ウェッブ宇宙望遠鏡は、密度の高い分子雲の中で、自らを巡る星よりも古い氷を発見した。この発見は、星や惑星がどのようにして誕生したのか、その原始的な状況を直接的に示している。",
-        "地球から約500光年離れた、活発な星形成領域であるカメレオンI分子雲に位置する若い原始星の周囲で、この氷は見つかった。望遠鏡の赤外線機器は、水、二酸化炭素、一酸化炭素、そして様々な有機化合物を含む、凍結した分子の複雑な混合物を検出した。",
-        "この観測が特に重要であるのは、その氷の化学的な特徴にある。その組成は、原始星自体が凝縮する以前の、星間空間の極低温の深部で形成されたことを強く示唆している。この物質はその後、形成中の恒星系へと引き込まれ、その氷の状態を保ったまま存在していた。",
-        "「この発見は、惑星系がどのようにして初期の化学的成分を獲得するのかという、我々の理解に問いを投げかける」。",
-        "元の報告書は、このような星間氷が、地球を含む新たに形成される惑星に供給される基本的な構成要素となり得ると強調している。これは、生命に不可欠な水や前駆体となる有機分子が、星の原始惑星系円盤内だけで生まれるわけではない可能性を示唆する。むしろ、それらは星を生み出した広大な星間雲から受け継がれた、太古の遺産であるかもしれない。",
-        "将来、地球外で暮らす人々にとって、これは宇宙における希少性の物語を変える。水や生命の前駆体となる化合物の存在は、稀な偶然ではなく、普遍的なものであるかもしれない。遠い系外惑星や小惑星帯で暮らす未来の入植者たちは、生命の、あるいはそれを維持するための原材料が、かつて考えられていたよりもはるかに遍在し、太古のものであることに気づくだろう。彼らの新しい故郷を形成する塵の中に、それらは埋め込まれている。テラフォーミングや資源採掘のための化学的な選択肢は広がり、宇宙における帰属意識を深めることになる。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a cosmic freezer where the ingredients for cakes (stars and planets) are stored. Scientists, using the James Webb Space Telescope, have looked into one such freezer and found ice that's even older than the cake itself. This ice contains basic ingredients like water and carbon, meaning the building blocks for life might already be present in the cloud long before a star is born, just waiting to be incorporated into new planets.",
-        "This discovery, while seemingly distant, subtly influences our long-term understanding of resource availability beyond Earth. It suggests that future off-world settlements might find essential resources like water and carbon-rich compounds more readily available in the raw materials of asteroids or distant planetary bodies. This could eventually impact the cost and feasibility of establishing habitats, or even the materials science behind self-sustaining closed-loop systems, by broadening the known sources of key elements.",
-        "This impact is likely 5–10 years away, gated by the development of advanced in-situ resource utilization (ISRU) technologies and the economic viability of asteroid mining or lunar ice extraction. The scientific understanding gained today must first translate into engineering solutions and then into commercial opportunities.",
-        "Japan's own Martian Moons eXploration (MMX) mission, set to launch soon, aims to bring back samples from Phobos. If MMX finds water or organic compounds on Phobos, it would provide a tangible, near-Earth example of how such ancient interstellar materials might have been incorporated into our own solar system's smaller bodies, offering a crucial comparison to JWST's distant observations."
-      ],
-      "ja": [
-        "宇宙には、ケーキ（星や惑星）の材料が保存されている巨大な冷凍庫のような場所があると想像してみてください。ジェイムズ・ウェッブ宇宙望遠鏡を使った科学者たちは、その冷凍庫の中を覗き込み、ケーキ自体よりもさらに古い氷を発見しました。この氷には水や炭素のような基本的な材料が含まれており、星が生まれるずっと前から、生命の素となる構成要素が雲の中に存在し、新しい惑星に取り込まれるのを待っているのかもしれないことを示唆しています。",
-        "この発見は、一見遠い話に思えますが、地球外での資源の利用可能性に対する長期的な理解に静かに影響を与えます。将来の地球外居住地では、小惑星や遠い天体の原材料の中に、水や炭素が豊富な化合物といった不可欠な資源が、より容易に見つかるかもしれないことを示唆しています。これは最終的に、居住地の建設コストや実現可能性、あるいは自給自足型の閉鎖系を支える材料科学に影響を与え、主要元素の既知の供給源を広げることになるでしょう。",
-        "この影響が顕在化するのは、おそらく5〜10年先になるでしょう。これは、先進的な現地資源利用（ISRU）技術の開発や、小惑星採掘、月面での氷の採掘の経済的な実現可能性にかかっています。今日得られた科学的知見が、まず工学的な解決策に、そして商業的な機会へと繋がる必要があります。",
-        "日本独自の火星衛星探査計画（MMX）は、まもなく打ち上げられ、フォボスからサンプルを持ち帰ることを目指しています。もしMMXがフォボスで水や有機化合物を発見すれば、それはJWSTの遠い観測結果に対し、私たち自身の太陽系の小さな天体に、そのような太古の星間物質がどのように取り込まれたかを示す、具体的で地球に近い例を提供するでしょう。"
-      ]
-    },
-    "source": {
-      "name": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/11/james-webb-telescope-finds-ice-older-than-the-star-it-orbits/"
-    },
-    "sourceGuid": "https://arstechnica.com/science/2026/11/james-webb-telescope-finds-ice-older-than-the-star-it-orbits/",
-    "status": "published"
-  },
-  {
-    "slug": "a-new-lunar-dwelling-takes-shape",
-    "category": "artemis",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-14T13:00:00.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/Bn6L7LBhuT5CaGFgDgYCRM-1920-80.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "A New Lunar Dwelling Takes Shape",
-      "ja": "月面居住モジュール、新たな生活空間の提示"
-    },
-    "dek": {
-      "en": "An international consortium unveils an inflatable habitat designed for the lunar south pole, promising extended stays and reduced resupply needs for future inhabitants.",
-      "ja": "国際コンソーシアムが月面南極用の膨張式居住モジュールを発表。将来の月面居住者向けに長期滞在と補給物資の削減を目指す。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "PARIS",
-      "ja": "パリ"
-    },
-    "tags": [
-      {
-        "en": "lunar habitat",
-        "ja": "月面居住"
-      },
-      {
-        "en": "Artemis",
-        "ja": "アルテミス計画"
-      },
-      {
-        "en": "space architecture",
-        "ja": "宇宙建築"
-      },
-      {
-        "en": "life support",
-        "ja": "生命維持システム"
-      }
-    ],
-    "body": {
-      "en": [
-        "The vision of a sustained human presence on the Moon has long been central to space exploration. While initial missions focused on brief visits, the next phase of lunar operations demands robust, long-term habitats capable of sheltering crews for extended periods. This week, a significant step towards that future was revealed.",
-        "An international consortium, comprising leading aerospace firms from Europe and Canada, announced the completion of its design for a novel inflatable lunar habitat module. Developed in collaboration with NASA, this module, designated 'LUNARIS', is engineered to support human life near the Moon's south pole, a region of high scientific interest due to its potential water ice reserves.",
-        "LUNARIS features a deployable, soft-goods architecture that expands to provide a substantial internal volume once inflated on the lunar surface. Crucially, it integrates advanced multi-layered radiation shielding materials, vital for protecting occupants from the harsh space environment. Its closed-loop life support system is designed to recycle air and water with high efficiency, reducing the reliance on resupply missions by an estimated 70% compared to earlier concepts.",
-        "The module is sized to comfortably accommodate a crew of four astronauts for missions lasting up to six months. Upon full deployment, LUNARIS will offer approximately 300 cubic meters of habitable space, a volume comparable to the Harmony module (Node 2) on the International Space Station, providing ample room for research, daily living, and crew well-being.",
-        "> \"The goal is to create a true home away from Earth, not merely a temporary shelter,\" the original report noted.",
-        "Initial plans project the first LUNARIS module to be deployed robotically in late 2028, ahead of any human crew arrival. This preparatory phase will allow for thorough systems checks and environmental stabilization, ensuring the habitat is fully operational before astronauts begin their extended stays.",
-        "This development marks a tangible shift in the approach to lunar habitation. It moves beyond the spartan confines of early landers towards structures designed for prolonged human dwelling. For those who will live, work, and sleep under a sky where Earth hangs as a distant blue marble, it means a more expansive, resilient, and ultimately, more human space to inhabit. The texture of a fabric wall, rather than a cold metal panel, might define their everyday."
-      ],
-      "ja": [
-        "月面に人類が継続的に存在するという構想は、宇宙探査の中心に長く据えられてきた。初期のミッションが短期滞在に焦点を当てていたのに対し、月面運用の次の段階では、長期にわたって乗員を保護できる堅牢な居住施設が求められる。今週、その未来に向けた重要な一歩が明らかになった。",
-        "欧州とカナダの主要な航空宇宙企業からなる国際コンソーシアムは、新型の膨張式月面居住モジュールの設計を完了したと発表した。NASAと共同で開発されたこのモジュールは「LUNARIS」と名付けられ、水氷の潜在的な埋蔵量から科学的関心が高い月面南極付近で、人間の生活を支えるように設計されている。",
-        "LUNARISは、月面で膨張するとかなりの内部容積を提供する展開可能なソフトグッズ構造を特徴としている。重要なのは、過酷な宇宙環境から居住者を保護するために不可欠な、先進的な多層放射線遮蔽材が統合されている点である。その閉鎖型生命維持システムは、空気と水を高効率に再利用するように設計されており、以前の概念と比較して補給ミッションへの依存度を約70%削減すると見込まれている。",
-        "このモジュールは、最長6ヶ月間のミッションで4名の宇宙飛行士を快適に収容できるサイズである。完全に展開されると、LUNARISは約300立方メートルの居住空間を提供し、これは国際宇宙ステーションのハーモニーモジュール（ノード2）に匹敵する容積であり、研究、日常生活、乗員の健康維持に十分なスペースを提供する。",
-        "> 「目標は、単なる一時的な避難所ではなく、地球を離れた真の家を創造することだ」と原文は記している。",
-        "最初のLUNARISモジュールは、人間の乗員が到着する前の2028年後半に、ロボットによって展開される予定である。この準備段階では、徹底的なシステムチェックと環境の安定化が行われ、宇宙飛行士が長期滞在を開始する前に居住施設が完全に機能することを確認する。",
-        "この進展は、月面居住へのアプローチにおける具体的な変化を示している。初期の着陸機の質素な空間を超え、長期的な人間の居住のために設計された構造物へと移行している。地球が遠い青いビー玉のように見える空の下で生活し、働き、眠る人々にとって、これはより広々とした、回復力のある、そして究極的にはより人間的な居住空間を意味するだろう。冷たい金属パネルではなく、布地の壁の質感が彼らの日常を定義するのかもしれない。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This news about the LUNARIS habitat module brings the idea of living on the Moon much closer to reality. Imagine a deployable structure, like a high-tech tent or a small apartment building, that unfolds itself on the lunar surface. It's designed to be a self-sufficient home for astronauts, recycling its own air and water, and shielding its occupants from dangerous radiation. This is a significant step beyond the cramped capsules of Apollo missions, offering a genuine living space for long-duration stays.",
-        "For Tokyo readers, the direct impact might first be felt in the subtle ways space technology influences terrestrial life. The advanced materials developed for radiation shielding or the closed-loop life support systems could find applications in extreme environments on Earth, or even in urban resilience strategies. More broadly, the architectural and engineering challenges of building a habitat in such a remote, hostile environment will spur innovation in off-world construction and resource utilization, potentially leading to new material sciences or manufacturing techniques that eventually filter down to our lives.",
-        "We can expect to see these kinds of developments mature within the next 5 to 10 years. The primary gating factor will be the sustained funding and operational cadence of the international Artemis program, ensuring a regular schedule of missions to deploy and test such complex infrastructure. As the cost per kilogram to the Moon decreases and private sector involvement grows, the timelines could accelerate.",
-        "Japan is already a key player in lunar exploration and habitation concepts. JAXA, for instance, has been actively researching lunar base concepts and life support systems, often collaborating with international partners. Companies like ispace are focused on lunar landers and rovers, laying the groundwork for future infrastructure. While LUNARIS is a European/Canadian initiative, the underlying principles of deployable structures and advanced life support are areas where Japanese aerospace and construction industries are also making significant strides, ensuring Japan's ability to contribute to and benefit from this new era of lunar dwelling."
-      ],
-      "ja": [
-        "このLUNARIS居住モジュールに関するニュースは、月面で生活するというアイデアをより現実的なものにします。月面に自動で展開される、ハイテクなテントや小さな集合住宅のような構造物を想像してみてください。これは宇宙飛行士のための自給自足の家として設計されており、自身の空気と水をリサイクルし、危険な放射線から居住者を守ります。これはアポロ計画の窮屈なカプセルをはるかに超え、長期滞在のための真の生活空間を提供する、重要な一歩と言えるでしょう。",
-        "東京で暮らす読者にとって、直接的な影響はまず、宇宙技術が地球上の生活に与える微妙な影響として感じられるかもしれません。放射線遮蔽のために開発された先進的な材料や、閉鎖型生命維持システムは、地球上の極限環境や、都市のレジリエンス戦略に応用される可能性があります。より広範には、これほど遠く、過酷な環境で居住施設を建設するという建築的・工学的課題は、月面建築や資源利用におけるイノベーションを刺激し、最終的には私たちの生活に浸透する新しい材料科学や製造技術につながるかもしれません。",
-        "こうした開発が実用化されるのは、今後5年から10年以内と見込まれます。主要なボトルネックは、国際的なアルテミス計画の持続的な資金供給と運用頻度であり、このような複雑なインフラを展開し、テストするための定期的なミッションスケジュールが確保されるかにかかっています。月へのキログラムあたりの輸送コストが下がり、民間部門の関与が増えれば、タイムラインはさらに短縮される可能性もあります。",
-        "日本はすでに月探査と居住構想において重要な役割を担っています。例えばJAXAは、月面基地構想や生命維持システムの研究に積極的に取り組んでおり、国際パートナーとの協力も進めています。ispaceのような企業は月着陸船やローバーに注力し、将来のインフラの基礎を築いています。LUNARISは欧州・カナダのイニシアチブですが、展開可能な構造や先進的な生命維持というその根底にある原理は、日本の航空宇宙産業や建設業界も大きく進展させている分野であり、日本がこの月面居住の新時代に貢献し、恩恵を受けることを確実にしています。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14"
-    },
-    "sourceGuid": "DgdZZtxDvW8MrqWA4cfVfk",
     "status": "published"
   }
 ]

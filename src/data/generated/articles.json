@@ -1,5 +1,175 @@
 [
   {
+    "slug": "the-static-test-of-return",
+    "category": "artemis",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-09T19:47:42.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1532153975070-2e9ab71f1b14?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
+    },
+    "title": {
+      "en": "The Static Test of Return",
+      "ja": "静かなる帰還の試練"
+    },
+    "dek": {
+      "en": "Before human boots touch the lunar south pole, cryogenic propellant must settle into the aluminum-lithium skin of the Space Launch System without incident.",
+      "ja": "人類が再び月面の土を踏む前に、巨大な燃料タンクへ極低温の液体が安全に満たされなければならない。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / KENNEDY SPACE CENTER",
+      "ja": "東京 / ケネディ宇宙センター"
+    },
+    "tags": [
+      {
+        "en": "Artemis III",
+        "ja": "アルテミス3号"
+      },
+      {
+        "en": "Space Launch System",
+        "ja": "スペース・ローンチ・システム"
+      },
+      {
+        "en": "NASA",
+        "ja": "NASA"
+      },
+      {
+        "en": "Lunar Architecture",
+        "ja": "月面建築"
+      }
+    ],
+    "body": {
+      "en": [
+        "At Launch Complex 39B at the Kennedy Space Center in Florida, the architecture of return is subjected to the quiet violence of freezing liquid.",
+        "Engineers and technicians are preparing to load more than 700,000 gallons of supercold liquid hydrogen and liquid oxygen into a modified configuration of the Space Launch System known as the short stack.",
+        "Scheduled for the coming weeks ahead of the Artemis III mission, this wet dress rehearsal is designed to test valves, seals, and automated countdown sequences under the exact thermal stress of a launch attempt.",
+        "Unlike full-scale stack configurations that carry the Orion spacecraft and its eventual human crew, this abbreviated hardware assembly isolates the core stage and interim cryogenic propulsion stage to diagnose recurring propellant-loading anomalies.",
+        "NASA has invited media to witness the loading operations, a rare operational transparency for a program whose timeline remains under intense scrutiny from international partners and fiscal auditors alike.",
+        "> NASA Invites Media to Artemis III Short Stack Tanking Test",
+        "Every valve seated correctly and every pressure threshold maintained during this cryogenic loading brings the agency closer to establishing a permanent operational rhythm on the lunar surface.",
+        "For the engineers, architects, and designers drafting the interiors of future pressurized rovers and long-duration habitats, these ground tests dictate the rigid schedules that will eventually govern off-world architecture and domestic life in low gravity."
+      ],
+      "ja": [
+        "フロリダ州のケネディ宇宙センター第39B発射台において、月面再接近に向けたインフラの静かなる試練が始まろうとしている。",
+        "技術者たちは、スペース・ローンチ・システム（SLS）の短期構成モデルに対し、70万ガロンを超える極低温の液体水素と液体酸素を充填する準備を進めている。",
+        "アルテミス第3号ミッションを見据えて実施されるこのウェット・ドレス・リハーサル（燃料充填を伴う総合演習）は、実際の打ち上げ時と同等の熱的ストレス下で、バルブやシール、自動カウントダウンの挙動を確認するために行われる。",
+        "有人宇宙船オライオンを搭載する完全な機体構成とは異なり、今回の検証ではコアステージと中間極低温推進ステージに焦点を絞り、過去に発生した燃料充填時のトラブルシューティングを集中的に行う。",
+        "NASAは一連の充填作業へのメディアの立ち入りを許可し、スケジュールへの厳しい視線が注がれる中で高い透明性を維持している。",
+        "> NASA Invites Media to Artemis III Short Stack Tanking Test",
+        "極低温の液体が金属の皮膚を満たし、すべての圧力閾値が維持されるたびに、月面での持続的な活動に向けた現実味が帯びてくる。",
+        "将来の月面居住モジュールや生命維持システムの設計者にとって、こうした地上の厳格なテストこそが、オフワールドにおける生活空間の安全と規律の土台を形作っている。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In plain words, this news is about filling a massive, skyscraper-tall rocket with extremely cold liquid fuel to make sure it does not leak before it leaves the ground. It is the aerospace equivalent of checking the fuel lines on a newly designed aircraft before it carries passengers.",
+        "For readers in Tokyo, this ongoing testing cadence directly influences the reliability of the global scientific and communication infrastructure overhead, while setting the technical baseline for Japan's own participation in lunar surface logistics through the pressurized rover project.",
+        "The timeframe for these tangible downstream effects sits squarely within the next three to five years, gated primarily by the technical cadence of successful uncrewed and crewed flight tests in Florida and the associated budgetary approvals in Washington and Tokyo.",
+        "The domestic counterpart leading this structural charge is JAXA alongside Mitsubishi Heavy Industries, whose H3 rocket programme and ongoing contributions to the international lunar gateway demonstrate a parallel commitment to heavy-lift reliability and precision engineering."
+      ],
+      "ja": [
+        "一言で言えば、このニュースは、地球を離れる前に巨大なロケットの燃料タンクから燃料が漏れないことを確認するための、地道で慎重な地上テストの公開である。新幹線の新型車両を線路に乗せる前に、ブレーキや配管の気密性を徹底的に点検する作業に似ている。",
+        "東京で暮らす読者にとって、こうした着実な打ち上げ準備の積み重ねは、将来的な国際宇宙ステーションの後継施設や、月面探査車といった次世代インフラの信頼性を担保する基盤となる。宇宙産業のサプライチェーンに連なる国内の素材・精密部品メーカーにとっても、品質基準の試金石である。",
+        "私たちがその影響を具体的なかたちで意識するようになるのは、今後3年から5年のスパンだろう。JAXAやNASAのスケジュール進行、そして国内でのロケット打ち上げ実績の積み重ねがその分水嶺となる。",
+        "こうした動向において日本側の受け皿となるのは、H3ロケットの開発を進める宇宙航空研究開発機構（JAXA）と三菱重工業であり、彼らの堅実な機体開発の歩みが、国際的な月面探査の枠組みを支えている。"
+      ]
+    },
+    "source": {
+      "name": "NASA Artemis",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
+    },
+    "sourceGuid": "https://www.nasa.gov/?post_type=press-release&#038;p=1071817",
+    "status": "published"
+  },
+  {
+    "slug": "architectures-of-abundance",
+    "category": "research",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-09T18:57:01.000Z",
+    "readingMinutes": 5,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
+    },
+    "title": {
+      "en": "Architectures of Abundance",
+      "ja": "豊饒の星系構造"
+    },
+    "dek": {
+      "en": "New astrometric data reveals that systems hosting small inner worlds are disproportionately likely to harbor distant, massive giants.",
+      "ja": "最新の位置天文学データが示すのは、内側に小さな岩石惑星を持つ星系ほど、外側に巨大な惑星を伴う確率が顕著に高いという事実である。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Astrometry",
+        "ja": "位置天文学"
+      },
+      {
+        "en": "Exoplanets",
+        "ja": "系外惑星"
+      },
+      {
+        "en": "Gaia",
+        "ja": "ガイア宇宙望遠鏡"
+      },
+      {
+        "en": "Planetary Systems",
+        "ja": "惑星系"
+      }
+    ],
+    "body": {
+      "en": [
+        "For decades, planetary theorists debated a neat division in the cosmos: systems built for small, intimate worlds of rock and iron, versus those dominated by sprawling gas giants whose sheer gravity acts as a gravitational scythe. The clean lines of this dichotomy have begun to blur under the lens of modern astrometry. Using time-series data from Gaia Data Release 4, researchers have mapped the outer architectures surrounding two hundred and ninety K-type stars previously identified by the Transiting Exoplanet Survey Satellite as hosts to compact inner worlds.",
+        "Comparing these targets against a meticulously matched control group of two thousand nine hundred stars, the survey revealed outer giant planet candidates orbiting two point four percent of the compact-system hosts, compared to just zero point nine percent of the control sample. These distant bodies, possessing masses predominantly between one and fifteen times that of Jupiter at orbital separations ranging from one to four astronomical units, appear nearly three times more frequently around stars that already nurture small inner planets.",
+        "> The results imply an enhancement in the occurrence of outer giants around stars with small inner planets, with a ninety-eight percent probability that the enhancement factor exceeds unity.",
+        "This statistical excess grows even more pronounced in metal-rich environments where the raw ingredients for planetary construction are abundant, as well as in systems hosting volatile-rich sub-Neptunes rather than dry super-Earths. The finding refutes models suggesting that the runaway growth of giant gas planets inevitably starves or disrupts the delicate assembly of smaller, habitable-zone worlds.",
+        "Instead, it points toward a more permissive cosmic vernacular—one where the same primordial disk dynamics that pack rocky planets close to their suns can also anchor colossal guardians in the distant cold. For the architects of humanity's off-world future, this architectural coexistence matters deeply. It suggests that stellar systems capable of supporting sprawling inner habitats may frequently come bundled with immense reservoirs of water, volatiles, and heavy elements waiting in the outer darkness, transforming distant solar systems from isolated outposts into integrated logistics hubs."
+      ],
+      "ja": [
+        "宇宙の秩序において、小さな岩石惑星が寄り添う内側世界と、圧倒的な重力で周囲を支配する巨大ガス惑星の外側世界は、長らく排他的な存在として語られてきた。だが、位置天文学の精密化はその二分法を静かに解体しつつある。ガイア計画の第4次データリリースによる時系列観測から、TESSが捉えた内側惑星を持つ290個のK型星を対象に、その外部軌道を巡る巨大惑星の存在が精査された。",
+        "2900個の対照星との比較分析により、コンパクトな内側星系を持つ恒星の約2.4パーセントに、木星の1倍から15倍の質量を持ち、1から4天文単位の距離を公転する巨大惑星の候補が検出された。これは対照群の0.9パーセントという出現率を大きく上回り、小さな内側惑星を持つ星系ほど外側巨大惑星を伴う確率が約2.7倍に達することを示している。",
+        "> 原文より：「小さな内側惑星を持つ星系における外側巨大惑星の出現率の上昇を示唆している」",
+        "この傾向は、惑星材料となる重元素が豊富な金属量の高い恒星や、乾燥したスーパーアースよりも揮発性物質に富むサブネプチューンを抱える系において、さらに顕著になることが確認された。巨大惑星の形成が内側世界の構築を阻害するという従来の理論モデルに対し、今回の結果は明確な反証を突きつける形となった。",
+        "それは、太陽系の形成史が決して例外的な孤島ではなく、宇宙全体に通底する普遍的な建築様式に従っていることを示唆している。将来的にオフワールドでの居住や資源採掘を進める人類にとって、内側の居住可能領域と外側の巨大な資源貯蔵庫がひとつの星系内で共存しているという確率は、遠き新天地への航海計画に具体的な資源調達の現実味をもたらすものである。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In everyday terms, this discovery describes a neighborhood where the presence of compact apartment blocks close to the station surprisingly correlates with vast, quiet parks on the city's outer edge. Rather than having to choose between dense proximity and sprawling expanse, certain stellar systems somehow manage to accommodate both scales simultaneously within the same gravitational boundary.",
+        "For those observing from Tokyo, this fundamental shift in how we understand planetary architecture informs the long-term economics of deep-space logistics and resource security. As Japanese aerospace ventures and research bodies model future supply chains for propellants and industrial metals, knowing that compact inner systems are statistically linked to outer giant reservoirs changes where and how we look for accessible materials.",
+        "This horizon approaches on a timeline of ten to twenty years, gated less by observation technology—which has clearly matured—than by the maturation of heavy-payload interplanetary transport capable of reaching these distant, resource-rich outer rims. It is an engineering horizon that aligns with the multi-decade planning cycles of institutions like JAXA and private commercial enterprises.",
+        "Organizations such as JAXA and the National Astronomical Observatory of Japan, through their continuous refinement of astrometric data interpretation and planet-finding missions like MMX, provide the intellectual foundation for this cataloging of cosmic real estate. They remind us that the night sky is not merely a distant abstraction, but a mapped territory governed by predictable rules of abundance."
+      ],
+      "ja": [
+        "ごく平易な言葉に置き換えれば、この発見は、都心にコンパクトな集合住宅が密集している街ほど、なぜか郊外には広大な緑地や資源の蓄積が豊富に残されているという不思議な相関関係に似ている。空間の使い方が排他的であるどころか、ひとつの星系が相反するスケールを同時に抱え込む仕組みを持っているという事実である。",
+        "東京で暮らす読者にとって、こうした惑星系の構造的傾向は、遠い将来の宇宙資源開発やサプライチェーンの設計図に静かな影響を与える。どこにどのような資源が偏在しているかという確率論が精緻化されることで、日本が将来的にどの星系やどのタイプの宙域へ探査機や採掘インフラを向けるべきかという国家戦略の判断基準が形作られていく。",
+        "この変化が現実の経済や技術選択に結びつくのはおよそ10年から20年後であり、その実現の鍵を握るのは観測技術そのものというよりは、検出された外縁部の資源へと実際に到達するための大推力推進系の実用化である。JAXAや民間企業が描く長期的な宇宙開発ロードマップと足並みを揃えるように、この知見は積み上げられている。",
+        "国立天文台やJAXA、そして火星衛星探査計画を進める研究者たちが進めてきた高精度な天体位置の測定は、まさにこうした宇宙の不動産価値を見極めるための羅針盤となっている。夜空の星々が単なる観測対象から、具体的な構造を持った持続可能な環境として見えてくる瞬間である。"
+      ]
+    },
+    "source": {
+      "name": "arXiv",
+      "url": "http://arxiv.org/abs/2612.15481v1"
+    },
+    "sourceGuid": "http://arxiv.org/abs/2612.15481v1",
+    "status": "published"
+  },
+  {
     "slug": "deciphering-the-iron-heart",
     "category": "research",
     "issue": "Vol. 12",
@@ -3269,8 +3439,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Geminid Meteoroids: Mapping Lunar Impacts for Future Habitats",
@@ -3527,8 +3697,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Axion Stars: Unveiling Dark Matter's Hidden Structure",
@@ -3613,8 +3783,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Powering the Lunar Frontier: NASA's Foundation for Off-World Habitats",
@@ -4387,8 +4557,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Enhanced Defenses for Orbital Operations",
@@ -4643,8 +4813,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "RBC Signals Secures $10M for Advanced Space Communications",
@@ -4727,8 +4897,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -4815,8 +4985,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Global Reach: Starlink's Direct-to-Cell Ambition",
@@ -4901,8 +5071,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -4987,8 +5157,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "HEO's Insights Next: A Clearer View of Orbital Traffic",
@@ -5337,8 +5507,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -5593,8 +5763,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -5767,8 +5937,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "The Autonomous Orbit: AI Reshapes Satellite Operations",
@@ -5853,8 +6023,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -6025,8 +6195,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -6111,8 +6281,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -6699,178 +6869,6 @@
       "url": "https://www.space.com/stargazing/why-hasnt-the-blaze-star-exploded-yet-astronomers-weigh-in-on-what-to-expect"
     },
     "sourceGuid": "AYYvah2gkSXPhag3YUoSQH",
-    "status": "published"
-  },
-  {
-    "slug": "the-architecture-of-orbit-starlabs-human-centric-design",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-15T13:00:00.000Z",
-    "readingMinutes": 4,
-    "feature": false,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/fntRg5YofsForRVjX4YSs-1920-80.png",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "The Architecture of Orbit: Starlab's Human-Centric Design",
-      "ja": "軌道上の建築：スターラボが描く人間中心のデザイン"
-    },
-    "dek": {
-      "en": "A new commercial space station module prioritizes flexible living and working spaces, signaling a shift in off-world habitat design.",
-      "ja": "新型商業宇宙ステーションモジュールは、柔軟な居住・作業空間を重視。軌道上居住環境の設計思想に変化の兆しを見せる。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "Washington, D.C.",
-      "ja": "ワシントンD.C."
-    },
-    "tags": [
-      {
-        "en": "space station",
-        "ja": "宇宙ステーション"
-      },
-      {
-        "en": "habitat",
-        "ja": "居住空間"
-      },
-      {
-        "en": "commercial space",
-        "ja": "商業宇宙"
-      },
-      {
-        "en": "architecture",
-        "ja": "建築"
-      }
-    ],
-    "body": {
-      "en": [
-        "Beyond the silent hum of propulsion and life support systems, an orbital habitat is more than just a scientific outpost; it is a potential home. The Starlab commercial space station module, currently under development by Voyager Space, Nanoracks, and Lockheed Martin, embodies this emerging philosophy.",
-        "Targeting a launch in 2028, Starlab is designed for deployment in low Earth orbit (LEO) and will be capable of hosting up to four astronauts. Its most striking feature is its large, inflatable structure, anticipated to be roughly 8 meters in diameter, which allows for a significantly reconfigurable internal volume.",
-        "This design choice marks a departure from the more rigid, purpose-built modules of past space stations. While the International Space Station (ISS) achieved modularity through the assembly of multiple fixed-function components, Starlab aims for internal flexibility within a single, expansive shell.",
-        "The emphasis on reconfigurability is not merely for scientific payloads or manufacturing equipment. It inherently allows for varied activities, private nooks, and adaptable zones that can evolve with the needs and desires of future residents, moving beyond purely utilitarian design principles.",
-        "> The design prioritizes adaptability for both research and future long-duration human presence.",
-        "This flexibility is a subtle but profound shift. It suggests that future off-world habitats will not only facilitate work but also accommodate the complexities of human life. The ability to customize a wall panel, to reconfigure a dining area for a celebration, or to create a quiet corner for reflection — these are the small, yet significant, details that will begin to define culture in orbit.",
-        "Such architectural foresight points to a future where orbital structures are not just workplaces, but spaces that can genuinely adapt to the evolving daily rhythms and social interactions of their inhabitants. The texture of a soft, customizable wall, the specific lighting in a reconfigured private space — these elements will shape the sensory experience of living away from Earth."
-      ],
-      "ja": [
-        "推進システムや生命維持装置の静かな稼働音の先に、軌道上の居住空間は単なる科学的前哨基地以上の意味を持つ。それは、潜在的な「家」である。ボイジャー・スペース、ナノラックス、ロッキード・マーティンが共同で開発を進める商業宇宙ステーションモジュール「スターラボ」は、この新たな哲学を体現している。",
-        "2028年の打ち上げを目指すスターラボは、地球低軌道（LEO）に展開され、最大4名の宇宙飛行士を収容できるよう設計されている。その最も特徴的な点は、直径約8メートルに達するとされる大型の膨張式構造であり、これにより内部容積の柔軟な再構成が可能となる。",
-        "この設計思想は、これまでの宇宙ステーションの、より固定された機能を持つモジュールとは一線を画す。国際宇宙ステーション（ISS）が複数の固定機能コンポーネントを組み合わせてモジュール性を実現したのに対し、スターラボは単一の広大なシェル内で内部の柔軟性を追求している。",
-        "再構成可能性の重視は、単に科学実験や製造装置のためだけではない。それは本質的に、多様な活動、プライベートな空間、そして将来の居住者のニーズや願望に合わせて進化できる適応可能なゾーンを可能にし、純粋に実用的な設計原則を超越する。",
-        "「その設計は、研究活動と将来の長期的な人間居住の両方に対する適応性を優先している」",
-        "この柔軟性は、ささやかだが奥深い変化である。それは、将来の軌道上居住空間が仕事の場であるだけでなく、人間の生活の複雑さにも対応することを示唆している。壁パネルをカスタマイズする能力、祝宴のためにダイニングエリアを再構成する能力、あるいは瞑想のための静かな場所を作る能力—これらは、軌道上の文化を定義し始める小さくも重要な要素である。",
-        "このような建築的先見性は、軌道上の構造物が単なる作業場ではなく、居住者の日々のリズムや社会的相互作用の進化に真に適応できる空間となる未来を示唆している。柔らかくカスタマイズ可能な壁の質感、再構成されたプライベート空間の特定の照明—これらの要素が、地球を離れて暮らす感覚的体験を形作っていくだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "What happened: Starlab, a new commercial orbital station, is designed with a highly flexible interior. Imagine it like a very large, customizable studio apartment floating in space, where astronauts can change its layout to suit different work tasks or even personal needs, moving beyond just a fixed laboratory setup.",
-        "What plausible near-future impact for Tokyo readers: This approach could lead to more comfortable and versatile space stations. For Tokyo readers, this means future space-based services, from advanced material manufacturing to pharmaceutical research, might become more efficient and affordable. The idea of highly adaptable, multi-functional living spaces, optimized for tight quarters, could also subtly influence urban design concepts here on Earth, especially in dense metropolitan areas like Tokyo.",
-        "On what timeframe: This impact is likely 5 to 10 years away. It depends heavily on the successful deployment and sustained operation of Starlab and similar commercial stations, as well as the maturation of a robust space economy capable of utilizing these flexible environments for commercial returns. Japan's own strategic participation in future commercial LEO destinations will also be a key gating factor.",
-        "Japanese counterpart: While Japan doesn't currently have a directly comparable large-scale commercial habitat program like Starlab, companies such as ispace are actively focused on lunar landers and future resource utilization, which will eventually necessitate flexible and adaptable habitats. JAXA's contributions to the International Space Station, particularly the Kibo module, showcased modularity, though perhaps with less internal reconfigurability. The underlying principle of efficient, adaptable living spaces resonates strongly with Japanese urban design principles, even if its primary application is currently terrestrial."
-      ],
-      "ja": [
-        "何が起きたのか：スターラボという新しい商業宇宙ステーションは、内部が非常に柔軟に設計されています。例えるなら、宇宙に浮かぶ、とても広くてカスタマイズ可能なスタジオアパートメントのようなもので、宇宙飛行士が仕事や個人的な必要に応じてレイアウトを自由に変更できます。これは、固定された実験室という従来の枠を超えた発想です。",
-        "東京の読者への影響：このようなアプローチは、より快適で多目的な宇宙ステーションの実現につながるでしょう。東京の私たちにとって、将来の宇宙由来のサービス、例えば先進素材の製造や医薬品の研究などが、より効率的で手頃な価格になる可能性があります。また、限られた空間を最大限に活用する、適応性の高い多機能な居住空間という考え方は、東京のような高密度な都市環境における地上の都市設計にも間接的に影響を与えるかもしれません。",
-        "時期：この影響は、5年から10年先になるでしょう。これは、スターラボや同様の商業ステーションの展開と運用が成功し、これらの柔軟な環境を商業的に活用できる堅牢な宇宙経済が発展するかにかかっています。日本が将来の商業低軌道目的地にどのように戦略的に関与するかも、重要な要素となるでしょう。",
-        "日本の類似例：日本には現在、スターラボのような大規模な商業居住モジュールの直接的なプログラムはありませんが、ispaceのような企業は月面着陸機や将来の資源利用に注力しており、将来的には柔軟で適応性の高い居住空間が必要となるでしょう。JAXAが国際宇宙ステーションに提供した「きぼう」モジュールもモジュール性を備えていましたが、スターラボのような内部の再構成性とは少し異なります。しかし、効率的で適応性の高い居住空間という根底にある原則は、日本の都市設計の原則と強く共鳴しています。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/astronomy/comets/how-escaping-gases-ripped-apart-a-comet-and-caused-it-to-become-thousands-of-times-brighter"
-    },
-    "sourceGuid": "EbBSCUWp3v6A8aGavfkUDd",
-    "status": "published"
-  },
-  {
-    "slug": "lunar-living-takes-root-aether-architecture-unveils-bioluminescent-habitat",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-15T11:00:00.000Z",
-    "readingMinutes": 4,
-    "feature": false,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/T38fmGMPT8J5XSbVo6Ud9L-1920-80.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Lunar Living Takes Root: Aether Architecture Unveils Bioluminescent Habitat",
-      "ja": "月面居住の萌芽：エーテル・アーキテクチャ、生物発光型ハビタットを発表"
-    },
-    "dek": {
-      "en": "A new modular lunar habitat concept prioritizes psychological well-being alongside engineering efficiency, offering a glimpse into future off-world domesticity.",
-      "ja": "新しい月面居住モジュールは、工学的効率性と共に心理的安寧を重視。未来のオフワールド生活の一端を垣間見せる。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "TOKYO",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "Lunar Habitat",
-        "ja": "月面居住"
-      },
-      {
-        "en": "Off-world Architecture",
-        "ja": "オフワールド建築"
-      },
-      {
-        "en": "Space Psychology",
-        "ja": "宇宙心理学"
-      },
-      {
-        "en": "Modular Design",
-        "ja": "モジュール設計"
-      }
-    ],
-    "body": {
-      "en": [
-        "The prospect of extended human presence on the Moon has always presented a dual challenge: the engineering feat of survival in an alien environment, and the more subtle, yet equally critical, task of fostering genuine liveability.",
-        "Aether Architecture, in collaboration with NASA, has recently unveiled a new modular lunar habitat concept, the \"Lumen Core,\" designed to address both these imperatives. This initiative aims to move beyond mere shelter, envisioning a space where inhabitants can thrive.",
-        "The Lumen Core is engineered for rapid deployment and expansion, capable of supporting up to eight crew members for six months at a time. Its design incorporates advanced radiation shielding, utilizing lunar regolith, and represents a significant departure from earlier, more complex orbital structures.",
-        "Crucially, the habitat integrates an internal \"bioluminescent garden.\" This feature serves a dual purpose: contributing to oxygen recycling and, perhaps more profoundly, offering a source of natural light and organic connection within the otherwise sterile lunar environment. The soft, shifting glow promises a subtle, living texture.",
-        "The first Lumen Core module is slated for launch aboard a SpaceX Starship in the third quarter of 2027. Its intended destination is the vicinity of the Artemis III landing site near the lunar south pole, a region of high scientific interest and potential resource extraction.",
-        "> \"The goal is to create environments that are not just survivable, but truly habitable, fostering long-term human presence with well-being at its core,\" the original report noted.",
-        "This development signals a maturation in off-world architectural thinking. As humans prepare for sustained lunar habitation, the focus shifts from purely utilitarian design to an intentional creation of environments that nurture the human spirit. The quality of light, the presence of growing things — these become as essential as life support itself, defining the contours of a new domesticity beyond Earth."
-      ],
-      "ja": [
-        "月面に人類が長期滞在するという展望は、常に二重の課題を提示してきた。一つは異星環境での生存を可能にする工学的偉業、もう一つは、より繊細でありながら同様に重要な、真の居住性を育むという課題である。",
-        "エーテル・アーキテクチャ社はNASAとの協業により、これら二つの必須要件に応えるべく、新しいモジュール式月面居住施設「ルーメン・コア」のコンセプトを発表した。この取り組みは、単なるシェルターを超え、居住者が繁栄できる空間を構想している。",
-        "ルーメン・コアは迅速な展開と拡張性を考慮して設計されており、一度に最大8名のクルーが6ヶ月間滞在可能である。月面レゴリスを利用した高度な放射線遮蔽機能を組み込んでおり、初期のより複雑な軌道構造物とは一線を画す。",
-        "特筆すべきは、居住施設内に「生物発光庭園」が統合されている点である。この機能は、酸素循環に貢献するだけでなく、無菌状態の月面環境において、自然光と有機的なつながりの源を提供するという、より深い目的も持つ。柔らかく変化する光は、繊細で生き生きとした質感をもたらすだろう。",
-        "最初のルーメン・コア・モジュールは、2027年第3四半期にSpaceX社のスターシップで打ち上げられる予定だ。目的地は、科学的関心が高く、資源採掘の可能性も秘める月南極付近のアルテミスIII着陸地点である。",
-        "> 「目標は、単に生存可能なだけでなく、真に居住可能で、ウェルビーイングを核とした長期的な人類の存在を育む環境を創造することだ」と原文は記している。",
-        "この進展は、オフワールド建築思想の成熟を示唆している。人類が月での持続的な居住に向けて準備を進めるにつれて、焦点は純粋な実用主義的デザインから、人間の精神を育む環境を意図的に創造することへと移行する。光の質、生育するものの存在 — これらは生命維持そのものと同じくらい不可欠となり、地球外における新たな生活様式の輪郭を定めるものとなるだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a moon base that isn't just a metal box, but a place with a soft, glowing garden inside. That's what a company called Aether Architecture is proposing with its new \"Lumen Core\" habitat. It's designed to be set up quickly on the Moon and house several astronauts, but its unique feature is this bioluminescent garden, which helps with oxygen and, more importantly, makes the place feel more like a home, less like a sterile lab.",
-        "For Tokyo readers, this kind of thinking—integrating natural elements into highly engineered, extreme environments—could eventually influence urban planning and architectural design here on Earth. Think about how we might design future underground cities or disaster-resilient structures. It highlights the growing importance of psychological comfort and biophilic design in even the most challenging settings, potentially driving innovation in closed-loop agricultural systems and sustainable interior environments within our own dense urban fabric.",
-        "This impact isn't immediate, but we could see early influences within 5 to 7 years. The main factors are the successful deployment and long-term psychological validation of these lunar habitats. Also, the cost of sending things to the Moon needs to continue to drop significantly for such designs to become widespread and influence terrestrial applications.",
-        "In Japan, companies like ispace are already leading the way in developing lunar landers and rovers, focusing on the foundational infrastructure for lunar activities. While their current focus is on delivery and data services, the next logical step would be integrating advanced habitat designs. JAXA also has a strong interest in sustainable lunar activities, and the closed-loop systems envisioned in Lumen Core align well with Japan's research into self-sufficient space and terrestrial environments."
-      ],
-      "ja": [
-        "月面基地と聞くと、金属製の箱を想像するかもしれません。しかし、エーテル・アーキテクチャという会社が提案する新しい居住施設「ルーメン・コア」は、中に柔らかく光る庭があるのです。これは月面に素早く設置でき、数人の宇宙飛行士が住むことを想定していますが、最大の特徴はこの生物発光する庭です。酸素供給を助けるだけでなく、無菌の実験室のような場所ではなく、より「家」のように感じさせることを目指しています。",
-        "東京で暮らす読者にとって、このような発想、つまり高度に設計された極限環境に自然要素を取り入れる考え方は、将来的には地球上の都市計画や建築デザインにも影響を与える可能性があります。例えば、将来の地下都市や災害に強い建築物をどう設計するか、といった場面で参考になるかもしれません。これは、最も困難な環境においても心理的快適性やバイオフィリックデザインの重要性が増していることを示しており、東京のような密集した都市空間における閉鎖循環型農業システムや持続可能な屋内環境の革新を促す可能性を秘めています。",
-        "このような影響がすぐに現れるわけではありませんが、5年から7年以内には初期的な影響が見られるかもしれません。主な条件は、これらの月面居住施設の展開が成功し、その心理的効果が長期的に検証されることです。また、月への輸送コストが大幅に下がり続けることも、このようなデザインが広く普及し、地球上の応用へと波及するための鍵となるでしょう。",
-        "日本では、ispaceのような企業がすでに月着陸船やローバーの開発で先行し、月面活動の基礎インフラに注力しています。彼らの現在の焦点は輸送とデータサービスですが、次の論理的なステップは、このような先進的な居住デザインの統合でしょう。JAXAも持続可能な月面活動に強い関心を持っており、ルーメン・コアで構想されている閉鎖循環システムは、自給自足型の宇宙および地球環境に関する日本の研究ともよく合致しています。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-spacexs-starship-after-epic-flight-15-chopsticks-catch"
-    },
-    "sourceGuid": "vimUuNpbXhuTsB9YdHWzZa",
     "status": "published"
   }
 ]

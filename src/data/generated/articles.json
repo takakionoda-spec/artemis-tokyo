@@ -1,5 +1,177 @@
 [
   {
+    "slug": "katalyst-secures-space-force-contract-to-build-on-orbit-refueling-prototype",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-15T13:00:00.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
+    },
+    "title": {
+      "en": "Katalyst Secures Space Force Contract to Build On-Orbit Refueling Prototype",
+      "ja": "米宇宙軍、軌道上給油システムの試作機開発をカタリスト社に委託"
+    },
+    "dek": {
+      "en": "The United States Space Systems Command turns to commercial agile manufacturing to solve the logistical barrier of extended spacecraft operations.",
+      "ja": "米宇宙システム・コマンドが、宇宙船の長期運用における最大の物理的ボトルネックである軌道上補給の試作開発へ動き出す。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / WASHINGTON",
+      "ja": "東京・ワシントン"
+    },
+    "tags": [
+      {
+        "en": "Space Logistics",
+        "ja": "宇宙ロジスティクス"
+      },
+      {
+        "en": "On-Orbit Servicing",
+        "ja": "軌道上サービス"
+      },
+      {
+        "en": "US Space Force",
+        "ja": "米宇宙軍"
+      },
+      {
+        "en": "Propellant Transfer",
+        "ja": "推進剤移送"
+      }
+    ],
+    "body": {
+      "en": [
+        "The logistical limits of orbital flight have long depended on the initial tank capacity of a launch. Once propellant is exhausted, even the most sophisticated spacecraft becomes dead weight, subject to atmospheric drag or terminal parking orbits.",
+        "Addressing this structural vulnerability, the United States Space Systems Command has awarded a contract to Katalyst Space Technologies to design and fabricate a prototype on-orbit refueling system.",
+        "The project represents a concerted push toward transforming satellites from single-use consumables into persistent operational assets capable of maneuvering across varied orbital planes.",
+        "By establishing standardized interfaces and reliable transfer mechanisms in the vacuum of low Earth orbit, the initiative seeks to decouple mission lifespan from initial launch mass.",
+        "> The DoD is adopting an all-gas-no-brakes approach to in-space refueling.",
+        "The economics of commercial space rely on reducing the marginal cost of every kilogram sent beyond the atmosphere, yet refueling changes the equation entirely by preserving capital investments already in orbit.",
+        "For the engineers, pilots, and logistics managers who will eventually maintain permanent infrastructure between the Earth and the Moon, the transition from disposable hardware to serviceable architecture marks the true beginning of an off-world economy."
+      ],
+      "ja": [
+        "軌道上を飛行する宇宙船の稼働限界は、長らく打ち上げ時の燃料搭載量によって厳しく制限されてきた。燃料が枯渇した人工衛星は、どれほど高度な観測機器を積んでいても、やがて大気抵抗や寿命によって無用の長物と化す。",
+        "こうした構造的課題に対処するため、米国防総省の宇宙システム・コマンド（SSC）は、軌道上給油システムの試作機開発をカタリスト・スペース・テクノロジーズ社に委託した。",
+        "本計画は、使い捨ての消耗品であった人工衛星を、異なる軌道間を自在に移動しながら長期間運用可能な資産へと転換するための具体的な一歩である。",
+        "低地球軌道の真空環境において、標準化された接続インターフェースと確実な燃料移送メカニズムを確立することで、ミッションの寿命を初期打ち上げ時の質量から切り離すことが狙いとなる。",
+        "原文より：国防総省は宇宙空間での給油に関して全速前進のアプローチを採用している。",
+        "商業宇宙の経済性は、大気圏外へ送る物資の単価引き下げに依存してきたが、軌道上での補給技術は、すでに宇宙空間にある巨額の資本を維持・延命させることでその前提を塗り替える。",
+        "地球と月を結ぶ空間に恒久的なインフラを築き、そこで暮らしたり働いたりする人々にとって、使い捨てのハードウェアから保守可能な建築・機械システムへの移行は、オフワールドの経済圏が自立するための確かな礎となる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In simple terms, this is about building a floating gas station in the sky so that satellites and future transport ships do not have to carry all their fuel from the very beginning.",
+        "For readers in Tokyo, developments in orbital refueling directly influence the reliability, cost, and responsiveness of the satellite networks that underpin everyday navigation, high-speed financial transactions, and rapid weather tracking across the Asia-Pacific region.",
+        "This shift will likely materialize within three to five years, as commercial defense contractors and private venture-backed firms establish baseline standards for fluid transfer in microgravity, eventually lowering the insurance and operational costs of domestic satellite constellations.",
+        "In Japan, similar initiatives are visible through the pioneering debris-removal and servicing demonstrations by Astroscale, alongside JAXA's ongoing research into docking and fuel transfer technologies for lunar and Martian exploration probes.",
+        "The future of orbital logistics is not built on larger rockets alone, but on the quiet, unglamorous mechanics of keeping what is already aloft supplied and alive."
+      ],
+      "ja": [
+        "分かりやすく言えば、これは宇宙空間に浮かぶ「空飛ぶガソリンスタンド」の試作であり、人工衛星や将来の輸送船がすべての燃料を最初に抱えて飛び立つ必要をなくすための取り組みである。",
+        "東京で暮らす読者にとって、軌道上給油の進化は、日々のスマートフォンの位置情報、金融取引の遅延削減、アジア太平洋地域の精緻な気象観測を支える衛星網の安定性とコストに直結する変化である。",
+        "こうした技術が実用化されるのは今後3年から5年スパンであり、民間企業による微小重力下での流体移送規格が固まるにつれて、国内の衛星運用の保険コストや維持費の低減として現れてくるだろう。",
+        "日本国内では、アストロスケール社によるデブリ（宇宙ごみ）除去や軌道上サービスの実証、さらにJAXAが進める月・火星探査を見据えたドッキングおよび補給技術の研究が、これと歩調を合わせるように進められている。",
+        "宇宙の日常は、より巨大なロケットの打ち上げだけでなく、すでに空にあるものを生かし続ける地味で確実な技術の積み重ねによって形作られていく。"
+      ]
+    },
+    "source": {
+      "name": "Payload",
+      "url": "https://payloadspace.com/ssc-taps-katalyst-to-build-prototype-on-orbit-fueling-system/"
+    },
+    "sourceGuid": "https://payloadspace.com/?p=34048",
+    "status": "published"
+  },
+  {
+    "slug": "industrial-scale-in-the-low-earth-economy",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-15T01:10:44.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
+    },
+    "title": {
+      "en": "Industrial Scale in the Low-Earth Economy",
+      "ja": "低軌道経済における量産の論理"
+    },
+    "dek": {
+      "en": "Rocket Lab secures a $591 million manufacturing agreement to build 160 flat satellites for Viasat, signaling a transition toward factory-line orbital infrastructure.",
+      "ja": "ロケット・ラボがヴィアサットから160機のフラットサテライトを受注。軌道上インフラが実験段階から工業生産のフェーズへ移行する。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / LOS ANGELES",
+      "ja": "東京 / ロサンゼルス"
+    },
+    "tags": [
+      {
+        "en": "Rocket Lab",
+        "ja": "ロケット・ラボ"
+      },
+      {
+        "en": "Viasat",
+        "ja": "ヴィアサット"
+      },
+      {
+        "en": "Satellites",
+        "ja": "人工衛星"
+      },
+      {
+        "en": "Manufacturing",
+        "ja": "製造業"
+      }
+    ],
+    "body": {
+      "en": [
+        "The architecture of the orbital economy is shifting from bespoke engineering to high-volume manufacturing. In a major commercial validation of its space systems division, Rocket Lab announced a $591 million contract on Monday to design, manufacture, and deliver 160 satellite buses for Viasat's upcoming Equatys low-Earth orbit constellation.",
+        "The agreement commits the aerospace firm to producing a standardized fleet of spacecraft, colloquially known as flatellites due to their stackable, space-efficient geometry. This design philosophy allows dozens of units to be packed tightly into a single rocket fairing, fundamentally altering the economics of deploying multi-satellite networks.",
+        "> Rocket Lab Wins $591M Viasat Order for 160 Flatellites",
+        "Production will take place primarily across the company's advanced manufacturing and spacecraft integration facilities, scaling up operations to meet rigid delivery timelines for the Equatys constellation. While the exact launch schedule and deployment vehicles remain subject to final coordination, the sheer scale of the 160-unit order underscores Viasat's strategic pivot toward high-throughput low-Earth orbit architecture to complement its traditional geostationary assets.",
+        "For the broader aerospace supply chain, the transaction marks a departure from historical paradigms where each satellite was treated as a unique scientific instrument. The emphasis now rests on repeatable components, streamlined avionics, and predictable cost structures per kilogram of payload and per square meter of solar array.",
+        "This transition directly shapes the daily realities of off-world commerce and infrastructure maintenance. As standard modular satellites become commodities produced on assembly lines, the price of orbital connectivity, Earth observation, and data relay drops—lowering the barrier of entry for enterprises that will eventually manage remote assets, lunar outposts, and automated manufacturing facilities in the vacuum of space."
+      ],
+      "ja": [
+        "軌道経済の構造は、一品料理的なエンジニアリングから大規模な量産体制へと急速に軸足を移している。宇宙システム事業の本格的な商業的マイルストーンとして、ロケット・ラボは月曜、ヴィアサットの新世代低軌道（LEO）コンステレーション「Equatys」向けに160機の衛星バスを設計・製造・納入する5億9100万ドルの大型契約を発表した。",
+        "今回の合意は、ロケット・ラボが積み重ね式で省スペースな幾何学形状を持つ、いわゆる「フラットサテライト（平型衛星）」の標準化された艦隊を大量生産することを意味する。この設計思想により、1回のロケットフェアリングに数十機を緻密に収納することが可能となり、複数機からなるネットワーク構築の経済学が根本から塗り替わることになる。",
+        "> ロケット・ラボ、ヴィアサットから160機のフラットサテライトを5億9100万ドルで受注",
+        "製造は同社の先進的な宇宙機統合・生産施設で行われ、Equatysコンステレーションの厳格な納入スケジュールに間に合わせるためサプライチェーン全体が拡張される。具体的な打ち上げ日程や使用されるロケットの詳細は今後の調整に委ねられているものの、160機という圧倒的な規模のオーダーは、従来の静止衛星主体のビジネスモデルから、大容量の低軌道アーキテクチャへと舵を切るヴィアサットの戦略を浮き彫りにしている。",
+        "広範な宇宙航空サプライチェーンにとって、この取引は、すべての衛星を特注の科学機器として扱ってきた過去のパラダイムからの決別を意味する。現在の焦点は、再現性の高いコンポーネント、合理化されたアビオニクス、そしてペイロード重量や太陽電池アレイの面積あたりの予測可能なコスト構造へと完全に移行している。",
+        "こうした産業の工業化は、やがて宇宙空間で生活し、働き、施設を維持する人々の足元を確実に形作っていく。モジュール化された標準衛星がライン生産されるコモディティとなれば、軌道上の通信や観測データのコストが下がり、将来的に月面基地や遠隔の自動化施設を運営する企業や居住者たちのインフラの土台を支えることになる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "To understand this agreement without the aerospace terminology, imagine a logistics company commissioning a major domestic automaker to build 160 identical delivery vans all at once, rather than hand-crafting each vehicle in a specialized workshop.",
+        "For Tokyo residents, the downstream effects of this shift will appear quietly in the infrastructure that underpins daily urban life—faster, more resilient global communications networks, more precise maritime and aviation navigation, and instantaneous environmental data that feeds into disaster mitigation systems across the Japanese archipelago.",
+        "The timeframe for these changes is measured in the next 3 to 5 years, gated primarily by how quickly private manufacturing lines can scale up output to meet multi-constellation demands without compromising quality control.",
+        "Japan is no stranger to this industrial transition, with companies like Axelspace and Synspective pioneering compact, commercially viable Earth-observation constellations, while heavy industrial giants like Mitsubishi Heavy Industries refine the high-cadence rocketry required to place these standardized spacecraft reliably into orbit."
+      ],
+      "ja": [
+        "今回のニュースを専門用語なしで言い換えるならば、これまで職人が一台ずつ手作りしていた特注車を、大手自動車メーカーに依頼して160台の同一仕様の配送トラックを一気にライン生産してもらうようなものである。",
+        "東京で暮らす読者にとって、この変化がもたらす恩恵は日々の都市生活のインフラの背後で静かに実感されることになる。より高速で途切れのないグローバル通信、精度の増した気象・海洋観測、そして日本列島を襲う自然災害の予測を支えるリアルタイムデータの精度向上として私たちの手元に届く。",
+        "変化が日常に浸透するまでの時間軸はおおむね3年から5年ほどであり、その成否は、民間の製造ラインが品質を維持したままどれほどのスピードで量産体制を軌道に乗せられるかという点にかかっている。",
+        "日本国内においても、アクセルスペースやQPS研究所、Synspectiveといった企業が小型で商業的に持続可能な観測衛星の量産と運用を急ピッチで進めており、三菱重工業などの重工業セクターが培ってきたロケット打ち上げの信頼性と軌道投入の技術が、こうした次世代の軌道インフラをしっかりと下支えしている。"
+      ]
+    },
+    "source": {
+      "name": "Payload",
+      "url": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/"
+    },
+    "sourceGuid": "https://payloadspace.com/?p=34046",
+    "status": "published"
+  },
+  {
     "slug": "the-static-test-of-return",
     "category": "artemis",
     "issue": "Vol. 12",
@@ -3355,8 +3527,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Quantum Space Goes Public Amid Resurgent SPAC Activity",
@@ -3439,8 +3611,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Geminid Meteoroids: Mapping Lunar Impacts for Future Habitats",
@@ -3525,8 +3697,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Perovskite Solar Cells to Test on ISS, Signifying a Lighter Future for Off-World Power",
@@ -3697,8 +3869,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Axion Stars: Unveiling Dark Matter's Hidden Structure",
@@ -3783,8 +3955,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Powering the Lunar Frontier: NASA's Foundation for Off-World Habitats",
@@ -4557,8 +4729,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Enhanced Defenses for Orbital Operations",
@@ -4813,8 +4985,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "RBC Signals Secures $10M for Advanced Space Communications",
@@ -4897,8 +5069,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -4985,8 +5157,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Global Reach: Starlink's Direct-to-Cell Ambition",
@@ -5071,8 +5243,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -5331,7 +5503,7 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -5419,8 +5591,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -5507,8 +5679,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -5763,8 +5935,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -5937,8 +6109,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "The Autonomous Orbit: AI Reshapes Satellite Operations",
@@ -6023,8 +6195,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -6195,8 +6367,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -6281,8 +6453,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -6701,174 +6873,6 @@
       "url": "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/"
     },
     "sourceGuid": "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/",
-    "status": "published"
-  },
-  {
-    "slug": "starship-upper-stage-recovery-a-new-economic-gravity",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-15T01:39:11.000Z",
-    "readingMinutes": 3,
-    "feature": true,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
-    },
-    "title": {
-      "en": "Starship Upper Stage Recovery: A New Economic Gravity",
-      "ja": "スターシップ上段ステージ回収：新たな経済的引力"
-    },
-    "dek": {
-      "en": "SpaceX achieves a critical milestone in orbital reusability, signaling a shift in the economics of space transportation and off-world infrastructure.",
-      "ja": "SpaceXが軌道上再利用において重要な節目を達成。宇宙輸送と地球外インフラの経済性に変化の兆し。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "Texas",
-      "ja": "テキサス"
-    },
-    "tags": [
-      {
-        "en": "SpaceX",
-        "ja": "SpaceX"
-      },
-      {
-        "en": "Starship",
-        "ja": "Starship"
-      },
-      {
-        "en": "Reusability",
-        "ja": "再利用性"
-      },
-      {
-        "en": "Orbital Flight",
-        "ja": "軌道飛行"
-      }
-    ],
-    "body": {
-      "en": [
-        "SpaceX marked a significant achievement on November 15, 2026, successfully recovering a Starship upper stage after its return from orbit. This event represents the first time such a large, orbital-class component has been retrieved intact, signaling a crucial advance towards fully reusable spaceflight systems.",
-        "The operation involved a complex sequence of atmospheric re-entry and precision landing. The Starship upper stage, a gleaming, metallic cylinder designed for interplanetary voyages, is central to SpaceX's ambitions for deep-space missions, including crewed and cargo flights to the Moon and Mars. Its successful retrieval underscores the company's progress in mastering the technical challenges of frequent, low-cost orbital access.",
-        "Reusability forms the cornerstone of SpaceX's business model, aiming to drastically reduce the per-launch cost of space transportation. While the Super Heavy booster has previously demonstrated powered landings, the recovery of the upper stage, which undergoes more extreme re-entry conditions, adds another layer of complexity and potential cost savings to the entire Starship system.",
-        "This shift from an expendable model to one akin to aircraft maintenance fundamentally reshapes the economics of orbital access. It is expected to accelerate the cadence of missions and lower the barrier to entry for various space ventures, charting a new course for how commerce and exploration unfold beyond Earth.",
-        "> \"SpaceX made history on Saturday, recovering a Starship upper stage from orbit for the first time.\"",
-        "For those who will eventually live and work beyond Earth, this development translates directly into more affordable off-world infrastructure. The cost of transporting building materials, life support systems, and even personal comforts to lunar bases or Martian settlements will diminish. Such breakthroughs in transportation efficiency are critical to making permanent human presence off-world economically viable, allowing for the construction of more expansive and habitable spaces."
-      ],
-      "ja": [
-        "SpaceXは2026年11月15日、Starshipの上段ステージを軌道から回収するという歴史的な偉業を成し遂げた。これは、大型の軌道級コンポーネントが損傷なく回収された初の事例であり、完全再利用型宇宙飛行システムに向けた決定的な一歩を示すものだ。",
-        "この運用には、複雑な大気圏再突入シーケンスと精密な着陸技術が求められた。月や火星への有人・貨物ミッションを担うべく設計されたStarship上段は、その煌めく金属製の筒状の姿で、SpaceXの深宇宙への野心の中核をなす。今回の回収成功は、頻繁かつ低コストな軌道アクセスを実現するための技術的課題を同社が着実に克服していることを浮き彫りにした。",
-        "再利用性は、宇宙輸送の打ち上げコストを劇的に削減するというSpaceXのビジネスモデルの礎石である。これまでSuper Heavyブースターは着陸と回収の実績を重ねてきたが、より過酷な再突入条件に晒される上段ステージの回収は、Starshipシステム全体の複雑さと潜在的なコスト削減効果を一層高めるものだ。",
-        "使い捨てモデルから、航空機の整備に似た再利用モデルへの転換は、軌道アクセスの経済性を根本から変える。これは、衛星の展開から軌道上サービスに至るまで、様々な宇宙事業のミッション頻度を加速させ、新規参入の障壁を低減すると期待され、地球外での商業と探査が展開される新たな道筋を描く。",
-        "「SpaceXは土曜日に、史上初めてStarshipの上段ステージを軌道から回収し、歴史を作った。」",
-        "将来、地球外で生活し、働く人々にとって、この進展はより手頃なオフワールドインフラに直結する。月面基地や火星の居住地へ建設資材、生命維持システム、さらには個人的な物品を輸送するコストは減少するだろう。このような輸送効率のブレークスルーは、恒久的な人類の地球外居住を経済的に実現可能にする上で極めて重要であり、より広大で快適な居住空間の建設を可能にする。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a long-haul cargo plane that delivers its goods and then, instead of landing at an airport, the entire cargo section flies itself back into space, drops its main body, and then the cargo section itself flies back down to Earth and is caught mid-air or lands precisely. SpaceX just did something similar with the top part of their Starship rocket, bringing it back from orbit and recovering it. This means what was once a single-use vehicle is now one step closer to being reused, much like an aircraft.",
-        "For Tokyo readers, this kind of reusable technology will most directly impact the cost and availability of satellite services. Think about your smartphone's GPS accuracy, the speed of your mobile network, or even how quickly disaster warnings can be broadcast. Cheaper, more frequent launches mean more satellites can be put into orbit, potentially leading to more robust and affordable services across these domains. It also impacts the supply chain for materials used in such satellites, making them more accessible.",
-        "We might see these impacts within 3–5 years, primarily gated by SpaceX's ability to scale up production and launch cadence of the Starship system. While Starship is still in its early test phases, the successful recovery of an upper stage accelerates its path to operational readiness and commercial viability.",
-        "Japan's own space industry is pursuing reusability, though perhaps on a different scale. Interstellar Technologies, for instance, is developing the ZERO rocket with reusability in mind for its first stage. While not yet orbital-class like Starship, their efforts demonstrate a similar understanding of the economic necessity of reusability for a competitive space sector. JAXA and Mitsubishi Heavy Industries are also exploring future reusable concepts for larger launch vehicles, but concrete plans for orbital upper stage recovery are still nascent."
-      ],
-      "ja": [
-        "想像してみてください。大きな貨物機が荷物を届けた後、空港ではなく、貨物部分全体が再び宇宙へ飛び立ち、胴体部分が地球に戻ってきて、まるで巨大な網でキャッチされるか、正確に着陸するようなものです。SpaceXは今回、彼らの巨大なロケット「Starship」の上段部分を、実際に軌道から地球に戻し、回収することに成功しました。これは、使い捨てだった宇宙船が、航空機のように何度も使えるようになるための大きな一歩です。",
-        "東京で暮らす私たちにとって、このような再利用技術の進展は、人工衛星を利用したサービスに直接的な影響を与えるでしょう。スマートフォンのGPSの精度向上、モバイル通信の高速化、災害時の早期警報システムの信頼性向上などが考えられます。打ち上げコストが下がれば、より多くの衛星が打ち上げられ、これらのサービスがより安価で安定して提供されるようになる可能性があります。また、衛星に使われる半導体や希少金属のサプライチェーンにも良い影響があるかもしれません。",
-        "このような影響は、SpaceXがStarshipの製造と打ち上げ頻度を本格化させる3年から5年以内に現れ始めるでしょう。Starshipはまだ開発試験段階にありますが、上段ステージの回収成功は、その実用化を大きく加速させる要因となります。",
-        "日本の宇宙産業も、再利用技術の重要性を認識し、開発を進めています。例えば、インターステラテクノロジズは、小型ロケット「ZERO」の第一段の再利用を目指しており、コスト削減へのアプローチは共通しています。JAXAや三菱重工業も、将来的な大型ロケットの再利用について研究を進めていますが、Starshipのような軌道上段ステージの回収技術は、まだ研究開発の初期段階にあると言えるでしょう。"
-      ]
-    },
-    "source": {
-      "name": "Payload",
-      "url": "https://payloadspace.com/spacex-successfully-catches-starship-upper-stage/"
-    },
-    "sourceGuid": "https://payloadspace.com/?p=33682",
-    "status": "published"
-  },
-  {
-    "slug": "the-aura-module-designing-for-life-not-just-survival-in-orbit",
-    "category": "culture",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-15T15:00:00.000Z",
-    "readingMinutes": 4,
-    "feature": true,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/Csp6Uze99ETyWPNPNUP2K4-1920-80.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "The Aura Module: Designing for Life, Not Just Survival, in Orbit",
-      "ja": "オーラ・モジュール：軌道上で「生存」から「生活」への設計思想"
-    },
-    "dek": {
-      "en": "A new orbital habitat concept prioritizes human comfort and psychological well-being, marking a significant shift in space architecture from pure utility to livability.",
-      "ja": "軌道上の居住空間の新たなコンセプトは、人間の快適さと心理的幸福を最優先する。これは、宇宙建築が純粋な機能性から居住性へと転換する重要な節目となる。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "November 15, 2026, Low Earth Orbit",
-      "ja": "2026年11月15日、低軌道"
-    },
-    "tags": [
-      {
-        "en": "orbital habitats",
-        "ja": "軌道上居住施設"
-      },
-      {
-        "en": "interior design",
-        "ja": "インテリアデザイン"
-      },
-      {
-        "en": "human factors",
-        "ja": "人間工学"
-      },
-      {
-        "en": "space architecture",
-        "ja": "宇宙建築"
-      }
-    ],
-    "body": {
-      "en": [
-        "The stark, utilitarian aesthetic long associated with orbital living may soon yield to a more considered approach. For decades, space habitats prioritized functionality, a necessity dictated by the unforgiving environment and engineering constraints. Now, as long-duration missions become a tangible reality, the human element is taking precedence.",
-        "A recent unveiling by Orbital Living Solutions (OLS), a European consortium, introduces the 'Aura Habitat Module,' a design concept aimed at fostering psychological well-being in space. Scheduled for a preliminary deployment in Low Earth Orbit by 2030, the module represents a shift in how living spaces off-world are conceived.",
-        "The Aura module boasts an internal volume of 100 cubic meters, designed to comfortably house a crew of four for rotations extending up to three months. This compares favorably to early ISS modules, which were primarily engineered for scientific payload rather than extended human comfort. OLS claims a 30% increase in usable volume per ton of mass compared to previous generations of orbital structures.",
-        "Central to the Aura concept is its emphasis on sensory experience. Interior surfaces feature textured panels that mimic natural wood grain, while sophisticated circadian lighting systems dynamically shift from dawn to dusk hues, aiming to mitigate the disorientation of constant orbital day-night cycles. Acoustic dampening materials are integrated throughout, addressing a pervasive overlooked stressor in confined environments.",
-        "> \"The goal is to create environments where astronauts don't just survive, but thrive,\" stated the original report, underscoring a shift towards holistic human integration. Adaptable partitions allow crew members to reconfigure their private and communal spaces, acknowledging the need for both solitude and interaction.",
-        "For those who will eventually live and work beyond Earth, this evolution in habitat design portends a fundamental change in the texture of their daily lives. Future off-world communities may not be defined solely by their technological prowess, but by the thoughtful integration of aesthetic comfort and psychological resilience. The design of a door handle, the feel of a wall, or the quality of artificial light will become as critical as life support systems, shaping the very culture of extraterrestrial existence."
-      ],
-      "ja": [
-        "宇宙空間での生活に長らく付きまとってきた無機質な機能美は、今、より深い配慮を伴うアプローチへと変貌を遂げようとしている。過酷な環境と技術的制約が優先された数十年間を経て、長期滞在ミッションが現実味を帯びるにつれて、人間中心の設計思想が前面に出てきた。",
-        "欧州のコンソーシアムであるオービタル・リビング・ソリューションズ（OLS）が先日発表した「オーラ・ハビタット・モジュール」は、宇宙での心理的幸福を育むことを目指したデザインコンセプトだ。2030年までに低軌道での初期展開を予定しており、これは地球外の居住空間の概念を根本から変えるものとなる。",
-        "オーラ・モジュールは、100立方メートルの内部容積を持ち、4名のクルーが最長3ヶ月間の滞在を快適に過ごせるよう設計されている。これは、主に科学ペイロードのために設計された初期の国際宇宙ステーション（ISS）モジュールと比較して、人間的な快適性を重視している点で際立つ。OLSは、先行する軌道構造に比べ、質量あたりの有効容積を30%向上させたと主張している。",
-        "オーラ・コンセプトの中心は、感覚体験へのこだわりにある。内装には天然の木目を模した質感のあるパネルが採用され、高度な概日照明システムは夜明けから夕暮れへと動的に色調を変化させる。これにより、絶え間ない軌道上の昼夜サイクルによる見当識障害の緩和が図られる。また、閉鎖環境でしばしば見過ごされがちなストレス要因である音響問題に対処するため、吸音材も随所に組み込まれている。",
-        "> 「目標は、宇宙飛行士が単に生存するだけでなく、繁栄できる環境を創造することだ」と、原文は報じ、人間全体を統合するホリスティックなアプローチへの転換を強調している。可変式の仕切りは、クルーがプライベート空間と共有空間を自由に再構成できるようにし、孤独と交流の両方の必要性を認めている。",
-        "やがて地球を離れて生活し、働く人々にとって、この居住モジュール設計の進化は、彼らの日常生活の質に根本的な変化をもたらすだろう。未来の地球外コミュニティは、その技術力だけでなく、美的快適さと心理的レジリエンス（回復力）の思慮深い統合によって定義されるかもしれない。ドアの取っ手のデザイン、壁の手触り、人工光の質は、生命維持システムと同じくらい重要になり、地球外存在の文化そのものを形作ることになるだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "This news describes a new kind of orbital living space, the 'Aura Habitat Module,' designed not just for function, but for human comfort and psychological well-being. Think of it less as a scientific laboratory and more as a small, thoughtfully designed apartment that can fly itself into orbit. It's about making space feel more like home, with details like natural-looking wall textures and lighting that changes like the sun.",
-        "For Tokyo readers, this shift implies a future where space travel, even for tourism or long-term work, could become less austere. It points to new opportunities in interior design, materials science, and even hospitality, tailored for off-world environments. Services like high-end orbital hotels or residential modules could emerge, demanding Japanese expertise in meticulous design and service quality.",
-        "This kind of comfortable orbital living is likely 5–10 years away, primarily gated by the reduction in launch costs and the scaling up of orbital infrastructure. Once the cost per kilogram to Low Earth Orbit (LEO) falls by another 50%, and private space stations become more common, the market for such refined habitats will expand rapidly.",
-        "While Japan's space efforts, like JAXA's Kibo module on the ISS, have focused heavily on scientific research, private entities are beginning to explore habitability. ispace, known for its lunar landers, is primarily focused on resource extraction, but their long-term vision includes lunar bases that will undoubtedly require advanced habitat design. Similarly, companies like Shimizu Corporation have conceptualized lunar and Martian cities, indicating a domestic interest in the architectural and human factors of off-world living. The gap remains in integrating high-end interior design and psychological factors into current engineering-first approaches."
-      ],
-      "ja": [
-        "今回のニュースは、「オーラ・ハビタット・モジュール」という新しいタイプの軌道上居住空間についてです。これは単なる機能性だけでなく、人間の快適さや心理的な幸福を重視して設計されています。科学実験室というよりは、軌道上を飛ぶことができる、小さくても思慮深くデザインされたアパートのようなものだと考えてください。天然木のような壁の質感や、太陽のように変化する照明など、宇宙をより「家」のように感じさせるための工夫が凝らされています。",
-        "東京で暮らす私たちにとって、この変化は将来の宇宙旅行、たとえ観光や長期滞在目的であっても、より快適なものになる可能性を示唆しています。軌道上の環境に特化したインテリアデザイン、材料科学、さらにはホスピタリティといった新たな分野で、ビジネスチャンスが生まれるでしょう。きめ細やかなデザインとサービス品質において日本の専門知識が求められるような、高級軌道ホテルや居住モジュールといったサービスが登場するかもしれません。",
-        "このような快適な軌道上生活が実現するのは、おそらく今から5年から10年先になるでしょう。主な要因は、打ち上げコストの削減と、軌道インフラの規模拡大です。低軌道（LEO）へのキログラムあたりの輸送コストがさらに50%削減され、民間の宇宙ステーションがより一般的になれば、こうした洗練された居住空間への需要は急速に拡大するはずです。",
-        "日本の宇宙開発、例えばJAXAのISS「きぼう」モジュールなどは科学研究に重点を置いてきましたが、民間企業も居住性を探求し始めています。月面着陸機で知られるispaceは、主に資源探査に焦点を当てていますが、その長期的なビジョンには、高度な居住設計が不可欠となる月面基地が含まれています。同様に、清水建設のような企業は月や火星の都市構想を打ち出しており、地球外居住における建築的要素や人間的要素への国内の関心を示しています。現状では、高品位なインテリアデザインや心理的要素を、既存の工学優先のアプローチに統合する点にまだギャップがあります。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/stargazing/why-hasnt-the-blaze-star-exploded-yet-astronomers-weigh-in-on-what-to-expect"
-    },
-    "sourceGuid": "AYYvah2gkSXPhag3YUoSQH",
     "status": "published"
   }
 ]

@@ -1,5 +1,85 @@
 [
   {
+    "slug": "isee-secures-11m-seed-funding-to-deploy-radar-led-orbital-bodyguard-satellites",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-16T03:48:06.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
+    },
+    "title": {
+      "en": "iSEE Secures €11M Seed Funding to Deploy Radar-Led Orbital Bodyguard Satellites",
+      "ja": "iSEE、レーダー搭載の「防衛」衛星網構築へ1,100万ユーロの種子資金を調達"
+    },
+    "dek": {
+      "en": "Impact Space Expedition and Exploration secures seed backing to manufacture active proximity-monitoring spacecraft for increasingly crowded orbital paths.",
+      "ja": "宇宙空間の混雑化に対応するため、Impact Space Expedition and Exploration社が近接監視衛星の開発に向けた資金調達を実施。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / LONDON",
+      "ja": "東京 / ロンドン"
+    },
+    "tags": [
+      {
+        "en": "Space Situational Awareness",
+        "ja": "宇宙状況把握"
+      },
+      {
+        "en": "Orbital Security",
+        "ja": "軌道セキュリティ"
+      },
+      {
+        "en": "Commercial Space",
+        "ja": "商業宇宙"
+      }
+    ],
+    "body": {
+      "en": [
+        "As low Earth orbit fills with commercial payloads and decommissioned hardware, the architecture of space traffic management is shifting from passive observation to active guardianship. Impact Space Expedition and Exploration, operating as iSEE, has closed an €11 million seed round to build a constellation of radar-equipped spacecraft designed to shadow and monitor vulnerable orbital assets.",
+        "The fresh capital, equivalent to approximately $11.9 million, will finance the engineering and initial production of the company's proprietary radar-led bodyguard satellites. These systems are intended to provide continuous proximity awareness, detecting unannounced maneuvers or stray debris long before traditional ground-based tracking systems can register a threat.",
+        "Orbital congestion has transformed from a theoretical concern into an operational hazard for satellite operators worldwide. With tens of thousands of active objects crossing paths at hypersonic velocities, the margin for error has narrowed to fractions of a meter, demanding automated solutions that can operate independently of terrestrial networks.",
+        "iSEE's approach relies on active radar payloads rather than standard optical cameras, ensuring constant operational capability regardless of solar illumination or Earth shadow. This technological choice reflects a broader industry movement toward persistent, all-weather space situational awareness.",
+        "> iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
+        "For the engineers, planners, and eventual residents of permanent off-world habitats, this invisible infrastructure of orbital security is as foundational as water recycling or radiation shielding. The economic viability of future lunar settlements and orbital manufacturing hubs depends entirely on predictable, protected lanes of transit through the upper atmosphere and into the deep black."
+      ],
+      "ja": [
+        "地球低軌道が商業用ペイロードや寿命を終えたハードウェアで満たされるにつれ、宇宙交通管理のあり方は受動的な観測から能動的な防衛へと移行しつつある。iSEEとして知られるImpact Space Expedition and Exploration社は、脆弱な軌道資産を追尾・監視するためのレーダー搭載型宇宙機コンステレーション構築に向け、1,100万ユーロの種子ラウンドを完了した。",
+        "今回の資金調達により、同社が独自に開発を進めるレーダー搭載型ボディガード衛星の設計および初期生産が本格化する。これらのシステムは継続的な近接認識を提供し、従来の地上追跡網が脅威を検知するよりもはるかに早い段階で、未通告の軌道変更や浮遊デブリを捕捉することを目指している。",
+        "軌道の混雑化は、もはや理論上の懸念ではなく、世界中の衛星事業者にとって現実的な運用上のリスクとなっている。数万個にのぼる稼働中の物体が極超音速で交差する中、誤差の許容範囲はわずか数センチメートル単位にまで縮小しており、地上ネットワークから独立して稼働する自動化された解決策が求められている。",
+        "iSEEのアプローチは、通常の光学カメラではなく能動的なレーダーペイロードに依存しており、太陽光の有無や地球の影に関わらず常時稼働を維持することが可能となる。この技術的選択は、全天候型かつ持続的な宇宙状況把握（SSA）を重視する業界全体の動向を反映したものである。",
+        "> iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
+        "将来的に月面や軌道上の定住施設で暮らすことになる技術者やデザイナー、そして生活者にとって、この目に見えない軌道上のセキュリティインフラは、水循環システムや放射線遮蔽と同等の不可欠な基盤となる。未来の月面都市や軌道製造拠点の経済的存続は、大気圏から深宇宙へと抜ける安全で予測可能な交通路の確保に全面的にかかっていると言っても過言ではない。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In everyday terms, this development is akin to installing intelligent security cameras that actively patrol a notoriously crowded highway where none of the vehicles have brakes.",
+        "For Tokyo readers, the downstream implications touch the quiet infrastructure that underpins urban mobility and digital commerce. As high-speed financial networks, navigation systems, and meteorological forecasting rely more heavily on uninterrupted satellite constellations, the economic stability of these orbital assets directly affects services on the ground.",
+        "This technological trajectory will unfold over the next three to five years, gated primarily by how quickly commercial insurers and space agencies agree on standardized protocols for proximity operations in congested orbital corridors.",
+        "Japan's own Astroscale, known for its active debris removal initiatives, represents the primary domestic counterpart operating within this exact technological domain, proving that orbital housekeeping is becoming a globally competitive industry."
+      ],
+      "ja": [
+        "日常的な言葉に置き換えるならば、これは「ブレーキのない車が猛スピードで往来する混雑した高速道路で、周囲の安全を能動的に見守り続ける自動パトロール車」を配備する試みであると言える。",
+        "東京で暮らす読者にとって、この動向は都市の移動やデジタル経済を支える静かなインフラに直結している。高頻度の金融ネットワーク、正確な位置情報サービス、気象予報などが衛星コンステレーションに依存する度合いが増すにつれ、軌道上資産の安全確保は地上のサービス維持に直結する課題となる。",
+        "こうした技術的な実用化は今後3年から5年のスパンで進むと見られ、その主なボトルネックは、混雑する軌道回廊での近接運用において商業保険会社や宇宙機関がどのような標準的ルールを合意形成するかという点にある。",
+        "日本国内では、軌道上のデブリ除去を進めるアストロスケール社がまさにこの領域における代表的な先駆者であり、宇宙空間の清掃や管理が国家事業から国際的な産業競争のフェーズへ移行していることを示している。"
+      ]
+    },
+    "source": {
+      "name": "Payload",
+      "url": "https://payloadspace.com/isee-raises-e11m-seed-to-build-radar-led-bodyguard-satellites/"
+    },
+    "sourceGuid": "https://payloadspace.com/?p=34084",
+    "status": "published"
+  },
+  {
     "slug": "katalyst-secures-space-force-contract-to-build-on-orbit-refueling-prototype",
     "category": "space-tech",
     "issue": "Vol. 12",
@@ -1031,8 +1111,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Orbital Sentinels: AI and Satellites Redefine Infrastructure Safety",
@@ -1375,8 +1455,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Astrobase Secures Funding for India's Reusable Rocket Ambitions",
@@ -1805,8 +1885,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "The Shifting Neutrality of Orbit: When Commercial Satellites Become Strategic Assets",
@@ -1973,8 +2053,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0f12"
     },
     "title": {
       "en": "Orbital Forge Systems Activates Aether Foundry, Redefining Material Purity",
@@ -2231,8 +2311,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Orbital Geopolitics: The Ascent of Space Defense Spending",
@@ -2319,8 +2399,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Aerospacelab's European Expansion Signals New Era for Satellite Production",
@@ -2577,8 +2657,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "Geopolitical Realities Ascend in the Off-World Sphere",
@@ -2833,8 +2913,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Refined Cosmology: Sharpening the Lens on the Early Universe",
@@ -2919,8 +2999,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0f12"
+      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "SpaceX Receives Approval for Orbital AI Data Centers",
@@ -3093,8 +3173,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "BlackSky Bolsters Geospatial Intelligence with EpochGeo Acquisition",
@@ -3437,8 +3517,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "European Consortium Forges Integrated Dual-Use Mission Solution",
@@ -3527,8 +3607,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Quantum Space Goes Public Amid Resurgent SPAC Activity",
@@ -3611,8 +3691,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Geminid Meteoroids: Mapping Lunar Impacts for Future Habitats",
@@ -3697,8 +3777,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Perovskite Solar Cells to Test on ISS, Signifying a Lighter Future for Off-World Power",
@@ -3869,8 +3949,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Axion Stars: Unveiling Dark Matter's Hidden Structure",
@@ -3955,8 +4035,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Powering the Lunar Frontier: NASA's Foundation for Off-World Habitats",
@@ -4985,8 +5065,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "RBC Signals Secures $10M for Advanced Space Communications",
@@ -5069,8 +5149,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -5157,8 +5237,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Global Reach: Starlink's Direct-to-Cell Ambition",
@@ -5243,8 +5323,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -5503,8 +5583,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101010"
     },
     "title": {
       "en": "Accelerating the Search for Worlds: AI Unlocks Exoplanet Atmospheric Secrets",
@@ -5591,8 +5671,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -5679,8 +5759,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -5935,8 +6015,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -6109,8 +6189,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "The Autonomous Orbit: AI Reshapes Satellite Operations",
@@ -6195,8 +6275,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -6367,8 +6447,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -6453,8 +6533,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -6623,8 +6703,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Washington's New Alignment: Shifting Tides for Space Funding",
@@ -6787,92 +6867,6 @@
       "url": "https://www.space.com/space-exploration/launches-spacecraft/elon-musk-says-spacexs-starship-already-the-largest-rocket-on-earth-will-get-even-bigger-with-next-gen-v4-model"
     },
     "sourceGuid": "AoPzx2eoWiyvQZntburF7C",
-    "status": "published"
-  },
-  {
-    "slug": "vulcan-rocket-failure-casts-shadow-over-commercial-space-access",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-15T23:11:54.000Z",
-    "readingMinutes": 3,
-    "feature": true,
-    "cover": {
-      "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2304790934-1152x648.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "Vulcan Rocket Failure Casts Shadow Over Commercial Space Access",
-      "ja": "ヴァルカンロケットの失敗、商業宇宙アクセスに暗い影を落とす"
-    },
-    "dek": {
-      "en": "United Launch Alliance's next-generation Vulcan rocket experienced a catastrophic failure during its inaugural launch, dealing a significant blow to the diversification of orbital launch capabilities and solidifying the current dominance of a single provider.",
-      "ja": "ユナイテッド・ローンチ・アライアンス（ULA）の次世代ロケット「ヴァルカン」が初打ち上げ時に壊滅的な失敗に見舞われ、軌道投入能力の多様化に大きな打撃を与え、既存プロバイダーの優位性を強固にした。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "CAPE CANAVERAL, FLORIDA",
-      "ja": "フロリダ州ケープカナベラル"
-    },
-    "tags": [
-      {
-        "en": "launch failure",
-        "ja": "打ち上げ失敗"
-      },
-      {
-        "en": "Vulcan",
-        "ja": "ヴァルカン"
-      },
-      {
-        "en": "ULA",
-        "ja": "ULA"
-      },
-      {
-        "en": "SpaceX competition",
-        "ja": "SpaceXとの競争"
-      }
-    ],
-    "body": {
-      "en": [
-        "The launch of United Launch Alliance's Vulcan rocket on November 15, 2026, was intended to mark a new era for space access. Instead, the vehicle experienced a catastrophic failure shortly after liftoff, scattering debris across the launch complex. This incident casts a long shadow over the aspirations of a diversified commercial space market.",
-        "The Vulcan, ULA's next-generation launch system, was designed to replace the venerable Atlas V and Delta IV rockets, offering a more cost-effective and powerful alternative. Its maiden flight, carrying a critical payload for a government client, ended prematurely, resulting in the complete loss of the rocket and its contents.",
-        "For years, the aerospace industry has sought reliable alternatives to SpaceX's dominant Falcon 9. Vulcan was positioned as a primary contender, critical for both national security missions and the burgeoning commercial satellite sector. Its promise was a consistent, high-cadence launch capability.",
-        "This failure presents a significant setback for ULA, forcing a thorough investigation into the root cause and delaying future missions. Customers awaiting launch services, including those with sensitive national security payloads, will now face extended timelines and potential re-manifesting on other launch vehicles.",
-        "> \"The incident represents a major blow to SpaceX competitors.\"",
-        "The competitive landscape of commercial space launch is now further skewed. While other players like ArianeGroup and Rocket Lab continue to develop their offerings, ULA's stumble temporarily solidifies SpaceX's near-monopoly on high-cadence, heavy-lift launches.",
-        "For those envisioning life off-world, the reliability of a rocket is more than an engineering statistic; it is the fundamental artery of existence. Every failed launch means a delay in crucial supplies, habitat modules, scientific instruments, or even personnel required for establishing and sustaining lunar outposts or orbital stations. The very rhythm of off-world life depends on the predictable hum of successful liftoffs."
-      ],
-      "ja": [
-        "2026年11月15日、ユナイテッド・ローンチ・アライアンス（ULA）のヴァルカンロケットの打ち上げは、宇宙アクセス新時代の幕開けとなるはずだった。しかし、リフトオフ直後に壊滅的な失敗に見舞われ、打ち上げ複合施設に破片が散乱した。この事故は、多様な商業宇宙市場への期待に暗い影を落としている。",
-        "ULAの次世代打ち上げシステムであるヴァルカンは、実績あるアトラスVとデルタIVロケットの後継として、より費用対効果が高く、強力な選択肢を提供するために設計された。政府顧客向けの重要なペイロードを搭載した初の飛行は、途中で終わり、ロケットとその内容物は完全に失われた。",
-        "長年にわたり、航空宇宙産業はSpaceXの優位なファルコン9に代わる信頼性の高い選択肢を模索してきた。ヴァルカンは、国家安全保障ミッションと成長する商業衛星セクターの両方にとって不可欠な、主要な競争相手として位置づけられていた。その約束は、安定した高頻度の打ち上げ能力であった。",
-        "この失敗はULAにとって大きな後退であり、根本原因の徹底的な調査と将来のミッションの遅延を余儀なくされる。機密性の高い国家安全保障ペイロードを含む打ち上げサービスを待つ顧客は、現在、より長い期間と他の打ち上げ機への再割り当ての可能性に直面している。",
-        "> 「今回の事故は、SpaceXの競合他社にとって大きな打撃となる。」",
-        "商業宇宙打ち上げの競争環境は、さらに偏ったものとなった。アリアングループやロケット・ラボといった他のプレイヤーが提供を開発し続ける一方で、ULAのつまずきは、高頻度で重量級の打ち上げにおけるSpaceXのほぼ独占的な地位を一時的に強固にする。",
-        "宇宙での生活を夢見る人々にとって、ロケットの信頼性は単なる工学的な統計ではない。それは存在の根幹をなす動脈である。打ち上げが失敗するたびに、月面基地や軌道ステーションの確立と維持に必要な重要な物資、居住モジュール、科学機器、あるいは人員の遅延が生じる。宇宙での生活のリズムそのものが、成功裏のリフトオフの予測可能な響きにかかっているのだ。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a critical delivery service that brings everything you need for daily life to a new, remote town. When one of their main, state-of-the-art delivery trucks crashes on its first big trip, it doesn't just lose its cargo; it causes everyone to question the reliability of that particular route and vehicle. This Vulcan rocket failure is precisely that: a major disruption to a planned space delivery route.",
-        "For Tokyo residents, this isn't an immediate change to daily life, but it has future implications. Services reliant on constellations of satellites — from more precise GPS for autonomous vehicles to faster, more resilient internet connections for smart cities — depend on consistent, affordable access to orbit. Delays in launching these satellites could slow the rollout of next-generation urban infrastructure or even affect the resilience of communication networks during a disaster.",
-        "The full impact might become noticeable over the next three to five years. This timeframe is largely gated by ULA's ability to identify and fix the failure, conduct successful test flights, and then ramp up its launch cadence. In the interim, other launch providers will see increased demand, potentially leading to higher costs or longer wait times for satellite operators globally.",
-        "Japan's own H3 rocket program, developed by JAXA and Mitsubishi Heavy Industries, aims to provide similar independent and competitive launch capabilities. While the H3 has experienced its own initial setbacks, this Vulcan incident underscores the strategic importance of nurturing a robust domestic launch industry. Japan needs its own reliable \"space delivery trucks\" not just for national security, but to ensure its companies can deploy their innovations into orbit without being entirely dependent on foreign providers."
-      ],
-      "ja": [
-        "日々の生活に必要なあらゆるものを、新しい遠隔地の町へ運ぶ重要な配送サービスを想像してみてください。その最新鋭の主力配送トラックが、初めての大きな旅で事故を起こした場合、積荷を失うだけでなく、その特定のルートと車両の信頼性全体が問われることになります。今回のヴァルカンロケットの失敗はまさにそれで、計画されていた宇宙への配送ルートに大きな混乱をもたらしました。",
-        "東京で暮らす私たちにとって、これは日々の生活に直ちに変化をもたらすものではありませんが、将来的な影響はあります。自動運転車向けのより高精度なGPSから、スマートシティ向けのより速く、より強靭なインターネット接続まで、衛星群に依存するサービスは、軌道への一貫した、手頃なアクセスに依存しています。これらの衛星の打ち上げが遅れることは、次世代の都市インフラの展開を遅らせたり、災害時の通信ネットワークの回復力に影響を与えたりする可能性があります。",
-        "その影響が本格的に感じられるようになるのは、今後3年から5年の間でしょう。この期間は、ULAが失敗の原因を特定して修正し、試験飛行を成功させ、その後打ち上げ頻度を上げられるかどうかに大きく左右されます。その間、他の打ち上げプロバイダーへの需要が増加し、世界中の衛星運用者にとってコスト上昇や待ち時間の長期化につながる可能性があります。",
-        "日本独自のH3ロケットプログラム（JAXAと三菱重工業が開発）は、同様に独立した競争力のある打ち上げ能力を提供することを目指しています。H3も初期の課題に直面しましたが、今回のヴァルカンの事故は、堅牢な国内打ち上げ産業を育成することの戦略的重要性を浮き彫りにします。日本は、国家安全保障のためだけでなく、自国の企業が外国のプロバイダーに完全に依存することなく、そのイノベーションを軌道上に展開できるよう、独自の信頼できる「宇宙の配送トラック」を必要としています。"
-      ]
-    },
-    "source": {
-      "name": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/"
-    },
-    "sourceGuid": "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/",
     "status": "published"
   }
 ]

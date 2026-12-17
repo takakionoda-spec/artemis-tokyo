@@ -1,5 +1,85 @@
 [
   {
+    "slug": "ground-control-for-the-orbiting-crowd",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-16T13:00:00.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
+    },
+    "title": {
+      "en": "Ground Control for the Orbiting Crowd",
+      "ja": "軌道上の群衆を支える、地上の結節点"
+    },
+    "dek": {
+      "en": "As low Earth orbit fills with thousands of commercial satellites, the real bottleneck is not the launchpad. It is the invisible architecture of antennas on the ground.",
+      "ja": "低軌道が数多の商用衛星で満たされるにつれ、真のボトルネックは発射台ではなくなる。それは地上のアンテナが織りなす、見えないインフラストラクチャーである。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO",
+      "ja": "東京"
+    },
+    "tags": [
+      {
+        "en": "Ground Infrastructure",
+        "ja": "地上インフラ"
+      },
+      {
+        "en": "Satellite Communications",
+        "ja": "衛星通信"
+      },
+      {
+        "en": "Commercial Space",
+        "ja": "商用宇宙"
+      }
+    ],
+    "body": {
+      "en": [
+        "The sheer density of the modern exosphere requires a fundamental rethinking of how humanity talks to its machinery. With thousands of commercial spacecraft now circling in low Earth orbit, the traditional model of dedicated, proprietary ground stations is buckling under the volume of data streaming down from above.",
+        "French satellite communications provider Skynopy has announced a strategic partnership with aerospace giant Airbus to integrate its virtualized ground station technology directly with Airbus’s extensive infrastructure. By decoupling ground communications from rigid hardware antennas, the collaboration aims to route massive streams of telemetry and payload data through flexible, software-driven networks.",
+        "The partnership arrives as constellations multiply across the upper atmosphere, driven by falling launch costs and a surge in Earth-observation and broadband missions. Without a corresponding expansion in ground processing capacity, satellites risk becoming silent wanderers, capturing vast quantities of information that they cannot efficiently beam home to their operators.",
+        "> The number of satellites in orbit is expected to balloon in the coming years, and the ground networks managing the connections to these fleets are growing to keep pace.",
+        "As noted in the original report, this quiet race for connectivity forms the unglamorous backbone of the modern space economy. It is an industry where a fraction of a millisecond in latency or a dropped packet can mean the difference between a successful commercial constellation and a multi-million-dollar asset adrift in the dark.",
+        "For the future populations who will live, work, and conduct commerce off-world, these invisible ground networks represent the umbilical cord of civilization. Whether they are coordinating lunar logistics or managing distant martian relays, off-world inhabitants will depend entirely on the seamless, uninterrupted bandwidth forged by these terrestrial investments today."
+      ],
+      "ja": [
+        "現代の外気圏が持つ圧倒的な密度は、人類が自らの機械と対話する方法の抜本的な再考を求めている。数千機もの商用機体が低軌道を周回する現在、専用の地上局に依存してきた従来のモデルは、上空から降り注ぐデータの奔流の前にきしんでいる。",
+        "フランスの衛星通信プロバイダーであるSkynopyは、航空宇宙大手のAirbusとの戦略的提携を発表した。自社の仮想化された地上局技術をエアバスの広範なインフラストラクチャーに統合するというものであり、ハードウェアのアンテナに縛られてきた従来の通信を、ソフトウェア主導の柔軟なネットワークへと移行させる試みである。",
+        "この提携は、低廉化した打ち上げコストと地球観測・ブロードバンド需要の急増を背景に、コンステレーションが急増する中で実現した。地上の処理能力がこれに追いつかなければ、衛星は膨大な情報を捉えながらもそれを地上へ効率よく届けることができず、ただ沈黙した放浪者と化す危険を孕んでいる。",
+        "> 軌道上の衛星は今後数年で急増する見込みであり、これらの一群との接続を管理する地上ネットワークも、そのペースに合わせて拡大しつつある。",
+        "原文が示す通り、この静かな接続の競争こそが、現代宇宙経済の地味ながらも不可欠な背骨を形作っている。ミリ秒単位の遅延やパケットの欠損が、事業の成否を分ける世界である。",
+        "将来的に地球を離れ、軌道上や月面で生活し、働き、ビジネスを営む人々にとって、この見えない地上ネットワークは文明のへその緒に他ならない。彼らがどのような遠隔地に暮らすことになろうとも、その生活の基盤は、今日地道に築かれるシームレスで途切れない帯域幅に完全に依存することになる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In plain words, this is about building a better switchboard for thousands of fast-moving satellites. Instead of every company building its own expensive radio towers on the ground, this partnership lets multiple space fleets share software-run antennas, much like different mobile phone carriers sharing a network of cell towers across the city.",
+        "For readers in Tokyo, this expansion of orbital infrastructure directly supports the high-resolution mapping, real-time weather tracking, and financial data routing that underpin daily urban life. As these ground networks become faster and more flexible, services relying on precise positioning and instant data delivery will see fewer interruptions, even during severe weather events or high network traffic.",
+        "The timeframe for this operational shift is immediate, spanning the next 1 to 3 years as commercial constellations scale up their data demands. The primary gating factor is not hardware manufacturing, but the complex software integration required to safely manage handoffs between hundreds of moving targets overhead.",
+        "In Japan, companies like Synspective and Axelspace are similarly navigating the delicate balance between capturing vast Earth-observation data and processing it efficiently on the ground. As Tokyo firms launch increasingly dense constellations of radar and optical satellites, developing domestic software-driven ground solutions will remain a crucial piece of the national space strategy."
+      ],
+      "ja": [
+        "わかりやすく言えば、これは上空を猛スピードで飛ぶ数千機の衛星のために、より効率的な「通信の交換台」を作る試みである。各社がそれぞれ専用の大きなアンテナを建てる代わりに、ソフトウェアの力で一つの設備を複数の宇宙船で共有し、あた都市全体の基地局を効率よく使い回すような仕組みを地上に築くものである。",
+        "東京で暮らす読者にとって、こうした地上の通信網の拡充は、日々の生活を支える高精度な気象予測、災害時の早期警戒システム、そして金融データの円滑なやり取りに直結している。地上の処理能力が向上すれば、正確な位置情報やリアルタイムの画像データを利用する都市型サービスが、より途切れることなく安定して提供されるようになる。",
+        "この変化が日常のサービスに波及するまでのタイムフレームは、今後1年から3年以内と見込まれる。主なボトルネックはハードウェアの製造ではなく、上空を移動する無数の衛星からのデータを混乱なくさばくための、複雑なソフトウェアの統合と調整にある。",
+        "日本国内においては、SynspectiveやAxelspaceといった企業が、自社で打ち上げる小型衛星から得膨大な観測データを地上でいかに効率よく処理するかという課題に向き合っている。東京の宇宙ベンチャーや重工業企業が軌道上のフリートを拡大させるにつれ、こうした高度な地上側ネットワークの構築は、日本の宇宙産業の競争力を左右する重要な鍵であり続ける。"
+      ]
+    },
+    "source": {
+      "name": "Payload",
+      "url": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/"
+    },
+    "sourceGuid": "https://payloadspace.com/?p=34081",
+    "status": "published"
+  },
+  {
     "slug": "isee-secures-11m-seed-funding-to-deploy-radar-led-orbital-bodyguard-satellites",
     "category": "space-tech",
     "issue": "Vol. 12",
@@ -1797,8 +1877,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614314107768-6018061b5b72?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101012"
+      "src": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0b0b0d"
     },
     "title": {
       "en": "Beyond Survival: Designing for Life on the Moon",
@@ -1885,8 +1965,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1614314107768-6018061b5b72?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101012"
     },
     "title": {
       "en": "The Shifting Neutrality of Orbit: When Commercial Satellites Become Strategic Assets",
@@ -2657,8 +2737,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0b0b0d"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Geopolitical Realities Ascend in the Off-World Sphere",
@@ -3173,7 +3253,7 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0a0a0c"
     },
     "title": {
@@ -3257,8 +3337,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "JWST Reveals Diverse Atmospheric Hazes on Distant Sub-Neptunes",
@@ -3517,8 +3597,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "European Consortium Forges Integrated Dual-Use Mission Solution",
@@ -3691,8 +3771,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Geminid Meteoroids: Mapping Lunar Impacts for Future Habitats",
@@ -3777,8 +3857,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Perovskite Solar Cells to Test on ISS, Signifying a Lighter Future for Off-World Power",
@@ -3949,8 +4029,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Axion Stars: Unveiling Dark Matter's Hidden Structure",
@@ -4035,8 +4115,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#111111"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Powering the Lunar Frontier: NASA's Foundation for Off-World Habitats",
@@ -4809,8 +4889,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Enhanced Defenses for Orbital Operations",
@@ -5065,8 +5145,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "RBC Signals Secures $10M for Advanced Space Communications",
@@ -5149,8 +5229,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -5237,8 +5317,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Global Reach: Starlink's Direct-to-Cell Ambition",
@@ -5323,8 +5403,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -5409,8 +5489,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "HEO's Insights Next: A Clearer View of Orbital Traffic",
@@ -5583,8 +5663,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0e10"
     },
     "title": {
       "en": "Accelerating the Search for Worlds: AI Unlocks Exoplanet Atmospheric Secrets",
@@ -5671,8 +5751,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -5759,8 +5839,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -6015,8 +6095,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -6189,8 +6269,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "The Autonomous Orbit: AI Reshapes Satellite Operations",
@@ -6275,8 +6355,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -6447,8 +6527,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -6533,8 +6613,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -6703,8 +6783,8 @@
     "readingMinutes": 5,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Washington's New Alignment: Shifting Tides for Space Funding",
@@ -6781,92 +6861,6 @@
       "url": "https://payloadspace.com/midterms-impact-on-defense-budgets/"
     },
     "sourceGuid": "https://payloadspace.com/?p=33570",
-    "status": "published"
-  },
-  {
-    "slug": "the-architecture-of-dust-advancements-in-lunar-3d-printing",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-16T20:04:22.000Z",
-    "readingMinutes": 4,
-    "feature": false,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/3Fkrm7hcfY8Smci3nzStBA-1920-80.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "The Architecture of Dust: Advancements in Lunar 3D Printing",
-      "ja": "塵が描く建築：月面3Dプリント技術の進化"
-    },
-    "dek": {
-      "en": "New techniques for additive manufacturing using lunar regolith composites promise a future of self-sufficient off-world construction, shifting the paradigm of space habitation from pre-fab modules to bespoke structures.",
-      "ja": "月面レゴリス複合材を用いた新たな積層造形技術は、自給自足の宇宙建築の未来を約束する。これにより、宇宙居住のあり方はプレハブモジュールからオーダーメイド構造へと変化する。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tucson, Arizona",
-      "ja": "アリゾナ州ツーソン"
-    },
-    "tags": [
-      {
-        "en": "lunar",
-        "ja": "月"
-      },
-      {
-        "en": "3d printing",
-        "ja": "3Dプリント"
-      },
-      {
-        "en": "architecture",
-        "ja": "建築"
-      },
-      {
-        "en": "materials science",
-        "ja": "材料科学"
-      }
-    ],
-    "body": {
-      "en": [
-        "Beyond Earth's gravitational pull, the fundamental challenge of building has always been the immense cost and logistical complexity of transporting materials. Every kilogram launched from Earth carries a prohibitive price tag, forcing off-world habitats to be compact and utilitarian.",
-        "Recent research from the Lunar Systems Lab in Tucson, Arizona, however, offers a compelling alternative. Scientists there have demonstrated a novel 3D printing method for lunar regolith composites, achieving significant structural integrity with locally sourced materials.",
-        "The new technique employs a laser sintering process to fuse simulated lunar dust with a polymer binder, creating robust building blocks. Prototypes have shown a tensile strength approximately 1.5 times greater than previous regolith-based printing methods, enabling the fabrication of larger, more complex load-bearing structures suitable for habitation modules and radiation shielding.",
-        "This advancement drastically reduces reliance on Earth-launched components. For context, transporting a single kilogram of material to the lunar surface can cost upwards of $1 million, making in-situ resource utilization (ISRU) a cornerstone of sustainable lunar settlement. The ability to print structures on-site using readily available regolith could dramatically lower the barrier to establishing permanent outposts.",
-        "> The ability to print structures with locally sourced materials marks a pivotal shift.",
-        "The Lunar Systems Lab projects a full-scale lunar demonstration mission by 2030, where an autonomous printer will construct a test habitat module. This initial phase aims to validate the structural performance and operational reliability of the system in the lunar environment.",
-        "For those who will eventually reside on the Moon, this technology means more than just cost savings. It opens the door to a new architectural vernacular, where the unique texture and composition of lunar dust dictate a distinct aesthetic. Future lunar dwellings might boast walls with a subtle, granular finish, or curved structures that organically merge with the lunar topography, moving beyond the sterile uniformity of early pre-fabricated modules. This allows for a sense of place, crafted from the very ground beneath one's feet."
-      ],
-      "ja": [
-        "地球の重力圏を超えた場所での建設は、常に材料輸送にかかる莫大なコストと物流の複雑さという根本的な課題を抱えてきた。地球から打ち上げられる1キログラムごとに法外な費用がかかるため、月面居住施設は小型で実用的なものに限定されてきた。",
-        "しかし、アリゾナ州ツーソンのルナー・システムズ・ラボによる最近の研究は、魅力的な代替案を提示している。同所の科学者たちは、月面レゴリス複合材を用いた新しい3Dプリント技術を実証し、現地調達の材料で著しい構造的完全性を達成した。",
-        "この新技術は、レーザー焼結プロセスを用いて模擬月面ダストとポリマー結合剤を融合させ、堅牢な建築ブロックを生成する。試作品は、これまでのレゴリスベースのプリント方法と比較して約1.5倍の引張強度を示しており、居住モジュールや放射線遮蔽に適した、より大きく複雑な耐荷重構造の製造を可能にする。",
-        "この進歩は、地球から打ち上げられる部品への依存を劇的に低減する。参考までに、月面へ1キログラムの材料を輸送するには100万ドル以上かかる場合があり、現地資源利用（ISRU）は持続可能な月面定住の要石とされている。容易に入手可能なレゴリスを用いて構造物を現地でプリントできる能力は、恒久的な前哨基地を確立するための障壁を劇的に下げるだろう。",
-        "> 現地調達の素材で構造物をプリントできる能力は、極めて重要な転換点を示す。",
-        "ルナー・システムズ・ラボは、2030年までに月面での本格的な実証ミッションを計画しており、自律型プリンターが試験的な居住モジュールを建設する予定だ。この初期段階では、月面環境におけるシステムの構造性能と運用信頼性の検証を目指す。",
-        "やがて月面に住む人々にとって、この技術は単なるコスト削減以上の意味を持つ。それは、月面ダスト特有の質感と構成が独自の美学を決定する、新しい建築様式の扉を開く。将来の月面住居は、繊細で粒状の仕上げの壁や、月面地形と有機的に融合する曲線構造を誇るかもしれない。初期のプレハブモジュールの無機質な均一性から脱却し、足元の地面そのものから作り上げられた「場所」の感覚が生まれるだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a special kind of 3D printer that doesn't just make small plastic toys, but can build entire houses on the Moon using only Moon dust. That's essentially what this news is about: scientists have found a way to make Moon dust strong enough to become building material, much more efficiently than before.",
-        "For Tokyo readers, this advancement could eventually translate into several tangible impacts. First, it significantly lowers the cost of establishing lunar outposts, making Japan's participation in lunar exploration and resource utilization more feasible. Downstream, the innovative materials science developed for this could inspire new, extremely durable construction techniques or lightweight composites for use in challenging urban environments or disaster-prone areas here on Earth.",
-        "The full impact on daily life in Tokyo is likely 5-10 years away, gated by the successful large-scale lunar demonstrations and the establishment of international standards for off-world construction. Japan's commitment to lunar infrastructure development, both through JAXA and private companies, will also be a key factor in accelerating this timeline.",
-        "Japan is already active in this domain. Companies like ispace are at the forefront of lunar resource utilization, aiming to establish a lunar economy. While ispace's current focus is on lunar landers and resource prospecting, the eventual need for habitat construction will align directly with these 3D printing advancements. JAXA also continues to explore concepts for lunar bases that heavily rely on in-situ resource utilization, emphasizing the shared vision for sustainable lunar presence."
-      ],
-      "ja": [
-        "小さなプラスチックのおもちゃを作るだけでなく、月の砂だけで月面に家を丸ごと建てられる特別な3Dプリンターを想像してみてください。今回のニュースはまさにそのことで、科学者たちが月面ダストをこれまでよりもはるかに効率的に、建築材料として十分な強度を持つようにする方法を見つけたのです。",
-        "東京で暮らす読者にとって、この進歩はやがていくつかの具体的な影響をもたらす可能性があります。まず、月面基地を建設するコストが大幅に下がるため、日本の月探査や資源利用への参加がより現実的になります。長期的には、このために開発された革新的な材料科学が、地球上の困難な都市環境や災害多発地域で利用できる、非常に耐久性の高い新しい建設技術や軽量複合材のヒントになるかもしれません。",
-        "東京での日常生活への本格的な影響は、大規模な月面実証実験の成功と、月面建設に関する国際標準の確立に左右されるため、おそらく5年から10年先になるでしょう。JAXAと民間企業の両方を通じた、日本の月面インフラ開発へのコミットメントも、このタイムラインを加速させる重要な要素となります。",
-        "日本はこの分野ですでに積極的に活動しています。ispaceのような企業は、月面経済の確立を目指し、月面資源利用の最前線にいます。ispaceの現在の焦点は月着陸船と資源探査ですが、将来的な居住施設建設の必要性は、この3Dプリント技術の進歩と直接的に結びつくでしょう。JAXAもまた、現地資源利用に大きく依存する月面基地の構想を探求し続けており、持続可能な月面プレゼンスに対する共通のビジョンを強調しています。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/elon-musk-says-spacexs-starship-already-the-largest-rocket-on-earth-will-get-even-bigger-with-next-gen-v4-model"
-    },
-    "sourceGuid": "AoPzx2eoWiyvQZntburF7C",
     "status": "published"
   }
 ]

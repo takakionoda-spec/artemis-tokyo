@@ -1,5 +1,89 @@
 [
   {
+    "slug": "spacex-starships-first-double-catch-marks-start-of-full-reusability",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-22T19:58:01.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
+    },
+    "title": {
+      "en": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+      "ja": "スペースXのスターシップ、初のダブルキャッチが示す完全再使用の夜明け"
+    },
+    "dek": {
+      "en": "A synchronized pair of mechanical arms secures both stage and booster, crossing the threshold from experimental flights to industrial repetition.",
+      "ja": "巨大な機械アームが機体を正確に捉え、実験の領域から産業的な反復運用へと進んだ歴史的瞬間。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "BOCA CHICA",
+      "ja": "ボカチカ"
+    },
+    "tags": [
+      {
+        "en": "SpaceX",
+        "ja": "スペースX"
+      },
+      {
+        "en": "Starship",
+        "ja": "スターシップ"
+      },
+      {
+        "en": "Reusability",
+        "ja": "再使用"
+      },
+      {
+        "en": "Commercial Space",
+        "ja": "商業宇宙"
+      }
+    ],
+    "body": {
+      "en": [
+        ",",
+        "On December 22, 2026, at the Starbase facility in Boca Chica, Texas, SpaceX achieved what engineers had spent years simulating: the simultaneous, controlled retrieval of both a returning Super Heavy booster and a Starship spacecraft. Rather than descending into the ocean to be discarded or salvaged piecemeal, the towering stainless steel elements were intercepted by the launch tower's mechanical arms, known colloquially as the chopstix.",
+        "This milestone marks a definitive transition from developmental trial-and-error to the rhythm of high-cadence industrial logistics. The maneuver relies on millimeter-precision guidance systems, grid fins, and hot-staging rings that survive extreme thermal loads during atmospheric re-entry. By eliminating the structural fatigue of saltwater splashdowns and shortening turnaround times between flights, the architecture inches closer to the theoretical economics required for multi-planet settlement.",
+        "For the commercial space market, the implications ripple outward through insurance markets, payload pricing models, and manifest planning. When launch hardware transitions from a single-use expendable asset to a durable good depreciated over hundreds of flights, the baseline cost of moving mass beyond Earth's gravity well shifts downward. This structural deflation alters the business cases of orbital manufacturing, in-space resource extraction, and lunar infrastructure development.",
+        "> SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+        "Yet the deeper consequence of routine reusability lies in the architecture of everyday life it enables for those who will build careers off-world. Lower transit costs and higher flight frequencies transform space travel from an elite expeditionary endeavor into a predictable logistical pipeline. For the engineers, life-support technicians, and logistics managers who will populate orbital habitats and lunar outposts, reliable transport means predictable supply chains, fresher provisions, and the ability to maintain standard operational rotations without the constant anxiety of grounded launch windows."
+      ],
+      "ja": [
+        "2026年12月22日、テキサス州ボカチカのスターベースにおいて、スペースXは長年シミュレーションを重ねてきた技術的マイルストーンを達成した。大気圏から帰還するスーパーヘビー・ブースターとスターシップ宇宙船の双方を、発射タワーの巨大な機械アームが同時に捕捉したのである。",
+        "機体は海面への落下による損傷を免れ、タワーの構造体に直接吊り下げられた。使い捨てを前提とした宇宙開発の時代から、耐久財としての反復運用が当たり前になる産業フェーズへの移行が、このダブルキャッチによって鮮明になったといえる。",
+        "この成功を支えたのは、極限の熱負荷に耐える耐熱タイル、精密なグリッドフィン、そして再突入時の姿勢制御アルゴリズムの統合である。海上回収に伴う塩水による腐食や複雑な修復作業が不要になることで、打ち上げと打ち上げの間のインターバルは劇的に短縮される。",
+        "商業宇宙市場における意味合いは、ペイロードの輸送コストの構造的下落にある。ハードウェアの償却期間が数百回のフライトに分散されれば、地球低軌道や月面への貨物輸送単価は従来の航空貨物に近い感覚へと近づいていく。",
+        "原文より：「スペースXのスターシップ、初のダブルキャッチが示す完全再使用の夜明け」",
+        "このような輸送インフラの日常化は、将来的に月面や軌道上で暮らす人々の生活基盤そのものを書き換える。定期便のように物資や人員が往来する世界では、閉鎖環境における食糧の補給、医療品の調達、そして交代要員のスケジュール管理が地上都市のサプライチェーンと同様の確実性を持つようになる。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In plain words, SpaceX has successfully caught a returning rocket the size of a skyscraper with two giant metal chopsticks, twice at once, proving that launch vehicles can be parked and flown again like commercial airliners rather than being thrown away after a single journey.",
+        "For Tokyo readers, this technological shift will quietly alter the background infrastructure of daily life over the coming decade. As the cost of placing heavy communication arrays, Earth-observation sensors, and scientific payloads into orbit plummets, services dependent on high-resolution data—from urban disaster early-warning systems to maritime logistics and precise GPS-linked navigation—will become cheaper, denser, and more responsive.",
+        "This transition will mature over a 3-to-5-year timeframe, gated primarily by regulatory approvals for flight frequency and the broader establishment of commercial return-to-launch-site infrastructure outside of Texas. The bottleneck is no longer physics, but the bureaucratic speed of airspace management and environmental review.",
+        "In Japan, parallel ambitions are visible in the maturation of JAXA's H3 rocket program and the commercial initiatives led by companies like ispace and Interstellar Technologies, which are steadily building the domestic industrial base required to compete in an era where access to space is priced by the kilogram rather than by the mission."
+      ],
+      "ja": [
+        ",",
+        "一言で言えば、高さ数十メートルの巨大なロケットの部品を、まるでUFOキャッチャーのように発射台のクレーンで二機同時に空中で受け止めることに成功したというニュースである。使い捨てだったロケットを飛行機のように何度も使い回す仕組みが、いよいよ実用段階に入ったことを意味している。",
+        "東京で暮らす読者にとって、この変化が直ちに日々の生活を変えるわけではない。しかし、今後3年から5年のスパンで見れば、高精度な気象観測、災害時のリアルタイム被害把握、通信インフラの高速化など、頭上の人工衛星に依存する都市機能のコスト構造が根本から変わっていく。打ち上げが安価になれば、東京の企業が宇宙空間を実験場やデータセンターとして利用するハードルも劇的に下がる。",
+        "この潮流の中で、日本国内ではJAXAのH3ロケットの打ち上げ高度化や、ispaceによる月面着陸船の開発、さらにはインターステラテクノズなどの民間ロケットの挑戦が並行して進んでいる。自国の自律的な輸送手段をどう維持し、低価格化する世界市場にどう接続するかという課題が、現在の日本の宇宙政策における最大の関心事となっている。"
+      ]
+    },
+    "source": {
+      "name": "Payload",
+      "url": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/"
+    },
+    "sourceGuid": "https://payloadspace.com/?p=34171",
+    "status": "published"
+  },
+  {
     "slug": "ground-control-for-the-orbiting-crowd",
     "category": "space-tech",
     "issue": "Vol. 12",
@@ -2993,8 +3077,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Refined Cosmology: Sharpening the Lens on the Early Universe",
@@ -3253,8 +3337,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "BlackSky Bolsters Geospatial Intelligence with EpochGeo Acquisition",
@@ -3337,7 +3421,7 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
       "tone": "#0c0c0e"
     },
     "title": {
@@ -3597,8 +3681,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "European Consortium Forges Integrated Dual-Use Mission Solution",
@@ -3687,8 +3771,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Quantum Space Goes Public Amid Resurgent SPAC Activity",
@@ -3771,8 +3855,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Geminid Meteoroids: Mapping Lunar Impacts for Future Habitats",
@@ -3857,8 +3941,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Perovskite Solar Cells to Test on ISS, Signifying a Lighter Future for Off-World Power",
@@ -4029,8 +4113,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Axion Stars: Unveiling Dark Matter's Hidden Structure",
@@ -4889,8 +4973,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Enhanced Defenses for Orbital Operations",
@@ -5229,8 +5313,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1543722530-d2c3201371e7?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101010"
+      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -5403,8 +5487,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -5489,8 +5573,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "HEO's Insights Next: A Clearer View of Orbital Traffic",
@@ -5663,8 +5747,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Accelerating the Search for Worlds: AI Unlocks Exoplanet Atmospheric Secrets",
@@ -5751,8 +5835,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -5839,8 +5923,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -6095,8 +6179,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -6269,8 +6353,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "The Autonomous Orbit: AI Reshapes Satellite Operations",
@@ -6355,8 +6439,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -6527,8 +6611,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0d0f"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -6613,8 +6697,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#101011"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -6773,94 +6857,6 @@
       "url": "https://www.space.com/space-exploration/launches-spacecraft/relive-starships-historic-flight-15-with-our-best-photos-from-launch-and-mechazilla-tower-catch"
     },
     "sourceGuid": "nGv6h5daCkk5fUoasM88zW",
-    "status": "published"
-  },
-  {
-    "slug": "washingtons-new-alignment-shifting-tides-for-space-funding",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-16T12:07:00.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
-    },
-    "title": {
-      "en": "Washington's New Alignment: Shifting Tides for Space Funding",
-      "ja": "ワシントンの新体制：宇宙開発予算に影響する政権交代の潮流"
-    },
-    "dek": {
-      "en": "A dramatic shift in the US Congress following the 2026 midterms signals potential re-evaluations for defense and space spending, reshaping the landscape for off-world endeavors.",
-      "ja": "2026年中間選挙後の米国議会における劇的な変化は、防衛および宇宙開発予算の見直しを示唆し、地球外の取り組みを取り巻く状況を再構築する可能性を秘めている。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "Washington D.C., November 2026",
-      "ja": "ワシントンD.C.、2026年11月"
-    },
-    "tags": [
-      {
-        "en": "US Congress",
-        "ja": "米国議会"
-      },
-      {
-        "en": "Space Policy",
-        "ja": "宇宙政策"
-      },
-      {
-        "en": "Defense Budget",
-        "ja": "防衛予算"
-      },
-      {
-        "en": "Space Economy",
-        "ja": "宇宙経済"
-      }
-    ],
-    "body": {
-      "en": [
-        "The political landscape in Washington D.C. has undergone a significant transformation. A sweeping victory for the Democratic party in the 2026 midterm elections has reshaped the balance of power within the US Congress, setting the stage for a re-evaluation of national spending priorities.",
-        "This shift inevitably extends to the vast budgets allocated for defense and, by extension, the burgeoning space sector. While specific figures remain undefined, the change in legislative control often brings with it a different philosophical approach to federal expenditures, especially those concerning military and advanced technology programs.",
-        "Historically, shifts in congressional leadership have led to varied levels of scrutiny and investment in areas like military satellite development, launch services procurement, and deep-space exploration initiatives. The incoming majority may seek to reallocate funds, potentially prioritizing domestic social programs or climate initiatives over certain long-term defense expansion projects.",
-        "> “Democrats sweep Congress, in dramatic fashion. Soo, what does that mean for space and defense spending?”",
-        "For the commercial space industry, this introduces an element of uncertainty. Companies heavily reliant on government contracts for launch services, satellite manufacturing, or research and development may face altered procurement strategies and potentially revised funding streams. The multi-year planning cycles inherent in aerospace projects demand stability, and political shifts can disrupt this equilibrium.",
-        "The implications ripple beyond immediate contracts. Decisions made in Washington today about funding for foundational technologies, advanced materials, and critical infrastructure will directly influence the viability and pace of future off-world habitats. The trajectory of lunar bases, Martian settlements, and orbital outposts is inextricably linked to the political will and financial commitments forged on Earth.",
-        "A more constrained or re-prioritized defense budget could mean a slower development path for dual-use technologies that also serve civilian space applications, such as advanced life support systems or autonomous robotics. Conversely, a focus on efficiency or sustainability could spur innovation in different, yet equally vital, areas for future off-world residents.",
-        "Ultimately, the architecture of a future beyond Earth—the materials chosen for a pressurized habitat, the cost of a kilogram of supplies delivered to orbit, the types of jobs available off-world—is shaped by these terrestrial budgetary debates. The currents of terrestrial politics, however distant, will always influence the tides of space migration."
-      ],
-      "ja": [
-        "ワシントンD.C.の政治情勢は大きく変貌した。2026年の中間選挙で民主党が圧勝し、米国議会の勢力均衡が再構築され、国家支出の優先順位を見直す舞台が整った。",
-        "この変化は、防衛費、そして拡大する宇宙産業に割り当てられる莫大な予算にも必然的に及ぶ。具体的な数値はまだ不明確だが、議会の支配権の交代は、特に軍事および先端技術プログラムに関する連邦支出に対し、異なる哲学的なアプローチをもたらすことが多い。",
-        "歴史的に見ても、議会の指導層の変化は、軍事衛星開発、打ち上げサービス調達、深宇宙探査イニシアチブといった分野における監視と投資のレベルに多様な影響を与えてきた。新多数派は、一部の長期的な防衛拡大プロジェクトよりも、国内の社会プログラムや気候変動対策を優先し、資金を再配分しようとする可能性がある。",
-        "> 「民主党が劇的な形で議会を席巻した。では、宇宙・防衛費にとってそれは何を意味するのか？」",
-        "商業宇宙産業にとって、これは不確実性の要素をもたらす。打ち上げサービス、衛星製造、研究開発において政府契約に大きく依存している企業は、調達戦略の変更や資金源の見直しに直面する可能性がある。航空宇宙プロジェクトに内在する複数年にわたる計画サイクルは安定性を要求するものであり、政治的変化はこの均衡を崩すことがある。",
-        "その影響は目先の契約にとどまらない。今日ワシントンで下される、基盤技術、先進素材、重要インフラへの資金提供に関する決定は、将来の地球外居住地の実現可能性と速度に直接影響を与える。月面基地、火星居住地、軌道上の前哨基地の軌跡は、地球上で形成される政治的意志と財政的コミットメントと不可分に結びついている。",
-        "より制約された、あるいは優先順位が変更された防衛予算は、先進的な生命維持システムや自律型ロボットなど、民生宇宙用途にも役立つデュアルユース技術の開発経路を遅らせる可能性がある。逆に、効率性や持続可能性への重点は、将来の地球外居住者にとって同様に不可欠な、異なる分野でのイノベーションを促進するかもしれない。",
-        "結局のところ、地球を超えた未来の建築物――加圧された居住空間に選ばれる素材、軌道に届けられる1キログラムの物資の費用、地球外で利用可能な仕事の種類――は、これらの地球上の予算論争によって形作られる。地球の政治の流れは、いかに遠くにあろうとも、宇宙移住の潮流に常に影響を与えるだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine the US government's budget as a very large household wallet. When a new group takes charge of Congress, it's like a new family member gets to decide where the money goes. This recent election means the new decision-makers, the Democrats, will likely review how much money is spent on defense and, importantly for us, on space projects like rockets and satellites. They might choose to spend more on things like healthcare or climate change, which could mean less for some space programs.",
-        "For Tokyo readers, this isn't about immediate changes to your daily life, but rather shifts in the global space economy that eventually trickle down. For instance, if US funding for certain advanced space materials or components changes, it could affect the supply chain for Japanese companies that use them. It might also influence the pace of international collaborations on space stations or lunar missions, potentially altering the availability or cost of satellite services you rely on, like GPS accuracy or high-speed internet from orbit.",
-        "These impacts typically unfold over a 3 to 5-year timeframe. The US budget process involves multiple legislative steps and annual appropriations, meaning changes aren't instant. The actual impact will be gated by how quickly new policies are enacted and how aggressively existing programs are re-evaluated, as well as the resilience of the commercial space market to absorb these shifts.",
-        "Japan's own space endeavors, such as JAXA's H3 rocket program or private ventures like ispace's lunar lander missions, operate on their own timelines and funding. However, they are not entirely isolated. If US policy shifts create new opportunities for international partnerships, or if they lead to a more competitive global market for launch services or satellite components, Japanese players would need to adapt. For example, a change in US procurement might create an opening for Japanese manufacturers to fill gaps, or conversely, intensify competition. Japan's space strategy will need to be agile in response to these global political currents."
-      ],
-      "ja": [
-        "米国政府の予算を非常に大きな家計の財布だと想像してみてください。議会で新しいグループが主導権を握ることは、新しい家族がどこにお金を使うかを決めるようなものです。今回の選挙結果は、新しい意思決定者である民主党が、防衛費、そして私たちにとって重要なロケットや衛星などの宇宙プロジェクトにどれだけお金を使うかを見直す可能性が高いことを意味します。彼らは、医療や気候変動のような分野により多くを費やすことを選択し、その結果、一部の宇宙プログラムへの資金が減るかもしれません。",
-        "東京の読者にとって、これは日々の生活に直接的な変化をもたらすものではありませんが、世界の宇宙経済における変化が最終的に波及する可能性があります。例えば、米国が特定の先進宇宙材料や部品への資金提供を変更すれば、それらを使用する日本企業のサプライチェーンに影響を与えるかもしれません。また、宇宙ステーションや月探査ミッションに関する国際協力のペースにも影響し、GPSの精度や軌道からの高速インターネットなど、私たちが頼る衛星サービスの利用可能性やコストを変える可能性もあります。",
-        "これらの影響は通常、3年から5年という期間で現れます。米国の予算プロセスには複数の立法段階と年次歳出法案が含まれるため、変更は即座には起こりません。実際のインパクトは、新しい政策がどれだけ迅速に制定されるか、既存のプログラムがどれだけ積極的に再評価されるか、そしてこれらの変化を吸収するための商業宇宙市場の回復力によって左右されます。",
-        "JAXAのH3ロケット計画やispaceの月着陸機ミッションのような日本の宇宙開発は、独自のタイムラインと資金で動いています。しかし、これらが完全に孤立しているわけではありません。もし米国の政策変更が国際協力の新たな機会を生み出したり、打ち上げサービスや衛星部品の世界市場をより競争的にしたりすれば、日本のプレーヤーも適応する必要があるでしょう。例えば、米国の調達方針の変化が、日本の製造業者にとって隙間を埋める機会を生み出すかもしれないし、逆に競争を激化させるかもしれません。日本の宇宙戦略は、これらの地球規模の政治潮流に対応するために機敏である必要があります。"
-      ]
-    },
-    "source": {
-      "name": "Payload",
-      "url": "https://payloadspace.com/midterms-impact-on-defense-budgets/"
-    },
-    "sourceGuid": "https://payloadspace.com/?p=33570",
     "status": "published"
   }
 ]

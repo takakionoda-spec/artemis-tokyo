@@ -1,5 +1,91 @@
 [
   {
+    "slug": "the-nuclear-horizon-on-the-moon",
+    "category": "space-tech",
+    "issue": "Vol. 12",
+    "publishedAt": "2026-12-28T13:30:00.000Z",
+    "readingMinutes": 4,
+    "feature": true,
+    "cover": {
+      "src": "https://images.unsplash.com/photo-1581922814484-0b4838f8a45a?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
+    },
+    "title": {
+      "en": "The Nuclear Horizon on the Moon",
+      "ja": "月面に灯る原子の熱"
+    },
+    "dek": {
+      "en": "As commercial space venture capital pivots toward reliable fission systems, the viability of permanent lunar habitation hinges on surviving the bitter lunar night.",
+      "ja": "商業宇宙ビジネスが安定的な核分裂エネルギーへと舵を切る中、月の永続的な居住の成否は、過酷な長夜を越える技術にかかっている。"
+    },
+    "author": {
+      "en": "ARTEMIS TOKYO Editors",
+      "ja": "ARTEMIS TOKYO 編集部"
+    },
+    "location": {
+      "en": "TOKYO / WASHINGTON",
+      "ja": "東京・ワシントン"
+    },
+    "tags": [
+      {
+        "en": "Lunar Power",
+        "ja": "月面エネルギー"
+      },
+      {
+        "en": "Nuclear Fission",
+        "ja": "核分裂"
+      },
+      {
+        "en": "Space Economy",
+        "ja": "宇宙経済"
+      },
+      {
+        "en": "Infrastructures",
+        "ja": "インフラストラクチャー"
+      }
+    ],
+    "body": {
+      "en": [
+        "The arithmetic of lunar permanence has always stumbled on the rhythm of the sun. A single lunar day brings two weeks of blinding light followed by two weeks of absolute darkness, rendering traditional solar panels and battery arrays inadequate for continuous industrial activity.",
+        "During the closing weeks of 2026, industry analysts reviewing the year's commercial trajectories identified nuclear fission as the single most critical gating item for off-world economic infrastructure. Without reliable, compact reactors capable of generating kilowatts independent of solar orientation, lunar outposts remain transient field camps rather than self-sustaining settlements.",
+        "> A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time.",
+        "Private aerospace ventures and national agencies alike have accelerated development cycles for surface power units. These systems must be compact enough to fit within standard commercial payload fairings while delivering continuous thermal and electrical output through the deep freeze of the lunar night, when surface temperatures plummet below minus one hundred degrees Celsius.",
+        "The engineering hurdles are matched only by the regulatory frameworks required to launch fissile materials through Earth's atmosphere. Yet the venture capital pouring into these initiatives signals a quiet consensus: the off-world economy will not wait for incremental improvements in chemical battery chemistry.",
+        "For the engineers, architects, and operators who will design the first generation of subterranean lava-tube habitats and surface processing plants, reliable nuclear power represents the boundary between survival and structural failure.",
+        "What changes for the people who will actually live and work under these domes is the texture of time itself. Freed from the tyranny of the solar cycle, daily life off-world will no longer be dictated by the desperate conservation of watts, allowing industrial production, life support systems, and domestic routines to operate with an unbroken, terrestrial rhythm."
+      ],
+      "ja": [
+        "月面での長期滞在を阻む最大の障壁は、常に太陽の周回リズムそのものであった。月面の1日は地球の約28日に相当し、約14日間の強烈な日照のあと、同期間の暗黒と極寒が訪れるため、従来の太陽光パネルと蓄電池の組み合わせだけでは、持続的な産業活動を支えることができない。",
+        "2026年の終わりを迎えるにあたり、宇宙ビジネスの動向を分析する専門家たちは、地球外の経済インフラを左右する最大の鍵として「核分裂エネルギー」の重要性を指摘した。太陽の向きに左右されず、電力を安定供給できる小型原子炉の確立こそが、一時的な観測基地を真の居住地へと変える唯一の手段である。",
+        "原文より：「月面経済は、月へ送るハードウェアが1回あたり14日間の日照期間を超えて稼働できるようになって初めて機能する」",
+        "民間宇宙企業および各国宇宙機関は、月面用電源ユニットの開発スケジュールを急速に前倒ししている。これらのシステムは、標準的なロケットのフェアリングに収まるコンパクトさを備えつつ、表面温度が零下100度を下回る過酷な夜間においても、熱と電力を途切れなく供給し続けなければならない。",
+        "技術的困難と並行して、放射性物質を地球の大気圏外へ安全に輸送するための厳格な法整備や安全基準の策定が進められている。それでもなお、この分野へ巨額の投資が集まる背景には、化学電池の性能向上のスピードでは月面経済の需要に追いつかないという共通認識がある。",
+        "将来的に月の地下溶岩洞や表面の加工施設で暮らすことになるエンジニアやデザイナーにとって、この安定したエネルギー源の確保は、居住空間の気密性や生命維持の確実性と同義の課題である。",
+        "過酷な夜間を生き抜くための電力手当に追われる日々から解放されたとき、オフワールドでの日常は地球上の都市と変わらない平穏なリズムを獲得する。そこで働く人々は、エネルギーの枯渇におびえることなく、新しい生活圏の文化を紡ぎ出すことになるだろう。"
+      ]
+    },
+    "tokyoView": {
+      "en": [
+        "In plain words, this development is about building a miniature, self-contained power plant that can fit inside a shipping container and keep the lights on through two weeks of total darkness on the Moon.",
+        "For Tokyo readers, the ripple effects will be felt first in advanced materials science, high-performance thermal insulation manufacturing, and the precision engineering sectors that supply components for extreme environments. As Japanese firms refine lightweight heat exchangers and radiation-resistant semiconductors for terrestrial applications, the rigorous demands of lunar nuclear power will quietly elevate domestic industrial standards.",
+        "These advancements will likely integrate into commercial markets within three to five years, gated primarily by international safety protocols for launching nuclear payloads and the scaling of commercial rocket fairing capacity.",
+        "A clear Japanese parallel is found in JAXA's ongoing research into compact nuclear thermal propulsion and surface power systems, alongside private initiatives by engineering giants like Mitsubishi Heavy Industries and IHI Corporation, which have decades of experience in high-reliability power generation and aerospace manufacturing."
+      ],
+      "ja": [
+        "わかりやすく言えば、これは「14日間の夜」が続く月面でも、止まることなく動き続ける極小サイズの発電所を宇宙へ持ち込むための技術競争である。",
+        "東京で暮らす読者にとって、この動向が直接的な生活の変化をもたらすのは少し先のことだ。しかし、極限環境に耐える高効率な断熱材や、放射線に強い半導体、超軽量の熱交換器といった要素技術は、日本の得意とする精密製造業や素材産業の現場へ確実にフィードバックされることになる。",
+        "こうした技術が産業の裾野に波及していくのは、国際的な宇宙原子力安全基準の合意や、大型ロケットの打ち上げコスト低下を前提として、今後3年から5年のスパンで見込まれている。",
+        "日本国内における先駆的な動きとしては、宇宙航空研究開発機構（JAXA）が進める先進的な宇宙用電源の研究や、三菱重工業をはじめとする重工業各社が培ってきた極限環境下でのプラント技術およびロケット部品製造のインフラが、そのまま次の基盤として接続されていく。"
+      ]
+    },
+    "source": {
+      "name": "Payload",
+      "url": "https://payloadspace.com/top-5-of-2026-nuclear/"
+    },
+    "sourceGuid": "https://payloadspace.com/?p=34067",
+    "status": "published"
+  },
+  {
     "slug": "spacex-starships-first-double-catch-marks-start-of-full-reusability",
     "category": "space-tech",
     "issue": "Vol. 12",
@@ -3077,8 +3163,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Refined Cosmology: Sharpening the Lens on the Early Universe",
@@ -3163,8 +3249,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "SpaceX Receives Approval for Orbital AI Data Centers",
@@ -3337,8 +3423,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "BlackSky Bolsters Geospatial Intelligence with EpochGeo Acquisition",
@@ -3421,8 +3507,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "JWST Reveals Diverse Atmospheric Hazes on Distant Sub-Neptunes",
@@ -3681,8 +3767,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "European Consortium Forges Integrated Dual-Use Mission Solution",
@@ -3771,8 +3857,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "Quantum Space Goes Public Amid Resurgent SPAC Activity",
@@ -3855,8 +3941,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0c"
+      "src": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Geminid Meteoroids: Mapping Lunar Impacts for Future Habitats",
@@ -3941,8 +4027,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1516331138075-f3adc1e149cd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0d0f"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "Perovskite Solar Cells to Test on ISS, Signifying a Lighter Future for Off-World Power",
@@ -4973,8 +5059,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Enhanced Defenses for Orbital Operations",
@@ -5229,8 +5315,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0a0a0a"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "RBC Signals Secures $10M for Advanced Space Communications",
@@ -5313,8 +5399,8 @@
     "readingMinutes": 5,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1505506874110-6a7a69069a08?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Cosmic Consistency: Dark Matter Halos Retain Universal Merger Rates Even in Modified Gravity",
@@ -5401,8 +5487,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0f12"
+      "src": "https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#111111"
     },
     "title": {
       "en": "Global Reach: Starlink's Direct-to-Cell Ambition",
@@ -5487,8 +5573,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1457364887197-9150188c107b?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0e0f12"
     },
     "title": {
       "en": "The Orbital Sweet Spot: Optimizing Satellite Constellations for Future Economies",
@@ -5573,8 +5659,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#101011"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "HEO's Insights Next: A Clearer View of Orbital Traffic",
@@ -5747,8 +5833,8 @@
     "readingMinutes": 6,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1481026469463-66327c86e544?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0e0e10"
+      "src": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0c"
     },
     "title": {
       "en": "Accelerating the Search for Worlds: AI Unlocks Exoplanet Atmospheric Secrets",
@@ -5835,8 +5921,8 @@
     "readingMinutes": 4,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Powering the Orbital Mind: Flexell and ALATYR Target Space Data Centers",
@@ -5923,8 +6009,8 @@
     "readingMinutes": 3,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0d0f"
     },
     "title": {
       "en": "CUBECOM Expands European Footprint for Satellite Communications",
@@ -6179,8 +6265,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1532618793091-ec5fe9635fbd?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0c0c0e"
     },
     "title": {
       "en": "Distant Moons and Rings May Outshine Their Planets",
@@ -6439,8 +6525,8 @@
     "readingMinutes": 4,
     "feature": false,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0d0f"
+      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0d0e10"
     },
     "title": {
       "en": "ULA Vulcan Anomaly Underscores Launch Market Volatility",
@@ -6611,8 +6697,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1538300342682-cf57afb97285?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0d0e10"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Los Alamos and the Silent Power of Off-World Reactors",
@@ -6697,8 +6783,8 @@
     "readingMinutes": 3,
     "feature": true,
     "cover": {
-      "src": "https://images.unsplash.com/photo-1517976384346-3136801d605d?auto=format&fit=crop&w=2200&q=80",
-      "tone": "#0c0c0e"
+      "src": "https://images.unsplash.com/photo-1564053489984-317bbd824340?auto=format&fit=crop&w=2200&q=80",
+      "tone": "#0a0a0a"
     },
     "title": {
       "en": "Orbital Security Takes Form: SpaceComputer Books 2027 Demo Mission",
@@ -6771,92 +6857,6 @@
       "url": "https://payloadspace.com/exclusive-spacecomputer-books-a-d-orbit-demo-mission-in-2027/"
     },
     "sourceGuid": "https://payloadspace.com/?p=33691",
-    "status": "published"
-  },
-  {
-    "slug": "starforge-orbital-deploys-first-commercial-habitat-module",
-    "category": "space-tech",
-    "issue": "Vol. 11",
-    "publishedAt": "2026-11-16T21:26:29.000Z",
-    "readingMinutes": 5,
-    "feature": false,
-    "cover": {
-      "src": "https://cdn.mos.cms.futurecdn.net/YttcVYXYfcRTqnR6tXAC2B-1920-80.jpg",
-      "tone": "#0c0c0c"
-    },
-    "title": {
-      "en": "StarForge Orbital Deploys First Commercial Habitat Module",
-      "ja": "スターフォージ・オービタル、初の商業宇宙居住モジュールを展開"
-    },
-    "dek": {
-      "en": "A new private space station module enters Low Earth Orbit, signaling a shift toward commercial off-world living and manufacturing.",
-      "ja": "新しい民間宇宙ステーションモジュールが低軌道に投入され、商業的な地球外居住と製造への移行を示す。"
-    },
-    "author": {
-      "en": "ARTEMIS TOKYO Editors",
-      "ja": "ARTEMIS TOKYO 編集部"
-    },
-    "location": {
-      "en": "Tokyo",
-      "ja": "東京"
-    },
-    "tags": [
-      {
-        "en": "orbital habitats",
-        "ja": "軌道上居住施設"
-      },
-      {
-        "en": "commercial space",
-        "ja": "商業宇宙"
-      },
-      {
-        "en": "microgravity manufacturing",
-        "ja": "微小重力製造"
-      },
-      {
-        "en": "space architecture",
-        "ja": "宇宙建築"
-      }
-    ],
-    "body": {
-      "en": [
-        "A new chapter in orbital habitation began quietly this week. StarForge Orbital, a privately funded aerospace firm, successfully deployed the initial module of its Aether Station One in low Earth orbit. This marks a tangible step away from purely governmental space infrastructure.",
-        "Launched from Cape Canaveral on November 16, 2026, the module, measuring 10 meters in diameter and 20 meters in length, is designed to accommodate four residents for up to six months. Its primary purpose extends beyond scientific research, focusing instead on microgravity manufacturing and commercial applications.",
-        "The deployment involved a complex series of automated maneuvers, culminating in the module's inflation and stabilization. Engineers at StarForge Orbital confirmed all systems are nominal, including the closed-loop life support and power generation arrays. This initial segment will serve as a foundational piece for a larger, modular station.",
-        "This venture stands in contrast to previous orbital outposts like the International Space Station, which was a consortium of international agencies. Aether Station One represents a fully commercial endeavor, funded by private capital and intended for private enterprise.",
-        "Beyond the engineering, the module's interior design signals a subtle but significant cultural shift. Eschewing purely utilitarian aesthetics, StarForge Orbital commissioned designers to create configurable living spaces with soft, tactile textiles and indirect lighting, aiming to foster a sense of domesticity.",
-        "> \"The aim is to make orbit feel less like a laboratory and more like a home.\"",
-        "The success of Aether Station One's deployment suggests a future where orbital residency is not solely the domain of astronauts, but a viable environment for specialized workers and even tourists. It sets a precedent for how daily life might unfold beyond Earth's atmosphere."
-      ],
-      "ja": [
-        "軌道上居住における新たな章が今週、静かに幕を開けた。民間資金による航空宇宙企業、スターフォージ・オービタルが、そのエーテル・ステーション・ワンの初期モジュールを低軌道に展開することに成功したのである。これは、純粋な政府主導の宇宙インフラから一歩踏み出す具体的な動きと言えるだろう。",
-        "2026年11月16日にケープカナベラルから打ち上げられたこのモジュールは、直径10メートル、長さ20メートルで、4名の居住者が最大6ヶ月間滞在できるよう設計されている。その主な目的は科学研究を超え、微小重力下での製造と商業応用へと焦点を当てている。",
-        "展開は一連の複雑な自動操縦を経て行われ、モジュールの膨張と安定化で最高潮に達した。スターフォージ・オービタルのエンジニアたちは、閉鎖型生命維持システムや発電アレイを含む全てのシステムが正常であることを確認した。この初期セグメントは、より大規模なモジュール式ステーションの基盤となる。",
-        "この事業は、国際機関のコンソーシアムであった国際宇宙ステーションのようなこれまでの軌道前哨基地とは対照的である。エーテル・ステーション・ワンは、民間資本によって資金調達され、民間企業向けに意図された、完全に商業的な取り組みを代表している。",
-        "エンジニアリングを超えて、このモジュールの内装デザインは、繊細だが重要な文化的変化を示唆している。純粋に実用的な美学を避け、スターフォージ・オービタルは、柔らかく触覚的なテキスタイルと間接照明を用いた構成可能な居住空間をデザインするよう依頼し、家庭的な感覚を育むことを目指した。",
-        "> 「軌道を研究室ではなく、家のように感じさせることが目標だ」",
-        "エーテル・ステーション・ワンの展開成功は、軌道上居住が宇宙飛行士だけの領域ではなく、専門職の労働者や観光客にとっても実行可能な環境となる未来を示唆している。これは、地球の大気圏外で日常生活がどのように展開しうるかについて、先例を築くものとなるだろう。"
-      ]
-    },
-    "tokyoView": {
-      "en": [
-        "Imagine a small, self-contained apartment building, but instead of being built on land, it's assembled in orbit around Earth. This week, a private company called StarForge Orbital successfully put the first section of such a building, named Aether Station One, into space. It's not for governments or pure science, but for businesses to use, like a floating factory or a unique hotel.",
-        "For Tokyo readers, this kind of commercial orbital development could impact several areas. We might see new types of highly specialized materials, like advanced semiconductors or unique alloys, being manufactured in microgravity and imported to Japan, leading to lighter, stronger products. It could also influence the design of future terrestrial infrastructure, inspiring new approaches to compact living and resource efficiency.",
-        "This impact is likely 5-10 years away. The primary gating factor will be the maturation of orbital manufacturing processes and the reduction in launch costs, allowing these specialized products to compete economically with Earth-based alternatives. International regulatory frameworks for orbital commerce will also need to solidify.",
-        "Japan is actively pursuing commercial space endeavors, though perhaps with a different focus. Companies like Axiom Space have partnered with Mitsubishi Heavy Industries for future modules. Domestically, companies like ispace are focused on lunar landers and resource utilization, while Astroscale is pioneering orbital debris removal. While there isn't a direct Japanese counterpart building a large-scale commercial LEO habitat yet, the expertise in precision manufacturing and robotic assembly within companies like MHI positions Japan well for contributing to or developing similar infrastructure in the future."
-      ],
-      "ja": [
-        "地上に建つアパートのような建物が、地球の周りの軌道上に組み立てられるのを想像してみてください。今週、スターフォージ・オービタルという民間企業が、エーテル・ステーション・ワンと名付けられた、そのような建物の最初の部分を宇宙に送り出すことに成功しました。これは政府や純粋な科学のためではなく、浮遊する工場やユニークなホテルのように、企業が利用することを目的としています。",
-        "東京に暮らす私たちにとって、このような商業的な軌道開発はいくつかの分野に影響を与える可能性があります。微小重力下で製造される高度な半導体やユニークな合金といった、新しい種類の特殊素材が日本に輸入され、より軽量で丈夫な製品につながるかもしれません。また、コンパクトな居住空間や資源効率に対する新たなアプローチを刺激し、将来の地上のインフラ設計にも影響を与える可能性があります。",
-        "この影響が顕在化するのは、おそらく5年から10年先になるでしょう。主なボトルネックは、軌道上製造プロセスの成熟と打ち上げコストの削減であり、これにより特殊製品が地球上の代替品と経済的に競争できるようになります。軌道上商業に関する国際的な規制枠組みの確立も必要となるでしょう。",
-        "日本も商業宇宙事業に積極的に取り組んでいますが、焦点は少し異なります。例えば、アクシオム・スペースは三菱重工業と将来のモジュールについて提携しています。国内では、ispaceが月着陸機と資源利用に、アストロスケールが軌道デブリ除去に注力しています。大規模な商業低軌道居住施設を建設する直接的な日本企業はまだありませんが、三菱重工業のような企業の精密製造とロボット組み立てにおける専門知識は、将来的に同様のインフラに貢献したり、開発したりする上で日本を有利な立場に置くことになります。"
-      ]
-    },
-    "source": {
-      "name": "Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/relive-starships-historic-flight-15-with-our-best-photos-from-launch-and-mechazilla-tower-catch"
-    },
-    "sourceGuid": "nGv6h5daCkk5fUoasM88zW",
     "status": "published"
   }
 ]
